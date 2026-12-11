@@ -1,5 +1,5 @@
 ---
-import { repairLegacyEmbeds } from '../../lib/legacy-html'
+import { repairLegacyEmbeds, uniqueSnapshotFormFields } from '../../lib/legacy-html'
 import { isCorePagePath } from '../../lib/paths'
 import { absoluteSocialImage, robotsDirective, snapshotSocialImage } from '../../lib/seo'
 import { localizeWordPressAssets } from '../../lib/wordpress-assets'
@@ -28,7 +28,7 @@ const description = descriptionOverrides[page.path] || page.description
 const canonical = page.canonical || new URL(page.path, Astro.site).toString()
 const socialImage = absoluteSocialImage(snapshotSocialImage(page.body), Astro.site)
 const head = localizeWordPressAssets(page.head).replace(/<link\b[^>]*\bid=["']astra-addon-css-css["'][^>]*>/gi, '')
-const body = repairLegacyEmbeds(localizeWordPressAssets(page.body.replaceAll(
+const body = uniqueSnapshotFormFields(repairLegacyEmbeds(localizeWordPressAssets(page.body.replaceAll(
   '/wp-content/uploads/2024/11/elementor/thumbs/Brad-Southwell-e1734731740169-150x150.jpeg',
   '/wp-content/uploads/2024/11/Brad-Southwell-e1734731740169.jpeg',
 ).replaceAll(
@@ -48,7 +48,7 @@ const body = repairLegacyEmbeds(localizeWordPressAssets(page.body.replaceAll(
       ? `href=${quote}${url.pathname}${url.search}${url.hash}${quote}`
       : original
   },
-))
+)))
 ---
 
 <!doctype html>

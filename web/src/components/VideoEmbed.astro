@@ -1,4 +1,6 @@
 ---
+import { contentLink } from '../lib/content-link'
+import { videoEmbedUrl } from '../lib/video-url'
 interface Props {
   node: {
     title?: string | null
@@ -8,33 +10,27 @@ interface Props {
 }
 
 const { node } = Astro.props
-const url = node.url || ''
-const isYouTube = /youtube\.com|youtu\.be/.test(url)
-const isVimeo = /vimeo\.com/.test(url)
-const youtubeId = url.match(/(?:v=|youtu\.be\/)([A-Za-z0-9_-]{6,})/)?.[1]
-const vimeoId = url.match(/vimeo\.com\/(?:video\/)?(\d+)/)?.[1]
+const url = contentLink(node.url)
+const embed = videoEmbedUrl(node.url)
+const captions = contentLink(node.captionUrl)
 ---
 
-{isYouTube && youtubeId ? (
-  <figure>
+{embed ? (
+  <figure class="video">
     <iframe
-      src={`https://www.youtube.com/embed/${youtubeId}`}
-      title={node.title || 'YouTube video'}
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      src={embed}
+      title={node.title || 'Video'}
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
       allowfullscreen
       loading="lazy"
     />
-  </figure>
-) : isVimeo && vimeoId ? (
-  <figure>
-    <iframe
-      src={`https://player.vimeo.com/video/${vimeoId}`}
-      title={node.title || 'Vimeo video'}
-      allow="autoplay; fullscreen; picture-in-picture"
-      allowfullscreen
-      loading="lazy"
-    />
+    {captions && <figcaption><a href={captions}>Read captions</a></figcaption>}
   </figure>
 ) : url ? (
   <p><a href={url}>{node.title || url}</a></p>
 ) : null}
+
+<style>
+  .video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0; }
+  .video figcaption { margin-top: .5rem; }
+</style>

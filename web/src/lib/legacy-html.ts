@@ -6,6 +6,19 @@ const calendarFrame = (id: string) =>
 
 const optionalSite = String.raw`(?:https?:\/\/(?:www\.)?digitalcommand\.co)?`
 
+/** Keep labels associated with their own form when snapshots reuse field IDs. */
+export function uniqueSnapshotFormFields(html: string) {
+  let formIndex = 0
+  return html.replace(/<form\b[\s\S]*?<\/form\s*>/gi, (form) => {
+    const prefix = `dc-form-${++formIndex}-`
+    const ids = new Set([...form.matchAll(/\sid=(['"])(form-field-[^'"]+)\1/gi)].map(match => match[2]))
+    return form.replace(/(\s)(id|for|aria-describedby|aria-labelledby)=(['"])([^'"]*)\3/gi, (_original, space: string, attribute: string, quote: string, value: string) => {
+      const rewritten = value.split(/\s+/).map(part => ids.has(part) ? `${prefix}${part}` : part).join(' ')
+      return `${space}${attribute}=${quote}${rewritten}${quote}`
+    })
+  })
+}
+
 export function repairLegacyEmbeds(html: string) {
   return html
     .replace(/\[styled-calendar\s+calendar-id="([A-Za-z0-9]+)"\]/g, (_match, id: string) => calendarFrame(id))

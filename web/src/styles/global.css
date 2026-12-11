@@ -175,7 +175,6 @@ body .site-header .nav-toggle {
 }
 
 .nav-parent:hover .submenu,
-.nav-parent:focus-within .submenu,
 .nav-parent.is-open .submenu {
   display: block;
 }
