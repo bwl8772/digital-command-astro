@@ -18,7 +18,9 @@ const React = require('react')
 const { createRoot } = require('react-dom/client')
 const { act } = React
 let legacyHtml = ''
-const sanity = { useFormValue: () => legacyHtml, set: value => ({ type: 'set', value }) }
+let documentType = 'post'
+let sections = []
+const sanity = { useFormValue: path => path[0] === 'legacyHtml' ? legacyHtml : path[0] === '_type' ? documentType : path[0] === 'sections' ? sections : undefined, set: value => ({ type: 'set', value }) }
 const source = await readFile(componentPath, 'utf8')
 const transformed = (await transformWithOxc(source, componentPath, {})).code
 const compiled = transformed
@@ -68,7 +70,23 @@ try {
   assert(!document.body.textContent.includes('Check imported article'))
   await render({ ...props, readOnly: true })
   assert(!document.body.textContent.includes('Check imported article'))
-  console.log('Imported post input checks passed: preview, explicit draft copy, warnings, stale source, existing content, and read-only mode.')
+
+  documentType = 'marketingPage'
+  legacyHtml = '<h1>Page headline</h1><p>A clear explanation.</p>'
+  await render(props)
+  await click('Check imported page')
+  assert.equal(changes.length, 1, 'Checking a page must not change the document')
+  await click('Copy into draft for review')
+  assert.equal(changes.length, 2)
+  assert(changes[1].value.some(block => block._type === 'block' && block.style === 'h2'), 'The imported page heading must not create a second h1')
+
+  await render(props)
+  await click('Check imported page')
+  sections = [{ _key: 'existing', _type: 'contentSection' }]
+  await render(props)
+  assert(!document.body.textContent.includes('Copy into draft for review'), 'Existing page sections must block replacement')
+  assert.equal(changes.length, 2)
+  console.log('Imported content checks passed: preview, explicit draft copy, warnings, stale source, existing content, read-only mode, page headings, and section protection.')
 } finally {
   await act(async () => root.unmount())
   dom.window.close()

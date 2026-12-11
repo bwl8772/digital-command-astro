@@ -1,79 +1,105 @@
 ---
-const solutions = [
-  ['/launchpad', 'AI Launchpad'],
-  ['/consulting', 'Consulting'],
-  ['/get-navi', 'Navi AI Orchestrator'],
-  ['/change-management', 'Resiliency Services'],
-  ['/expert-network', 'Expert Network'],
-  ['/training', 'AI Training'],
-]
+import '../styles/site-header.css'
+import { navMenuId, primaryNav, type NavItem } from '../data/navigation'
 
-const resources = [
-  ['/events', 'Events'],
-  ['/webinars', 'Webinars'],
-  ['/blog', 'Blogs'],
-  ['/digital-academy', 'Academy'],
-  ['/fellowship', 'Digital Fellowship'],
-]
+interface Props {
+  overlay?: boolean
+}
 
-const about = [
-  ['/our-story', 'Our Story'],
-  ['https://www.drbrianlambert.com', 'Dr. Brian Lambert'],
-  ['/faq', 'FAQs'],
-  ['/contact', 'Contact'],
-]
+const { overlay = false } = Astro.props
+const pathname = Astro.url.pathname.replace(/\/$/, '') || '/'
+
+function isCurrent(href: string): boolean {
+  if (href.startsWith('http')) return false
+  return (href.replace(/\/$/, '') || '/') === pathname
+}
+
+function linkAttrs(item: NavItem): { target?: '_blank'; rel?: 'noopener noreferrer'; 'aria-current'?: 'page' } {
+  if (item.href.startsWith('http')) return { target: '_blank', rel: 'noopener noreferrer' }
+  return isCurrent(item.href) ? { 'aria-current': 'page' } : {}
+}
 ---
 
-<header class="site-header">
-  <a class="site-logo" href="/" aria-label="Digital Command home">
-    <img src="/images/digital-command-white.png" alt="Digital Command" width="300" height="84" />
-  </a>
-  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
-    <span class="sr-only">Toggle navigation</span>
-    <span></span><span></span><span></span>
-  </button>
-  <nav id="primary-navigation" class="primary-nav" aria-label="Primary navigation">
-    <ul>
-      <li class="nav-parent">
-        <a href="/solutions">Solutions</a>
-        <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="solutions-menu"><span class="sr-only">Toggle Solutions submenu</span>▾</button>
-        <ul class="submenu" id="solutions-menu">
-          {solutions.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
-        </ul>
-      </li>
-      <li class="nav-parent">
-        <a href="/resources">Resources</a>
-        <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="resources-menu"><span class="sr-only">Toggle Resources submenu</span>▾</button>
-        <ul class="submenu" id="resources-menu">
-          {resources.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
-        </ul>
-      </li>
-      <li class="nav-parent">
-        <a href="/about-us">About</a>
-        <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="about-menu"><span class="sr-only">Toggle About submenu</span>▾</button>
-        <ul class="submenu" id="about-menu">
-          {about.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
-        </ul>
-      </li>
-      <li><a href="/230k-by-2030">230k by 2030</a></li>
-    </ul>
-  </nav>
+<header class:list={['site-header', { 'site-header--overlay': overlay }]}>
+  <div class="site-header-bar">
+    <a class="site-logo" href="/">
+      <img src="/images/digital-command-white.png" alt="Digital Command" width="148" height="40" />
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+      <span class="sr-only">Menu</span>
+      <svg class="icon-open" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </svg>
+      <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </svg>
+    </button>
+    <nav id="primary-navigation" class="primary-nav" aria-label="Primary">
+      <ul>
+        {primaryNav.map((item) => item.children ? (
+          <li class="nav-parent">
+            <div class="nav-row">
+              <a href={item.href} {...linkAttrs(item)}>{item.label}</a>
+              <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls={navMenuId(item.href)}>
+                <span class="sr-only">Show {item.label} links</span>
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M5 7.5 10 12.5 15 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+            <ul class="submenu" id={navMenuId(item.href)}>
+              {item.children.map((child) => child.children ? (
+                <li class="nav-parent">
+                  <div class="nav-row">
+                    <a href={child.href} {...linkAttrs(child)}>{child.label}</a>
+                    <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls={navMenuId(child.href)}>
+                      <span class="sr-only">Show {child.label} links</span>
+                      <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M5 7.5 10 12.5 15 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </button>
+                  </div>
+                  <ul class="submenu" id={navMenuId(child.href)}>
+                    {child.children.map((nested) => (
+                      <li><a href={nested.href} {...linkAttrs(nested)}>{nested.label}</a></li>
+                    ))}
+                  </ul>
+                </li>
+              ) : (
+                <li><a href={child.href} {...linkAttrs(child)}>{child.label}</a></li>
+              ))}
+            </ul>
+          </li>
+        ) : (
+          <li><a href={item.href} {...linkAttrs(item)}>{item.label}</a></li>
+        ))}
+      </ul>
+    </nav>
+  </div>
 </header>
 
 <script>
-  const navToggle = document.querySelector<HTMLButtonElement>('.nav-toggle')
-  const navigation = document.querySelector<HTMLElement>('#primary-navigation')
   const header = document.querySelector<HTMLElement>('.site-header')
-  const submenuToggles = [...document.querySelectorAll<HTMLButtonElement>('.submenu-toggle')]
-  const closeSubmenus = () => submenuToggles.forEach((toggle) => {
-    toggle.setAttribute('aria-expanded', 'false')
-    toggle.closest('.nav-parent')?.classList.remove('is-open')
-  })
+  const navToggle = header?.querySelector<HTMLButtonElement>('.nav-toggle')
+  const navigation = header?.querySelector<HTMLElement>('#primary-navigation')
+  const desktop = window.matchMedia('(min-width: 1025px)')
+
+  const setOpen = (parent: HTMLElement, open: boolean) => {
+    parent.classList.toggle('is-open', open)
+    parent.querySelector<HTMLButtonElement>(':scope > .nav-row > .submenu-toggle')?.setAttribute('aria-expanded', String(open))
+    if (!open) parent.querySelectorAll<HTMLElement>('.nav-parent.is-open').forEach((child) => setOpen(child, false))
+  }
+
+  const closeSubmenus = () => {
+    header?.querySelectorAll<HTMLElement>('.nav-parent.is-open').forEach((parent) => setOpen(parent, false))
+  }
+
   const closeNavigation = () => {
     navToggle?.setAttribute('aria-expanded', 'false')
     navigation?.classList.remove('is-open')
     closeSubmenus()
   }
+
   navToggle?.addEventListener('click', () => {
     const open = navToggle.getAttribute('aria-expanded') === 'true'
     navToggle.setAttribute('aria-expanded', String(!open))
@@ -81,29 +107,41 @@ const about = [
     if (open) closeSubmenus()
   })
 
-  submenuToggles.forEach((toggle) => {
-    toggle.addEventListener('click', () => {
-      const open = toggle.getAttribute('aria-expanded') === 'true'
-      closeSubmenus()
-      toggle.setAttribute('aria-expanded', String(!open))
-      toggle.closest('.nav-parent')?.classList.toggle('is-open', !open)
+  header?.addEventListener('click', (event) => {
+    const button = event.target instanceof Element ? event.target.closest<HTMLButtonElement>('.submenu-toggle') : null
+    if (!button || !header.contains(button)) return
+    const parent = button.closest<HTMLElement>('.nav-parent')
+    if (!parent) return
+    const willOpen = button.getAttribute('aria-expanded') !== 'true'
+    parent.parentElement?.querySelectorAll<HTMLElement>(':scope > .nav-parent').forEach((item) => {
+      if (item !== parent) setOpen(item, false)
     })
+    setOpen(parent, willOpen)
+  })
+
+  navigation?.addEventListener('click', (event) => {
+    const link = event.target instanceof Element ? event.target.closest('a') : null
+    if (link) closeNavigation()
+  })
+
+  document.addEventListener('click', (event) => {
+    if (event.target instanceof Node && !header?.contains(event.target)) closeNavigation()
   })
 
   document.addEventListener('keydown', (event) => {
     if (event.key !== 'Escape' || !header?.contains(document.activeElement)) return
-    const parent = (document.activeElement as HTMLElement | null)?.closest('.nav-parent')
-    const toggle = parent?.querySelector<HTMLButtonElement>('.submenu-toggle[aria-expanded="true"]')
-    if (toggle) {
-      closeSubmenus()
+    const parent = (document.activeElement as HTMLElement | null)?.closest<HTMLElement>('.nav-parent.is-open')
+    const toggle = parent?.querySelector<HTMLButtonElement>(':scope > .nav-row > .submenu-toggle')
+    if (parent && toggle) {
+      setOpen(parent, false)
       toggle.focus()
-    } else if (navToggle?.getAttribute('aria-expanded') === 'true') {
+      return
+    }
+    if (navToggle?.getAttribute('aria-expanded') === 'true') {
       closeNavigation()
       navToggle.focus()
     }
   })
-  document.addEventListener('click', (event) => {
-    if (event.target instanceof Node && !header?.contains(event.target)) closeNavigation()
-  })
-  window.matchMedia('(max-width: 900px)').addEventListener('change', closeNavigation)
+
+  desktop.addEventListener('change', closeNavigation)
 </script>

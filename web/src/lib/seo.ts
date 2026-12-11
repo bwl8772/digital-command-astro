@@ -9,6 +9,7 @@ function plainText(value: string) {
     .replace(/&(?:apos|#39|#039);/gi, "'")
     .replace(/&lt;/gi, '<')
     .replace(/&gt;/gi, '>')
+    .replace(/&hellip;/gi, '…')
     .replace(/\s+/g, ' ')
     .trim()
 }

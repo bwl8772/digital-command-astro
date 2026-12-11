@@ -1,0 +1,278 @@
+/* Loaded on every page. These rules beat imported Elementor and global img/button styles. */
+.site-header {
+  --header-height: 72px;
+  --logo-height: 40px;
+  position: relative;
+  z-index: 2000;
+  height: var(--header-height);
+  min-height: var(--header-height);
+  color: #fff;
+  font-family: "Encode Sans", "Helvetica Neue", Arial, sans-serif;
+  background: #160040;
+}
+
+.site-header--overlay {
+  position: absolute;
+  inset: 0 0 auto;
+  width: 100%;
+  background: transparent;
+}
+
+.site-header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 100%;
+  padding: 0 32px;
+}
+
+.site-logo {
+  display: flex;
+  flex: none;
+  align-items: center;
+  line-height: 0;
+}
+
+.site-header .site-logo img {
+  display: block;
+  width: auto !important;
+  height: var(--logo-height) !important;
+  max-width: 168px !important;
+  max-height: var(--logo-height) !important;
+}
+
+.nav-toggle,
+.submenu-toggle {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box !important;
+  width: 44px !important;
+  min-width: 0 !important;
+  height: 44px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #fff !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  appearance: none;
+  cursor: pointer;
+}
+
+.nav-toggle {
+  display: none;
+}
+
+.nav-toggle svg,
+.submenu-toggle svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+
+.nav-toggle .icon-close,
+.nav-toggle[aria-expanded="true"] .icon-open {
+  display: none;
+}
+
+.nav-toggle[aria-expanded="true"] .icon-close {
+  display: block;
+}
+
+.primary-nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-header .primary-nav a {
+  color: #fff !important;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-header .primary-nav a:hover,
+.site-header .primary-nav a:focus-visible,
+.site-header .primary-nav a[aria-current="page"] {
+  color: #fed647 !important;
+}
+
+.site-header :is(a, button):focus-visible {
+  outline: 3px solid #fed647;
+  outline-offset: 3px;
+}
+
+.site-header .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (min-width: 1025px) {
+  .nav-row {
+    display: contents;
+  }
+
+  .submenu-toggle {
+    display: none;
+  }
+
+  .primary-nav > ul {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .primary-nav > ul > li {
+    position: relative;
+  }
+
+  .primary-nav > ul > li > .nav-row > a,
+  .primary-nav > ul > li > a {
+    display: flex;
+    align-items: center;
+    height: var(--header-height);
+    padding: 0 12px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    line-height: 16px;
+    text-transform: uppercase;
+  }
+
+  .submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1;
+    display: none;
+    min-width: 240px;
+    padding: 8px 0;
+    background: #79018c;
+    box-shadow: 0 18px 50px rgb(15 0 40 / 24%);
+  }
+
+  .nav-parent:hover > .submenu,
+  .nav-parent:focus-within > .submenu,
+  .nav-parent.is-open > .submenu {
+    display: block;
+  }
+
+  .nav-parent .nav-parent {
+    position: relative;
+  }
+
+  .nav-parent .nav-parent > .submenu {
+    top: 0;
+    left: 100%;
+  }
+
+  .submenu a {
+    display: block;
+    padding: 11px 16px;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 20px;
+    text-transform: none;
+  }
+
+  .submenu a:hover,
+  .submenu a:focus-visible {
+    background: #160040;
+  }
+}
+
+@media (max-width: 1024px) {
+  .site-header {
+    --header-height: 64px;
+    --logo-height: 32px;
+  }
+
+  .site-header-bar {
+    padding: 0 16px;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .primary-nav {
+    position: absolute;
+    top: 100%;
+    right: 16px;
+    left: auto;
+    display: none;
+    width: min(18rem, calc(100vw - 32px));
+    max-height: calc(100dvh - 80px);
+    overflow: auto;
+    overscroll-behavior: contain;
+    background: #79018c;
+    box-shadow: 0 18px 50px rgb(15 0 40 / 28%);
+  }
+
+  .primary-nav.is-open {
+    display: block;
+  }
+
+  .nav-row {
+    display: flex;
+    align-items: center;
+  }
+
+  .nav-row > a,
+  .primary-nav > ul > li > a {
+    display: block;
+    flex: 1;
+    padding: 14px 16px;
+    font-size: 15px;
+    letter-spacing: 0.04em;
+    line-height: 20px;
+    text-transform: uppercase;
+  }
+
+  .submenu-toggle {
+    width: 44px;
+    height: 44px;
+  }
+
+  .submenu-toggle svg {
+    transition: transform 160ms ease;
+  }
+
+  .nav-parent.is-open > .nav-row > .submenu-toggle svg {
+    transform: rotate(180deg);
+  }
+
+  .submenu {
+    display: none;
+    background: #160040;
+  }
+
+  .nav-parent.is-open > .submenu {
+    display: block;
+  }
+
+  .submenu a {
+    display: block;
+    padding: 12px 16px 12px 28px;
+    font-size: 15px;
+    letter-spacing: 0;
+    line-height: 20px;
+    text-transform: none;
+  }
+
+  .submenu .submenu a {
+    padding-left: 40px;
+  }
+}

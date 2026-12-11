@@ -1,0 +1,176 @@
+{
+  "_id": "drafts.academy.untangle",
+  "_type": "marketingPage",
+  "title": "Break Free from Overwhelm and Unlock Your Potential",
+  "path": "/academy/untangle",
+  "sourceUrl": "https://learn.digitalcommand.co/untangle",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore the five tangles and practical ways to find focus and thrive in a fast-paced digital world.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "contentSection",
+      "_key": "intro",
+      "heading": "Explore the guide",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "intro-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "intro-0-text",
+              "text": "Discover how to overcome the 5 tangles holding you back and thrive in a fast-paced, digital world.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get your free guide",
+        "href": "https://learn.digitalcommand.co/untangle"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "benefits",
+      "heading": "What you’ll learn",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "benefits-0",
+          "title": "Reclaim focus",
+          "description": "Manage your time effectively and reclaim focus."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "benefits-1",
+          "title": "Make decisions",
+          "description": "Make decisions confidently without overthinking."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "benefits-2",
+          "title": "Take action",
+          "description": "Let go of perfectionism and take action."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "benefits-3",
+          "title": "Find opportunities",
+          "description": "Reframe challenges into opportunities."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "benefits-4",
+          "title": "Build trust",
+          "description": "Build trust and foster collaboration for greater success."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "authors",
+      "heading": "Meet the authors",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "authors-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "authors-0-text",
+              "text": "Dr. Brian Lambert and Erich Starrett",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "chapters",
+      "heading": "Chapters",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "chapters-0",
+          "title": "Unraveling the Knots: Discovering Tangles",
+          "description": "Learn how cognitive and emotional barriers develop and recognize the five tangles: Time, More, Waste, Right, and Control."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-1",
+          "title": "Against the Clock: Managing Time Tangles",
+          "description": "Reclaim your schedule, prioritize effectively, and eliminate distractions."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-2",
+          "title": "Information Overload: Navigating More Tangles",
+          "description": "Filter what matters, embrace imperfection, and take confident action with incomplete information."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-3",
+          "title": "The Mirage of Waste: Overcoming Waste Tangles",
+          "description": "Reframe your perspective on effort, set clear goals, and celebrate progress."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-4",
+          "title": "Quest for Perfection: Solving Right Tangles",
+          "description": "Take action despite ambiguity, build tolerance for mistakes, and focus on progress over perfection."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-5",
+          "title": "Focus the Victory: Conquering Control Tangles",
+          "description": "Let go, delegate effectively, and build trust within teams."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-6",
+          "title": "Untangling by Example: The Path Forward",
+          "description": "Explore real-world examples and develop a personalized action plan to sustain progress."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "cta",
+      "heading": "Get your free guide",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "cta-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "cta-0-text",
+              "text": "Download this free guide and start untangling. Discover practical ways to thrive in the digital age.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get your free guide",
+        "href": "https://learn.digitalcommand.co/untangle"
+      }
+    }
+  ]
+}

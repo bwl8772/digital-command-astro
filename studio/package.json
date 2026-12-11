@@ -12,7 +12,8 @@
     "preview:posts": "node scripts/preview-post-conversion.mjs",
     "preview:live-posts": "node --env-file=.env scripts/preview-post-conversion.mjs --live",
     "audit:post-preview": "node scripts/audit-post-preview.mjs",
-    "test:imported-post-input": "node scripts/test-imported-post-input.mjs"
+    "test:imported-post-input": "node scripts/test-imported-post-input.mjs",
+    "test:prepared-sections-input": "node scripts/test-prepared-sections-input.mjs"
   },
   "engines": {
     "node": ">=24.22.1 <25"

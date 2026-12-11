@@ -176,6 +176,14 @@ export type MarketingPage = {
   wordpressId?: number;
   sourceUrl?: string;
   seo?: Seo;
+  sections?: Array<
+    | ({
+        _key: string;
+      } & ContentSection)
+    | ({
+        _key: string;
+      } & FeatureSection)
+  >;
   body?: RichText;
   legacyHtml?: string;
   legacyTemplate?: string;
@@ -194,6 +202,35 @@ export type Seo = {
     _type: "image";
   };
   noIndex?: boolean;
+};
+
+export type FeatureSection = {
+  _type: "featureSection";
+  heading: string;
+  introduction?: string;
+  items: Array<{
+    title: string;
+    description?: string;
+    link?: SectionLink;
+    _type: "featureItem";
+    _key: string;
+  }>;
+};
+
+export type SectionLink = {
+  _type: "sectionLink";
+  label: string;
+  href: string;
+};
+
+export type ContentSection = {
+  _type: "contentSection";
+  heading: string;
+  body?: RichText;
+  image?: Figure;
+  imageSide?: "right" | "left";
+  tone?: "light" | "soft" | "dark";
+  link?: SectionLink;
 };
 
 export type ListBoundary = {
@@ -360,6 +397,9 @@ export type AllSanitySchemaTypes =
   | Author
   | MarketingPage
   | Seo
+  | FeatureSection
+  | SectionLink
+  | ContentSection
   | ListBoundary
   | ContentDivider
   | ContentTable
@@ -378,7 +418,7 @@ export type AllSanitySchemaTypes =
 
 // Source: ../web/src/lib/queries.ts
 // Variable: ROUTABLE_CONTENT_BY_PATH_QUERY
-// Query: *[(_type == "marketingPage" || _type == "post") && path == $path && !(path in $corePaths)][0]{    _id,    _type,    title,    path,    excerpt,    publishedAt,    "authorName": author->name,    heroImage {   alt,  caption,  sourceUrl,  asset->{ _id, url, metadata { lqip, dimensions } } },      seo {    title,    description,    canonicalUrl,    noIndex,    socialImage {      alt,      asset->{ _id, url }    }  },    legacyHtml,    legacyFeaturedImageUrl,    body  }
+// Query: *[(_type == "marketingPage" || _type == "post") && path == $path && !(path in $corePaths)][0]{    _id,    _type,    title,    path,    excerpt,    publishedAt,    "authorName": author->name,    heroImage {   alt,  caption,  sourceUrl,  asset->{ _id, url, metadata { lqip, dimensions } } },      seo {    title,    description,    canonicalUrl,    noIndex,    socialImage {      alt,      asset->{ _id, url }    }  },    legacyHtml,    legacyFeaturedImageUrl,    body,    sections  }
 export type ROUTABLE_CONTENT_BY_PATH_QUERY_RESULT =
   | {
       _id: string;
@@ -405,6 +445,14 @@ export type ROUTABLE_CONTENT_BY_PATH_QUERY_RESULT =
       legacyHtml: string | null;
       legacyFeaturedImageUrl: null;
       body: RichText | null;
+      sections: Array<
+        | ({
+            _key: string;
+          } & ContentSection)
+        | ({
+            _key: string;
+          } & FeatureSection)
+      > | null;
     }
   | {
       _id: string;
@@ -443,6 +491,7 @@ export type ROUTABLE_CONTENT_BY_PATH_QUERY_RESULT =
       legacyHtml: string | null;
       legacyFeaturedImageUrl: string | null;
       body: RichText | null;
+      sections: null;
     }
   | null;
 
@@ -495,7 +544,7 @@ export type ROUTABLE_CONTENT_PATHS_QUERY_RESULT = Array<
 // Query TypeMap
 declare global {
   interface SanityQueries {
-    '\n  *[(_type == "marketingPage" || _type == "post") && path == $path && !(path in $corePaths)][0]{\n    _id,\n    _type,\n    title,\n    path,\n    excerpt,\n    publishedAt,\n    "authorName": author->name,\n    heroImage { \n  alt,\n  caption,\n  sourceUrl,\n  asset->{ _id, url, metadata { lqip, dimensions } }\n },\n    \n  seo {\n    title,\n    description,\n    canonicalUrl,\n    noIndex,\n    socialImage {\n      alt,\n      asset->{ _id, url }\n    }\n  }\n,\n    legacyHtml,\n    legacyFeaturedImageUrl,\n    body\n  }\n': ROUTABLE_CONTENT_BY_PATH_QUERY_RESULT;
+    '\n  *[(_type == "marketingPage" || _type == "post") && path == $path && !(path in $corePaths)][0]{\n    _id,\n    _type,\n    title,\n    path,\n    excerpt,\n    publishedAt,\n    "authorName": author->name,\n    heroImage { \n  alt,\n  caption,\n  sourceUrl,\n  asset->{ _id, url, metadata { lqip, dimensions } }\n },\n    \n  seo {\n    title,\n    description,\n    canonicalUrl,\n    noIndex,\n    socialImage {\n      alt,\n      asset->{ _id, url }\n    }\n  }\n,\n    legacyHtml,\n    legacyFeaturedImageUrl,\n    body,\n    sections\n  }\n': ROUTABLE_CONTENT_BY_PATH_QUERY_RESULT;
     '\n  *[_type == "post" && defined(path)] | order(publishedAt desc) {\n    _id,\n    wordpressId,\n    title,\n    path,\n    excerpt,\n    publishedAt,\n    "authorName": author->name,\n    "authorRef": author._ref,\n    "tagRefs": tags[]._ref,\n    useSanityTags,\n    heroImage { \n  alt,\n  caption,\n  sourceUrl,\n  asset->{ _id, url, metadata { lqip, dimensions } }\n },\n    legacyFeaturedImageUrl\n  }\n': POSTS_QUERY_RESULT;
     '\n  *[(_type == "marketingPage" || _type == "post") && defined(path) && !(path in $corePaths)]{\n    _id,\n    _type,\n    path\n  }\n': ROUTABLE_CONTENT_PATHS_QUERY_RESULT;
   }

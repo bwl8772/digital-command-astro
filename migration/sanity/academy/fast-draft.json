@@ -1,0 +1,120 @@
+{
+  "_id": "drafts.academy.fast",
+  "_type": "marketingPage",
+  "title": "Fast-Track Your Skills: Mastering How to Learn in the Digital Age",
+  "path": "/academy/fast",
+  "sourceUrl": "https://learn.digitalcommand.co/fast",
+  "seo": {
+    "_type": "seo",
+    "description": "Discover tools and strategies for adapting, learning, and applying new skills in a changing workplace.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "contentSection",
+      "_key": "intro",
+      "heading": "Why this guide matters",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "intro-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "intro-0-text",
+              "text": "Discover the tools and strategies you need to stay ahead in a fast-changing world.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "intro-1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "intro-1-text",
+              "text": "Success in today’s dynamic workplace isn’t about knowing everything—it’s about knowing how to adapt, learn, and apply new skills. With evolving technologies, AI, and fast-moving methodologies, staying competitive means embracing learning as a daily commitment.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://lwfiles.mycourse.app/66231412e57161e45bb2d66a-public/835cee0375dbab9345c5ad19cc5ba001.png",
+        "alt": "Cover of Fast-Track Your Skills: Mastering How to Learn in the Digital Age"
+      },
+      "imageSide": "right",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get your free guide",
+        "href": "https://learn.digitalcommand.co/fast"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "chapters",
+      "heading": "Ebook contents",
+      "introduction": "Each chapter is packed with actionable insights and practical exercises designed to make learning an engaging and rewarding journey.",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "chapters-0",
+          "title": "Accountability in Learning",
+          "description": "Learn how to take full ownership of your growth with goal-setting and self-assessment techniques."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-1",
+          "title": "The Mindset of an Accelerated Learner",
+          "description": "Discover how focus, resilience, and adaptability can make learning a lifelong skill."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-2",
+          "title": "Real-World Strategies for Learning in the Workplace",
+          "description": "Explore examples of how successful professionals and organizations adapt and thrive in dynamic environments."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-3",
+          "title": "Overcoming Barriers to Continuous Improvement",
+          "description": "Understand how to tackle challenges like procrastination, fear, and indecision that hold you back."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "cta",
+      "heading": "Get your free guide",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "cta-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "cta-0-text",
+              "text": "Take the first step toward a future-proof career. Learn the skills to adapt, grow, and lead in a digital-first economy.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get your free guide",
+        "href": "https://learn.digitalcommand.co/fast"
+      }
+    }
+  ]
+}
