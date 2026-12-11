@@ -269,6 +269,31 @@ body .site-header .nav-toggle {
   height: auto;
 }
 
+/* Elementor's exported rich HTML no longer has its widget sizing rules. */
+.legacy-html svg {
+  display: inline-block;
+  width: 3rem;
+  height: 3rem;
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+.legacy-html li svg {
+  width: 1em;
+  height: 1em;
+}
+
+.legacy-html {
+  overflow-wrap: anywhere;
+}
+
+.legacy-html pre,
+.legacy-html table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
 .legacy-html iframe {
   width: 100%;
   aspect-ratio: 16 / 9;

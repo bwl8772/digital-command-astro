@@ -1,4 +1,4 @@
-import { readFileSync, readdirSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { getExportedPosts } from './exported-content'
 import { getCategories, getPosts, type BlogCategory } from './sanity'
@@ -23,7 +23,8 @@ export function getWordPressArchives() {
   const tags = new Map<number, TaxonomyArchive>()
   const authors = new Map<number, TaxonomyArchive>()
   const directory = resolve(process.cwd(), '../migration/wordpress-export/posts')
-  for (const file of readdirSync(directory).filter((name) => name.endsWith('.json'))) {
+  const files = existsSync(directory) ? readdirSync(directory).filter((name) => name.endsWith('.json')) : []
+  for (const file of files) {
     const record = JSON.parse(readFileSync(resolve(directory, file), 'utf8'))
     const postId = record.post?.id
     if (typeof postId !== 'number') continue
