@@ -2,10 +2,11 @@
 import BaseLayout from '../layouts/BaseLayout.astro'
 interface Props { title: string; description: string; eyebrow?: string }
 const { title, description, eyebrow = 'AI training for business' } = Astro.props
+const showEyebrow = eyebrow.trim().toLowerCase() !== title.trim().toLowerCase()
 ---
 <BaseLayout title={`${title} | Digital Command`} description={description}>
   <main class="training-page">
-    <header class="training-hero"><div class="training-inner"><p class="training-label">{eyebrow}</p><h1>{title}</h1><p class="training-lede">{description}</p></div></header>
+    <header class="training-hero"><div class="training-inner">{showEyebrow && <p class="training-label">{eyebrow}</p>}<h1>{title}</h1><p class="training-lede">{description}</p></div></header>
     <div class="training-inner training-body"><slot /></div>
   </main>
 </BaseLayout>

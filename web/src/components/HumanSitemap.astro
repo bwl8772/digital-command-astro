@@ -1,0 +1,39 @@
+---
+interface Entry { _type: 'post' | 'marketingPage'; title: string; path: string }
+interface Props { entries: Entry[] }
+const { entries } = Astro.props
+const pages = [
+  ['/', 'Home'], ['/solutions', 'Solutions'], ['/launchpad', 'AI Launchpad'], ['/consulting', 'Consulting'],
+  ['/get-navi', 'Navi AI Orchestrator'], ['/change-management', 'Change management'], ['/expert-network', 'Expert network'],
+  ['/training', 'AI training'], ['/training/claude', 'Claude training'], ['/training/gemini', 'Google Gemini training'],
+  ['/training/microsoft-copilot', 'Microsoft Copilot training'], ['/training/ai-coding-for-business', 'AI coding for business'],
+  ['/resources', 'Resources'], ['/events', 'Events'], ['/webinars', 'Webinars'], ['/blog', 'Blog'],
+  ['/digital-academy', 'Digital Academy'], ['/fellowship', 'Digital Fellowship'], ['/about-us', 'About us'],
+  ['/our-story', 'Our story'], ['/faq', 'Frequently asked questions'], ['/contact', 'Contact'], ['/230k-by-2030', '230k by 2030'],
+]
+const landingPages = entries.filter(entry => entry._type === 'marketingPage' && entry.path !== '/sitemap')
+const posts = entries.filter(entry => entry._type === 'post')
+---
+
+<div class="human-sitemap">
+  <section aria-labelledby="sitemap-pages">
+    <h2 id="sitemap-pages">Pages</h2>
+    <ul>{pages.map(([path, title]) => <li><a href={path}>{title}</a></li>)}</ul>
+  </section>
+  {landingPages.length > 0 && <section aria-labelledby="sitemap-resources">
+    <h2 id="sitemap-resources">More resources</h2>
+    <ul>{landingPages.map(entry => <li><a href={entry.path}>{entry.title}</a></li>)}</ul>
+  </section>}
+  {posts.length > 0 && <section aria-labelledby="sitemap-articles">
+    <h2 id="sitemap-articles">Articles</h2>
+    <ul>{posts.map(entry => <li><a href={entry.path}>{entry.title}</a></li>)}</ul>
+  </section>}
+</div>
+
+<style>
+  .human-sitemap { max-width: 1100px; margin: 0 auto; }
+  section + section { margin-top: 3rem; }
+  h2 { color: var(--navy); }
+  ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .75rem 2rem; padding-left: 1.25rem; }
+  a { overflow-wrap: anywhere; }
+</style>

@@ -66,3 +66,9 @@ export function getSitemapContentPaths() {
     *[_type in ["marketingPage", "post"] && defined(path) && !(path in $corePaths) && seo.noIndex != true && !defined(seo.canonicalUrl)]{path}
   `, { corePaths: [...CORE_PAGE_PATHS] })
 }
+
+export function getHumanSitemapContent() {
+  return sanityClient.fetch<Array<{ _type: 'post' | 'marketingPage'; title: string; path: string }>>(`
+    *[_type in ["marketingPage", "post"] && defined(path) && defined(title) && !(path in $corePaths) && seo.noIndex != true && !defined(seo.canonicalUrl) && (length(legacyHtml) > 0 || length(body) > 0)] | order(title asc){_type, title, path}
+  `, { corePaths: [...CORE_PAGE_PATHS] })
+}

@@ -2,8 +2,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro'
 import NotFound from '../components/NotFound.astro'
 import PortableBody from '../components/PortableBody.astro'
+import HumanSitemap from '../components/HumanSitemap.astro'
 import { getExportedDocuments } from '../lib/exported-content'
-import { getRoutableContentByPath, getRoutableContentPaths } from '../lib/sanity'
+import { getHumanSitemapContent, getRoutableContentByPath, getRoutableContentPaths } from '../lib/sanity'
 import { normalizeSitePath, paramFromSitePath } from '../lib/paths'
 import { normalizeLegacyHtml, removeSwitchDemoTestimonials } from '../lib/legacy-html'
 import { contentDescription } from '../lib/seo'
@@ -42,9 +43,17 @@ const { doc } = Astro.props
 const descriptionOverrides: Record<string, string> = {
   '/calendar': 'Find upcoming Digital Command events and opportunities to learn about digital skills and transformation.',
   '/fieldguide': 'Explore the AI Lead Field Guide, a companion to Dr. Brian Lambert’s book with frameworks for AI and digital leadership.',
+  '/sitemap': 'Find Digital Command pages, resources, training, and articles in one place.',
 }
 const description = doc && (descriptionOverrides[doc.path] || contentDescription(doc.title, doc.excerpt, doc.legacyHtml, 'body' in doc ? doc.body : undefined))
 const legacyHtml = doc?.path === '/switch' ? removeSwitchDemoTestimonials(doc.legacyHtml || '') : doc?.legacyHtml || ''
+const hasBody = doc && 'body' in doc && Array.isArray(doc.body) && doc.body.length > 0
+const useSitemapFallback = doc?.path === '/sitemap' && !hasBody && !legacyHtml.trim()
+const sitemapEntries = useSitemapFallback
+  ? import.meta.env.CONTENT_SOURCE === 'export'
+    ? getExportedDocuments().filter(entry => entry.legacyHtml.trim()).sort((a, b) => a.title.localeCompare(b.title))
+    : await getHumanSitemapContent()
+  : []
 ---
 
 {!doc ? (
@@ -62,7 +71,9 @@ const legacyHtml = doc?.path === '/switch' ? removeSwitchDemoTestimonials(doc.le
         )}
       </header>
       <div class="content-shell">
-        {'body' in doc && Array.isArray(doc.body) && doc.body.length ? (
+        {useSitemapFallback ? (
+          <HumanSitemap entries={sitemapEntries} />
+        ) : 'body' in doc && Array.isArray(doc.body) && doc.body.length ? (
           <PortableBody value={doc.body} />
         ) : (
           <div class="prose legacy-html" set:html={localizeWordPressAssets(normalizeLegacyHtml(legacyHtml, doc.path))} />
