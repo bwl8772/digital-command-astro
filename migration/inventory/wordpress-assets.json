@@ -596,8 +596,8 @@
   {
     "path": "/wp-content/plugins/gum-elementor-addon//css/owl.carousel.css",
     "source": "https://digitalcommand.co/wp-content/plugins/gum-elementor-addon//css/owl.carousel.css?ver=7.1.4",
-    "bytes": 4834,
-    "sha256": "b608653bf5b7af2dfa8443f9f149f6ae1d3b01f70cb7c010340b55f8a0d4f9e1"
+    "bytes": 4768,
+    "sha256": "663d4add1fb90d0fd752fe315b049eaab5a891cbc532b721db501fcb3a078e6f"
   },
   {
     "path": "/wp-content/plugins/gum-elementor-addon//css/owl.video.play.png",

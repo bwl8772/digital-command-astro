@@ -23,6 +23,7 @@ const descriptionOverrides: Record<string, string> = {
   '/digital-training': 'Build the digital skills and confidence to lead change and thrive in the digital economy with Digital Command training.',
 }
 const description = descriptionOverrides[page.path] || page.description
+const head = localizeWordPressAssets(page.head).replace(/<link\b[^>]*\bid=["']astra-addon-css-css["'][^>]*>/gi, '')
 const body = localizeWordPressAssets(page.body.replaceAll(
   '/wp-content/uploads/2024/11/elementor/thumbs/Brad-Southwell-e1734731740169-150x150.jpeg',
   '/wp-content/uploads/2024/11/Brad-Southwell-e1734731740169.jpeg',
@@ -30,7 +31,13 @@ const body = localizeWordPressAssets(page.body.replaceAll(
   '/wp-content/uploads/2024/11/Allan-Mills2.png',
   '/wp-content/uploads/2024/10/Allan-Mills2.png',
 )).replace(
-  /href=(["'])(https?:\/\/wordpress-1565623-6085193\.cloudwaysapps\.com\/[^"']*)\1/gi,
+  /<a\b[^>]*\bhref=["']https?:\/\/(?:www\.)?wordpress-1565623-6085193\.cloudwaysapps\.com\/certifications\/?["'][^>]*>[\s\S]*?<\/a>/gi,
+  '',
+).replace(
+  /href=(["'])https?:\/\/learn\.wordpress-1565623-6085193\.cloudwaysapps\.com([^"']*)\1/gi,
+  (_original, quote, path) => `href=${quote}https://learn.digitalcommand.co${path}${quote}`,
+).replace(
+  /href=(["'])(https?:\/\/(?:www\.)?wordpress-1565623-6085193\.cloudwaysapps\.com\/[^"']*)\1/gi,
   (original, quote, address) => {
     const url = new URL(address)
     return isCorePagePath(url.pathname)
@@ -48,7 +55,7 @@ const body = localizeWordPressAssets(page.body.replaceAll(
     <title>{page.title}</title>
     {description && <meta name="description" content={description} />}
     <link rel="canonical" href={page.canonical || new URL(page.path, Astro.site)} />
-    <Fragment set:html={localizeWordPressAssets(page.head)} />
+    <Fragment set:html={head} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="alternate icon" href="/favicon.ico" />
     <style is:global>

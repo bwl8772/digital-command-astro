@@ -7,6 +7,7 @@ export function normalizeLegacyHtml(html: string) {
     .replace(/^\s*<ul>\s*<li>\s*Home\s*<\/li>\s*<li>\s*<svg\b[^>]*>[\s\S]*?<\/svg>\s*<\/li>\s*<\/ul>/i, '')
     .replace(/(<a\b[^>]*\bhref=)(["'])https?:\/\/command\s+academy\/?\2/gi, '$1$2/digital-academy$2')
     .replace(/(<a\b[^>]*\bhref=)(["'])#\2([^>]*>\s*Digital Command\s*<\/a>)/gi, '$1$2/$2$3')
+    .replace(/(<a\b[^>]*\bhref=)(["'])https?:\/\/(?:www\.)?digitalcommand\.co\/untangle\/?\2([^>]*>\s*The Ai Lead\s*<\/a>)/gi, '$1$2https://drbrianlambert.com/ai-lead/$2$3')
     // The shared page hero supplies the document's h1.
     .replace(/<(\/?)h1(?=[\s>])/gi, '<$1h2')
 }

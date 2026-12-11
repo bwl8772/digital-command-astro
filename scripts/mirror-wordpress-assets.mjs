@@ -98,6 +98,8 @@ for (const item of results.filter((record) => !record.error && extname(record.pa
     try {
       const url = new URL(value, item.source)
       if (!['digitalcommand.co', 'www.digitalcommand.co'].includes(url.hostname)) return value
+      if (url.pathname.replace(/\/{2,}/g, '/') === '/wp-content/plugins/gum-elementor-addon/css/owl.video.play.png') return '/images/video-play.svg'
+      if (!/^\/wp-(?:content|includes)\//.test(url.pathname)) return value
       return available.has(url.pathname) ? `${url.pathname}${url.search}${url.hash}` : url.href
     } catch { return value }
   }
