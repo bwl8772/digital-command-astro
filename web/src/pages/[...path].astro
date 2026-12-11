@@ -4,6 +4,7 @@ import PortableBody from '../components/PortableBody.astro'
 import { getExportedDocuments } from '../lib/exported-content'
 import { getRoutableContentByPath, getRoutableContentPaths } from '../lib/sanity'
 import { normalizeSitePath, paramFromSitePath } from '../lib/paths'
+import { normalizeLegacyHtml } from '../lib/legacy-html'
 
 export async function getStaticPaths() {
   if (import.meta.env.CONTENT_SOURCE === 'export') {
@@ -50,7 +51,7 @@ const { doc } = Astro.props
         {'body' in doc && Array.isArray(doc.body) && doc.body.length ? (
           <PortableBody value={doc.body} />
         ) : (
-          <div class="prose legacy-html" set:html={doc.legacyHtml || ''} />
+          <div class="prose legacy-html" set:html={normalizeLegacyHtml(doc.legacyHtml || '')} />
         )}
       </div>
     </article>

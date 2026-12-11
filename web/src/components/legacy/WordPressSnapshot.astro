@@ -1,4 +1,5 @@
 ---
+import { isCorePagePath } from '../../lib/paths'
 interface Snapshot {
   source: string
   path: string
@@ -16,6 +17,15 @@ interface Props {
 }
 
 const { page } = Astro.props
+const body = page.body.replace(
+  /href=(["'])(https?:\/\/wordpress-1565623-6085193\.cloudwaysapps\.com\/[^"']*)\1/gi,
+  (original, quote, address) => {
+    const url = new URL(address)
+    return isCorePagePath(url.pathname)
+      ? `href=${quote}${url.pathname}${url.search}${url.hash}${quote}`
+      : original
+  },
+)
 ---
 
 <!doctype html>
@@ -29,6 +39,10 @@ const { page } = Astro.props
     <Fragment set:html={page.head} />
     <style is:global>
       html, body { margin: 0; min-height: 100%; }
+
+      /* Elementor marks entrance-animation targets invisible until its runtime
+         reveals them. The static Astro rendering does not load that runtime. */
+      .elementor-invisible { visibility: visible !important; }
 
       body.elementor-page #content > .ast-container,
       body.ast-page-builder-template #content > .ast-container {
@@ -135,14 +149,26 @@ const { page } = Astro.props
       }
 
       @media (max-width: 1024px) {
+        nav.elementor-nav-menu--dropdown.elementor-active {
+          position: fixed !important;
+          top: var(--dc-menu-top, 80px) !important;
+          left: 0 !important;
+          width: 100% !important;
+          max-height: calc(100vh - var(--dc-menu-top, 80px));
+          overflow-y: auto;
+          z-index: 9999;
+        }
+
         .elementor-nav-menu .menu-item-has-children.is-submenu-open > .sub-menu {
-          display: block;
+          display: block !important;
+          position: static !important;
+          width: auto !important;
         }
       }
     </style>
   </head>
   <body class={page.bodyClass} data-snapshot-source={page.source}>
-    <Fragment set:html={page.body} />
+    <Fragment set:html={body} />
     <script is:inline>
       document.querySelectorAll('[data-static-form]').forEach((form) => {
         form.addEventListener('submit', (event) => {
@@ -161,8 +187,14 @@ const { page } = Astro.props
       document.querySelectorAll('.elementor-menu-toggle').forEach((toggle) => {
         const toggleMenu = () => {
           const menu = toggle.closest('.elementor-widget-nav-menu')
-          const dropdown = menu?.querySelector('.elementor-nav-menu--dropdown')
+          const dropdown = menu?.querySelector('nav.elementor-nav-menu--dropdown')
           const open = toggle.getAttribute('aria-expanded') === 'true'
+          if (!open && dropdown instanceof HTMLElement) {
+            const header = toggle.closest('.elementor-location-header')
+            const top = header ? Math.max(0, header.getBoundingClientRect().bottom) : toggle.getBoundingClientRect().bottom
+            dropdown.style.setProperty('--dc-menu-top', `${Math.ceil(top)}px`)
+            dropdown.querySelectorAll('a[tabindex="-1"]').forEach((link) => link.removeAttribute('tabindex'))
+          }
           toggle.setAttribute('aria-expanded', String(!open))
           toggle.classList.toggle('elementor-active', !open)
           dropdown?.classList.toggle('elementor-active', !open)
@@ -178,18 +210,31 @@ const { page } = Astro.props
       })
 
       document.querySelectorAll('.elementor-nav-menu .menu-item-has-children > a .sub-arrow').forEach((arrow) => {
-        arrow.addEventListener('click', (event) => {
+        const link = arrow.closest('a')
+        const legacyToggle = link?.querySelector('.dropdown-menu-toggle')
+        legacyToggle?.setAttribute('aria-hidden', 'true')
+        legacyToggle?.setAttribute('tabindex', '-1')
+        arrow.setAttribute('role', 'button')
+        arrow.setAttribute('tabindex', '0')
+        arrow.setAttribute('aria-label', `Toggle ${link?.textContent.trim() || 'navigation'} submenu`)
+        arrow.setAttribute('aria-expanded', 'false')
+
+        const toggleSubmenu = (event) => {
           if (!window.matchMedia('(max-width: 1024px)').matches) return
           event.preventDefault()
           event.stopPropagation()
 
           const item = arrow.closest('.menu-item-has-children')
-          const link = arrow.closest('a')
           const submenu = item?.querySelector(':scope > .sub-menu')
           const open = item?.classList.contains('is-submenu-open') ?? false
           item?.classList.toggle('is-submenu-open', !open)
           link?.setAttribute('aria-expanded', String(!open))
+          arrow.setAttribute('aria-expanded', String(!open))
           submenu?.setAttribute('aria-hidden', String(open))
+        }
+        arrow.addEventListener('click', toggleSubmenu)
+        arrow.addEventListener('keydown', (event) => {
+          if (event.key === 'Enter' || event.key === ' ') toggleSubmenu(event)
         })
       })
 
