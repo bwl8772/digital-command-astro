@@ -8,7 +8,10 @@
     "build": "sanity build",
     "schema:extract": "sanity schema extract --enforce-required-fields --force",
     "typegen": "sanity schema extract --enforce-required-fields --force && sanity typegen generate",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "preview:posts": "node scripts/preview-post-conversion.mjs",
+    "preview:live-posts": "node --env-file=.env scripts/preview-post-conversion.mjs --live",
+    "audit:post-preview": "node scripts/audit-post-preview.mjs"
   },
   "engines": {
     "node": ">=24.22.1 <25"
@@ -24,9 +27,11 @@
     "styled-components": "^6.6.0"
   },
   "devDependencies": {
+    "@portabletext/html": "2.0.2",
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
+    "jsdom": "29.1.1",
     "typescript": "^7.0.2"
   }
 }

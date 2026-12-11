@@ -2,6 +2,7 @@
 import '../styles/global.css'
 import SiteFooter from '../components/SiteFooter.astro'
 import SiteHeader from '../components/SiteHeader.astro'
+import { absoluteSocialImage, robotsDirective } from '../lib/seo'
 
 interface Seo {
   title?: string | null
@@ -14,35 +15,42 @@ interface Seo {
 interface Props {
   title: string
   description?: string | null
+  image?: string | null
   seo?: Seo | null
   socialType?: 'website' | 'article'
 }
 
-const { title, description, seo, socialType = 'website' } = Astro.props
+const { title, description, image, seo, socialType = 'website' } = Astro.props
 const pageTitle = seo?.title || title
-const pageDescription = seo?.description || description || ''
+const pageDescription = seo?.description || description || `${pageTitle}. Digital Command helps people lead digital change.`
 const canonical = seo?.canonicalUrl || new URL(Astro.url.pathname, Astro.site).toString()
+const socialImage = absoluteSocialImage(seo?.socialImage?.asset?.url || image, Astro.site)
+const socialImageAlt = seo?.socialImage?.alt || pageTitle
 ---
 
 <html lang="en">
   <head>
+    <slot name="head" />
     <meta charset="utf-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="alternate icon" href="/favicon.ico" />
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
     <title>{pageTitle}</title>
-    {pageDescription && <meta name="description" content={pageDescription} />}
+    <meta name="description" content={pageDescription} />
+    <meta name="robots" content={robotsDirective(seo?.noIndex)} />
     <link rel="canonical" href={canonical} />
     <meta property="og:site_name" content="Digital Command" />
     <meta property="og:type" content={socialType} />
     <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
     <meta property="og:url" content={canonical} />
-    {pageDescription && <meta property="og:description" content={pageDescription} />}
-    {seo?.socialImage?.asset?.url && <meta property="og:image" content={seo.socialImage.asset.url} />}
-    {seo?.socialImage?.alt && <meta property="og:image:alt" content={seo.socialImage.alt} />}
-    <meta name="twitter:card" content={seo?.socialImage?.asset?.url ? 'summary_large_image' : 'summary'} />
-    {seo?.noIndex && <meta name="robots" content="noindex, nofollow" />}
+    <meta property="og:image" content={socialImage} />
+    <meta property="og:image:alt" content={socialImageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={socialImage} />
   </head>
   <body>
     <SiteHeader />

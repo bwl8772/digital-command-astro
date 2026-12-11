@@ -8,10 +8,19 @@ import { normalizeSitePath, paramFromSitePath } from '../lib/paths'
 import { normalizeLegacyHtml, removeSwitchDemoTestimonials } from '../lib/legacy-html'
 import { contentDescription } from '../lib/seo'
 import { localizeWordPressAssets } from '../lib/wordpress-assets'
+import { readFileSync } from 'node:fs'
 
 export async function getStaticPaths() {
   if (import.meta.env.CONTENT_SOURCE === 'export') {
-    return getExportedDocuments().map((doc) => ({ params: { path: paramFromSitePath(doc.path) }, props: { doc } }))
+    // Opt-in, local review only. Production Sanity builds never use this file.
+    const previewFile = import.meta.env.CONVERSION_PREVIEW_FILE
+    const preview = previewFile ? JSON.parse(readFileSync(previewFile, 'utf8')) as { posts: Array<{ id: string; path: string; body: unknown[] }> } : null
+    const candidates = new Map(preview?.posts.map(post => [post.id, post]) || [])
+    return getExportedDocuments().map((doc) => {
+      const candidate = doc._type === 'post' && doc.wordpressId != null ? candidates.get(`wordpress.post.${doc.wordpressId}`) : null
+      if (candidate && candidate.path !== doc.path) throw new Error(`Conversion preview path mismatch for ${candidate.id}`)
+      return { params: { path: paramFromSitePath(doc.path) }, props: { doc: candidate ? { ...doc, body: candidate.body } : doc } }
+    })
   }
   const routes = await getRoutableContentPaths()
   if (!routes.length) throw new Error('Sanity has no published landing pages or posts. Import and verify the WordPress content before building, or use CONTENT_SOURCE=export for an offline preview.')
@@ -24,7 +33,7 @@ export async function getStaticPaths() {
     if (!content) throw new Error(`Sanity document missing at ${path}`)
     return { params: { path: paramFromSitePath(path) }, props: { doc: {
       ...content,
-      imageUrl: content.heroImage?.asset?.url || (content.legacyFeaturedImageUrl ? localizeWordPressAssets(content.legacyFeaturedImageUrl) : null),
+      imageUrl: content.heroImage?.asset?.url || (content.heroImage?.sourceUrl || content.legacyFeaturedImageUrl ? localizeWordPressAssets(content.heroImage?.sourceUrl || content.legacyFeaturedImageUrl || '') : null),
     } } }
   }))
 }
@@ -39,7 +48,7 @@ const legacyHtml = doc?.path === '/switch' ? removeSwitchDemoTestimonials(doc.le
     <NotFound />
   </BaseLayout>
 ) : (
-  <BaseLayout title={doc.title} description={description} seo={'seo' in doc ? doc.seo : null} socialType={doc._type === 'post' ? 'article' : 'website'}>
+  <BaseLayout title={doc.title} description={description} image={doc.imageUrl} seo={'seo' in doc ? doc.seo : null} socialType={doc._type === 'post' ? 'article' : 'website'}>
     <article class:list={['content-page', doc._type === 'post' ? 'blog-post' : 'marketing-page']}>
       <header class:list={['page-hero', doc.imageUrl && 'has-image']} style={doc.imageUrl ? `--hero-image: url('${doc.imageUrl}')` : undefined}>
         <p class="eyebrow">{doc._type === 'post' ? 'Digital Command Blog' : 'Digital Command'}</p>
@@ -52,7 +61,7 @@ const legacyHtml = doc?.path === '/switch' ? removeSwitchDemoTestimonials(doc.le
         {'body' in doc && Array.isArray(doc.body) && doc.body.length ? (
           <PortableBody value={doc.body} />
         ) : (
-          <div class="prose legacy-html" set:html={localizeWordPressAssets(normalizeLegacyHtml(legacyHtml))} />
+          <div class="prose legacy-html" set:html={localizeWordPressAssets(normalizeLegacyHtml(legacyHtml, doc.path))} />
         )}
       </div>
     </article>

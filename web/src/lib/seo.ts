@@ -13,6 +13,23 @@ function plainText(value: string) {
     .trim()
 }
 
+export const DEFAULT_SOCIAL_IMAGE = '/images/digital-command-social.png'
+
+const INDEXABLE_ROBOTS = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+
+export function robotsDirective(noIndex?: boolean | null) {
+  return noIndex ? 'noindex, nofollow' : INDEXABLE_ROBOTS
+}
+
+export function absoluteSocialImage(image: string | null | undefined, site?: URL | string | null) {
+  return new URL(image?.trim() || DEFAULT_SOCIAL_IMAGE, site || 'https://digitalcommand.co').href
+}
+
+export function snapshotSocialImage(html: string) {
+  const urls = [...html.matchAll(/(?:src|data-src)=["']([^"']+\.(?:png|jpe?g|webp)(?:\?[^"']*)?)["']/gi)].map((match) => match[1])
+  return urls.find((url) => /(?:1024|1200|1536|1600|1920|2048)/.test(url) && !/logo|icon|sprite|thumb/i.test(url)) || DEFAULT_SOCIAL_IMAGE
+}
+
 /** Prefer editorial metadata, then use a meaningful paragraph from the page. */
 export function contentDescription(title: string, excerpt?: string | null, html?: string | null, body?: unknown) {
   const blocks = Array.isArray(body) ? body : []

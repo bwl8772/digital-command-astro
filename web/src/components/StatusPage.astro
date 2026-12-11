@@ -1,0 +1,25 @@
+---
+interface Link {
+  href: string
+  label: string
+}
+
+interface Props {
+  title: string
+  copy: string
+  links: Link[]
+}
+
+const { title, copy, links } = Astro.props
+---
+
+<main class="not-found-page">
+  <header class="page-hero compact-hero">
+    <p class="eyebrow">Digital Command</p>
+    <h1>{title}</h1>
+    <p class="not-found-copy">{copy}</p>
+    <div class="not-found-actions">
+      {links.map((link) => <a href={link.href}>{link.label}</a>)}
+    </div>
+  </header>
+</main>

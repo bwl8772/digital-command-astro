@@ -97,20 +97,47 @@ const video = defineType({
   preview: { select: { title: 'title', subtitle: 'url' } },
 })
 
+const contentTable = defineType({
+  name: 'contentTable', title: 'Table', type: 'object',
+  fields: [
+    defineField({ name: 'caption', title: 'Caption', type: 'string' }),
+    defineField({ name: 'headerRow', title: 'First row contains column headings', type: 'boolean', initialValue: true }),
+    defineField({ name: 'rowHeaders', title: 'First column contains row headings', type: 'boolean', initialValue: false }),
+    defineField({
+      name: 'rows', title: 'Rows', type: 'array',
+      of: [defineArrayMember({
+        name: 'tableRow', title: 'Row', type: 'object',
+        fields: [defineField({ name: 'cells', title: 'Cells', type: 'array', of: [defineArrayMember({ type: 'text', rows: 2 })], validation: rule => rule.required().min(1) })],
+        preview: { select: { cells: 'cells' }, prepare: ({ cells }) => ({ title: Array.isArray(cells) ? cells.join(' | ') : 'Row' }) },
+      })],
+      validation: rule => rule.required().min(1),
+    }),
+  ],
+  preview: { select: { title: 'caption' }, prepare: ({ title }) => ({ title: title || 'Table' }) },
+})
+
+const contentDivider = defineType({ name: 'contentDivider', title: 'Divider', type: 'object', fields: [defineField({ name: 'label', title: 'Editor label', type: 'string', description: 'Optional label for identifying this divider in Studio; not displayed on the site.' })], preview: { prepare: () => ({ title: 'Divider' }) } })
+
 const richText = defineType({
   name: 'richText', title: 'Rich text', type: 'array',
   of: [
     defineArrayMember({
       type: 'block',
+      styles: ['normal', 'h2', 'h3', 'h4', 'h5', 'h6', 'blockquote'].map(value => ({ title: value === 'normal' ? 'Normal' : value === 'blockquote' ? 'Quote' : value.toUpperCase(), value })),
       marks: {
         annotations: [defineArrayMember({
           name: 'link', type: 'object', title: 'Link',
-          fields: [defineField({ name: 'href', title: 'URL or site path', type: 'string', validation: rule => rule.required() })],
+          fields: [
+            defineField({ name: 'href', title: 'URL or site path', type: 'string', validation: rule => rule.required() }),
+            defineField({ name: 'openInNewTab', title: 'Open in a new tab', type: 'boolean', initialValue: false }),
+          ],
         })],
       },
     }),
     defineArrayMember({ type: 'figure' }),
     defineArrayMember({ type: 'videoEmbed' }),
+    defineArrayMember({ type: 'contentTable' }),
+    defineArrayMember({ type: 'contentDivider' }),
   ],
 })
 
@@ -127,7 +154,7 @@ const marketingPage = defineType({
   description: 'Campaign and marketing pages rendered by Astro from Sanity content. Core website pages live in the Astro codebase.',
   fields: [
     ...sharedFields,
-    defineField({ name: 'body', title: 'Content', type: 'richText' }),
+    defineField({ name: 'body', title: 'Content', type: 'richText', description: 'Adding content here replaces the entire imported WordPress page on the website. Copy and review all existing content before publishing.' }),
     defineField({ name: 'legacyHtml', title: 'Imported WordPress HTML', type: 'text', rows: 12, readOnly: true, description: 'Sanitized migration source. Replace with structured content as pages are redesigned.' }),
     defineField({ name: 'legacyTemplate', title: 'WordPress template', type: 'string', readOnly: true }),
   ],
@@ -138,6 +165,17 @@ const author = defineType({
   name: 'author', title: 'Author', type: 'document',
   fields: [
     defineField({ name: 'name', title: 'Name', type: 'string', validation: rule => rule.required() }),
+    defineField({
+      name: 'slug', title: 'Author archive URL', type: 'slug',
+      description: 'New authors need a unique URL for their article archive. Imported authors retain their existing URLs.',
+      options: { source: 'name', maxLength: 96 },
+      readOnly: ({ document }) => Boolean(document?.wordpressId),
+      validation: rule => rule.custom((value, context) => {
+        if (context.document?.wordpressId) return true
+        if (!value?.current) return 'Generate an archive URL for this author.'
+        return /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value.current) || 'Use lowercase letters, numbers, and single hyphens.'
+      }),
+    }),
     defineField({ name: 'bio', title: 'Biography', type: 'text' }),
     defineField({ name: 'image', title: 'Photo', type: 'figure' }),
     defineField({ name: 'wordpressId', title: 'WordPress ID', type: 'number', readOnly: true }),
@@ -153,6 +191,19 @@ const category = defineType({
   ],
 })
 
+const tag = defineType({
+  name: 'tag', title: 'Blog tag', type: 'document',
+  fields: [
+    defineField({ name: 'title', title: 'Title', type: 'string', validation: rule => rule.required() }),
+    defineField({
+      name: 'slug', title: 'Archive URL', type: 'slug', options: { source: 'title', maxLength: 96 },
+      description: 'For an existing WordPress tag, use its existing URL slug to retain its archive.',
+      validation: rule => rule.required().custom(value => !value?.current || /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value.current) || 'Use lowercase letters, numbers, and single hyphens.'),
+    }),
+  ],
+  preview: { select: { title: 'title', subtitle: 'slug.current' } },
+})
+
 const post = defineType({
   name: 'post', title: 'Blog post', type: 'document',
   fields: [
@@ -160,13 +211,15 @@ const post = defineType({
     defineField({ name: 'publishedAt', title: 'Original publication date', type: 'datetime' }),
     defineField({ name: 'author', title: 'Author', type: 'reference', to: [{ type: 'author' }] }),
     defineField({ name: 'categories', title: 'Categories', type: 'array', of: [defineArrayMember({ type: 'reference', to: [{ type: 'category' }] })] }),
+    defineField({ name: 'tags', title: 'Tags', type: 'array', of: [defineArrayMember({ type: 'reference', to: [{ type: 'tag' }] })], description: 'For an imported post, select every tag before enabling Sanity tags below.' }),
+    defineField({ name: 'useSanityTags', title: 'Use these tags for this imported post', type: 'boolean', initialValue: false, hidden: ({ document }) => !document?.wordpressId, description: 'Turn on only after selecting all tags for this post. Until then, the original WordPress tags remain in use.' }),
     defineField({ name: 'excerpt', title: 'Excerpt', type: 'text', rows: 3 }),
     defineField({ name: 'heroImage', title: 'Featured image', type: 'figure' }),
     defineField({ name: 'legacyFeaturedImageUrl', title: 'Imported featured image URL', type: 'url', readOnly: true }),
-    defineField({ name: 'body', title: 'Article', type: 'richText' }),
+    defineField({ name: 'body', title: 'Article', type: 'richText', description: 'Adding content here replaces the entire imported WordPress article on the website. Copy and review all existing content before publishing.' }),
     defineField({ name: 'legacyHtml', title: 'Imported WordPress HTML', type: 'text', rows: 12, readOnly: true, description: 'Sanitized migration source. Replace with Portable Text after import review.' }),
   ],
   preview: { select: { title: 'title', subtitle: 'path', media: 'heroImage' } },
 })
 
-export const schemaTypes = [seo, figure, video, richText, marketingPage, author, category, post]
+export const schemaTypes = [seo, figure, video, contentTable, contentDivider, richText, marketingPage, author, category, tag, post]

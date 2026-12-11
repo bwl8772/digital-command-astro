@@ -22,12 +22,27 @@ interface SanityPostSummary {
   path: string
   excerpt?: string | null
   publishedAt?: string | null
-  heroImage?: { asset?: { url?: string | null } | null } | null
+  authorRef?: string | null
+  tagRefs?: string[] | null
+  useSanityTags?: boolean | null
+  heroImage?: { sourceUrl?: string | null; asset?: { url?: string | null } | null } | null
   legacyFeaturedImageUrl?: string | null
 }
 
 export function getPosts() {
   return sanityClient.fetch<SanityPostSummary[]>(POSTS_QUERY)
+}
+
+export function getAuthors() {
+  return sanityClient.fetch<Array<{ _id: string; name: string; slug: string }>>(
+    `*[_type == "author" && defined(slug.current)]{_id, name, "slug": slug.current}`,
+  )
+}
+
+export function getTags() {
+  return sanityClient.fetch<Array<{ _id: string; title: string; slug: string }>>(
+    `*[_type == "tag" && defined(slug.current)]{_id, title, "slug": slug.current}`,
+  )
 }
 
 export interface BlogCategory {

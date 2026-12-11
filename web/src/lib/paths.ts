@@ -19,6 +19,8 @@ export const CORE_PAGE_PATHS = [
   '/contact',
   '/230k-by-2030',
   '/404',
+  '/500',
+  '/3xx',
 ] as const
 
 export function normalizeSitePath(path = '') {

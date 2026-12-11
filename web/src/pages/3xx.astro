@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import StatusPage from '../components/StatusPage.astro'
+
+interface Props {
+  from?: string
+  to?: string
+  status?: number
+  delay?: number
+}
+
+const { from = 'this address', to = '/', status = 301, delay = 0 } = Astro.props as Props
+const permanent = status === 301 || status === 308
+---
+
+<BaseLayout title="Page moved | Digital Command" description="This Digital Command page has moved." seo={{ noIndex: true }}>
+  <meta slot="head" http-equiv="refresh" content={`${delay};url=${to}`} />
+  <StatusPage
+    title={permanent ? 'This page has moved' : 'This page has a new address'}
+    copy={permanent
+      ? `Digital Command moved ${from} to a new address.`
+      : `Digital Command is sending ${from} to a new address.`}
+    links={[
+      { href: to, label: 'Continue' },
+      { href: '/', label: 'Back to home' },
+      { href: '/solutions', label: 'Solutions' },
+    ]}
+  />
+</BaseLayout>

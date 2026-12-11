@@ -1,12 +1,13 @@
-<main class="not-found-page">
-  <header class="page-hero compact-hero">
-    <p class="eyebrow">Digital Command</p>
-    <h1>Page not found</h1>
-    <p class="not-found-copy">This address is not part of Digital Command. Return home, or continue with solutions and the blog.</p>
-    <div class="not-found-actions">
-      <a href="/">Back to home</a>
-      <a href="/solutions">Solutions</a>
-      <a href="/blog">Blog</a>
-    </div>
-  </header>
-</main>
+---
+import StatusPage from './StatusPage.astro'
+---
+
+<StatusPage
+  title="Page not found"
+  copy="This address is not part of Digital Command. Return home, or continue with solutions and the blog."
+  links={[
+    { href: '/', label: 'Back to home' },
+    { href: '/solutions', label: 'Solutions' },
+    { href: '/blog', label: 'Blog' },
+  ]}
+/>

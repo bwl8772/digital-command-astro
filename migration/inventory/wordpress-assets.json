@@ -600,11 +600,6 @@
     "sha256": "663d4add1fb90d0fd752fe315b049eaab5a891cbc532b721db501fcb3a078e6f"
   },
   {
-    "path": "/wp-content/plugins/gum-elementor-addon//css/owl.video.play.png",
-    "source": "https://digitalcommand.co/wp-content/plugins/gum-elementor-addon//css/owl.video.play.png",
-    "error": "HTTP 404"
-  },
-  {
     "path": "/wp-content/plugins/gum-elementor-addon/css/style.css",
     "source": "https://digitalcommand.co/wp-content/plugins/gum-elementor-addon/css/style.css?ver=7.1.4",
     "bytes": 59963,
@@ -4181,11 +4176,6 @@
     "sha256": "e7374cc8a1aaa2b288c8fa6f86043cfcf01800692fd33443365b82f0678c9839"
   },
   {
-    "path": "/wp-content/uploads/2025/02/courier-writes-out-the-receipt-of-the-package-1.jpg",
-    "source": "https://digitalcommand.co/wp-content/uploads/2025/02/courier-writes-out-the-receipt-of-the-package-1.jpg",
-    "error": "HTTP 404"
-  },
-  {
     "path": "/wp-content/uploads/2025/02/DALL%C2%B7E-2025-02-02-19.34.42-A-digital-painting-of-purple-collar-workers-representing-creative-and-tech-driven-professionals-collaborating-in-a-futuristic-office-space.-The-wo-1024x585.webp",
     "source": "https://digitalcommand.co/wp-content/uploads/2025/02/DALL%C2%B7E-2025-02-02-19.34.42-A-digital-painting-of-purple-collar-workers-representing-creative-and-tech-driven-professionals-collaborating-in-a-futuristic-office-space.-The-wo-1024x585.webp",
     "bytes": 164604,
@@ -4580,11 +4570,6 @@
     "source": "https://digitalcommand.co/wp-content/uploads/2026/05/Navi-Orchestrator-Visual-Final.jpg",
     "bytes": 350519,
     "sha256": "3227b7541fcd813ba16e9fad7c030f7f7f370fd3ee1c7f3199c954f5ecebdfcf"
-  },
-  {
-    "path": "/wp-content/uploads/astra-addon/astra-addon-6ae375455b0ff0-30851519.css",
-    "source": "https://digitalcommand.co/wp-content/uploads/astra-addon/astra-addon-6ae375455b0ff0-30851519.css?ver=4.13.12",
-    "error": "HTTP 404"
   },
   {
     "path": "/wp-content/uploads/elementor/google-fonts/css/encodesans.css",

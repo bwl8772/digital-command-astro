@@ -1,6 +1,6 @@
 // @ts-check
-import { defineConfig } from 'astro/config'
 import sanity from '@sanity/astro'
+import { defineConfig } from 'astro/config'
 import { loadEnv } from 'vite'
 
 const {
@@ -20,6 +20,9 @@ const dataset = PUBLIC_SANITY_DATASET || 'production'
 export default defineConfig({
   site: 'https://digitalcommand.co',
   trailingSlash: 'ignore',
+  experimental: {
+    redirectPage: true,
+  },
   redirects: {
     '/home-2': '/',
     '/one-digital-world': '/fellowship',
@@ -31,6 +34,11 @@ export default defineConfig({
     '/rise-of-the-purple-collar-worker-the-best-of-both-worlds-in-a-digital-first-job-second-era':
       '/rise-of-the-purple-collar-worker',
     '/digital-command-pathways': '/digital-academy',
+    '/ai-guide': '/digital-academy',
+    '/he': '/consulting',
+    '/shift': 'https://learn.digitalcommand.co/shift',
+    '/untangle': 'https://learn.digitalcommand.co/course/untangle',
+    '/post-1': '/strategic-planning-for-digital-transformation',
   },
   integrations: projectId
     ? [

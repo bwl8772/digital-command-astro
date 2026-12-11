@@ -29,6 +29,13 @@ export type CategoryReference = {
   [internalGroqTypeReferenceTo]?: "category";
 };
 
+export type TagReference = {
+  _ref: string;
+  _type: "reference";
+  _weak?: boolean;
+  [internalGroqTypeReferenceTo]?: "tag";
+};
+
 export type Post = {
   _id: string;
   _type: "post";
@@ -47,6 +54,12 @@ export type Post = {
       _key: string;
     } & CategoryReference
   >;
+  tags?: Array<
+    {
+      _key: string;
+    } & TagReference
+  >;
+  useSanityTags?: boolean;
   excerpt?: string;
   heroImage?: Figure;
   legacyFeaturedImageUrl?: string;
@@ -62,7 +75,7 @@ export type RichText = Array<
         _type: "span";
         _key: string;
       }>;
-      style?: "normal" | "h1" | "h2" | "h3" | "h4" | "h5" | "h6" | "blockquote";
+      style?: "normal" | "h2" | "h3" | "h4" | "h5" | "h6" | "blockquote";
       listItem?: "bullet" | "number";
       markDefs?: Array<{
         href: string;
@@ -79,6 +92,12 @@ export type RichText = Array<
   | ({
       _key: string;
     } & VideoEmbed)
+  | ({
+      _key: string;
+    } & ContentTable)
+  | ({
+      _key: string;
+    } & ContentDivider)
 >;
 
 export type SanityImageAssetReference = {
@@ -99,6 +118,22 @@ export type Figure = {
   sourceUrl?: string;
 };
 
+export type Tag = {
+  _id: string;
+  _type: "tag";
+  _createdAt: string;
+  _updatedAt: string;
+  _rev: string;
+  title: string;
+  slug: Slug;
+};
+
+export type Slug = {
+  _type: "slug";
+  current: string;
+  source?: string;
+};
+
 export type Category = {
   _id: string;
   _type: "category";
@@ -117,6 +152,7 @@ export type Author = {
   _updatedAt: string;
   _rev: string;
   name: string;
+  slug?: Slug;
   bio?: string;
   image?: Figure;
   wordpressId?: number;
@@ -151,6 +187,23 @@ export type Seo = {
     _type: "image";
   };
   noIndex?: boolean;
+};
+
+export type ContentDivider = {
+  _type: "contentDivider";
+  label?: string;
+};
+
+export type ContentTable = {
+  _type: "contentTable";
+  caption?: string;
+  headerRow?: boolean;
+  rowHeaders?: boolean;
+  rows: Array<{
+    cells: Array<string>;
+    _type: "tableRow";
+    _key: string;
+  }>;
 };
 
 export type VideoEmbed = {
@@ -274,23 +327,22 @@ export type Geopoint = {
   alt?: number;
 };
 
-export type Slug = {
-  _type: "slug";
-  current: string;
-  source?: string;
-};
-
 export type AllSanitySchemaTypes =
   | AuthorReference
   | CategoryReference
+  | TagReference
   | Post
   | RichText
   | SanityImageAssetReference
   | Figure
+  | Tag
+  | Slug
   | Category
   | Author
   | MarketingPage
   | Seo
+  | ContentDivider
+  | ContentTable
   | VideoEmbed
   | SanityImageCrop
   | SanityImageHotspot
@@ -301,8 +353,7 @@ export type AllSanitySchemaTypes =
   | SanityFileAsset
   | SanityAssetSourceData
   | SanityImageAsset
-  | Geopoint
-  | Slug;
+  | Geopoint;
 
 // Source: ../web/src/lib/queries.ts
 // Variable: ROUTABLE_CONTENT_BY_PATH_QUERY
@@ -376,14 +427,18 @@ export type ROUTABLE_CONTENT_BY_PATH_QUERY_RESULT =
 
 // Source: ../web/src/lib/queries.ts
 // Variable: POSTS_QUERY
-// Query: *[_type == "post" && defined(path)] | order(publishedAt desc) {    _id,    title,    path,    excerpt,    publishedAt,    "authorName": author->name,    heroImage {   alt,  caption,  sourceUrl,  asset->{ _id, url, metadata { lqip, dimensions } } },    legacyFeaturedImageUrl  }
+// Query: *[_type == "post" && defined(path)] | order(publishedAt desc) {    _id,    wordpressId,    title,    path,    excerpt,    publishedAt,    "authorName": author->name,    "authorRef": author._ref,    "tagRefs": tags[]._ref,    useSanityTags,    heroImage {   alt,  caption,  sourceUrl,  asset->{ _id, url, metadata { lqip, dimensions } } },    legacyFeaturedImageUrl  }
 export type POSTS_QUERY_RESULT = Array<{
   _id: string;
+  wordpressId: number | null;
   title: string;
   path: string;
   excerpt: string | null;
   publishedAt: string | null;
   authorName: string | null;
+  authorRef: string | null;
+  tagRefs: Array<string> | null;
+  useSanityTags: boolean | null;
   heroImage: {
     alt: string | null;
     caption: string | null;
@@ -420,7 +475,7 @@ export type ROUTABLE_CONTENT_PATHS_QUERY_RESULT = Array<
 declare global {
   interface SanityQueries {
     '\n  *[(_type == "marketingPage" || _type == "post") && path == $path && !(path in $corePaths)][0]{\n    _id,\n    _type,\n    title,\n    path,\n    excerpt,\n    publishedAt,\n    "authorName": author->name,\n    heroImage { \n  alt,\n  caption,\n  sourceUrl,\n  asset->{ _id, url, metadata { lqip, dimensions } }\n },\n    \n  seo {\n    title,\n    description,\n    canonicalUrl,\n    noIndex,\n    socialImage {\n      alt,\n      asset->{ _id, url }\n    }\n  }\n,\n    legacyHtml,\n    legacyFeaturedImageUrl,\n    body\n  }\n': ROUTABLE_CONTENT_BY_PATH_QUERY_RESULT;
-    '\n  *[_type == "post" && defined(path)] | order(publishedAt desc) {\n    _id,\n    title,\n    path,\n    excerpt,\n    publishedAt,\n    "authorName": author->name,\n    heroImage { \n  alt,\n  caption,\n  sourceUrl,\n  asset->{ _id, url, metadata { lqip, dimensions } }\n },\n    legacyFeaturedImageUrl\n  }\n': POSTS_QUERY_RESULT;
+    '\n  *[_type == "post" && defined(path)] | order(publishedAt desc) {\n    _id,\n    wordpressId,\n    title,\n    path,\n    excerpt,\n    publishedAt,\n    "authorName": author->name,\n    "authorRef": author._ref,\n    "tagRefs": tags[]._ref,\n    useSanityTags,\n    heroImage { \n  alt,\n  caption,\n  sourceUrl,\n  asset->{ _id, url, metadata { lqip, dimensions } }\n },\n    legacyFeaturedImageUrl\n  }\n': POSTS_QUERY_RESULT;
     '\n  *[(_type == "marketingPage" || _type == "post") && defined(path) && !(path in $corePaths)]{\n    _id,\n    _type,\n    path\n  }\n': ROUTABLE_CONTENT_PATHS_QUERY_RESULT;
   }
 }

@@ -1,5 +1,6 @@
 ---
 import { urlFor } from '../lib/image'
+import { localizeWordPressAssets } from '../lib/wordpress-assets'
 import type { SanityImageSource } from '@sanity/image-url'
 
 interface Props {
@@ -7,11 +8,14 @@ interface Props {
     alt?: string | null
     caption?: string | null
     asset?: unknown
+    sourceUrl?: string | null
   }
 }
 
 const { node } = Astro.props
-const src = node.asset ? urlFor(node as SanityImageSource).width(1400).url() : null
+const src = node.asset
+  ? urlFor(node as SanityImageSource).width(1400).url()
+  : node.sourceUrl ? localizeWordPressAssets(node.sourceUrl) : null
 ---
 
 {src && (

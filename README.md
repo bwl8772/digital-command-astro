@@ -11,8 +11,8 @@ This repository is the WordPress-to-Astro migration for [digitalcommand.co](http
 
 ## Local setup
 
-1. Create a Sanity project in the **Digital Command Studios** organization and a `production` dataset. Do not reuse the WinBench project.
-2. Copy `studio/.env.example` to `studio/.env` and `web/.env.example` to `web/.env`. Set the same project ID and dataset in both.
+1. Use the **Digital Command Main** Sanity project (`qkuizxl3`) and its `production` dataset. Do not reuse the WinBench project.
+2. Configure `studio/.env` and `web/.env` from the example files if needed. Set the same project ID and dataset in both, and keep the existing robot tokens private.
 3. In [Sanity manage](https://www.sanity.io/manage), allow CORS origins `http://localhost:3333` (Studio) and `http://localhost:4321` (Astro), with credentials.
 4. Install and run:
 
@@ -39,4 +39,8 @@ Category archives are populated from Sanity. Legacy tag and author archives pres
 
 Referenced WordPress media and styles have a local mirror under `web/public/wp-content/` and `web/public/wp-includes/`. After building with Sanity, `node scripts/mirror-wordpress-assets.mjs` updates the mirror and [asset inventory](migration/inventory/wordpress-assets.json). Rebuild after updating the mirror. Review failed entries in that inventory before cutover; the mirror currently adds approximately 387 MB to the project and does not replace a complete WordPress media backup.
 
-See [route ownership](docs/ROUTE_OWNERSHIP.md) for the WordPress IDs and complete classification. Core-page snapshots are an interim parity baseline: tracking scripts and live submissions are removed, but some visual styles and media still reference public WordPress assets until the asset migration is complete.
+The build checks generated links and assets for references to the former WordPress hosts. If new Sanity content introduces an old WordPress asset, the audit fails after generating `web/dist`: run the mirror command, review any unavailable files, and rebuild. The separate Digital Command Academy at `learn.digitalcommand.co` is retained as a live course destination.
+
+See [route ownership](docs/ROUTE_OWNERSHIP.md) for the WordPress IDs and complete classification. Core-page snapshots are an interim parity baseline: tracking scripts and live submissions are removed, and the build resolves their captured media and styles to the local mirror.
+
+See [launch review](docs/LAUNCH_REVIEW.md) for verified coverage and outstanding cutover work.

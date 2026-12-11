@@ -2,6 +2,9 @@
 import { PortableText } from '@portabletext/astro'
 import Figure from './Figure.astro'
 import VideoEmbed from './VideoEmbed.astro'
+import ContentTable from './ContentTable.astro'
+import ContentDivider from './ContentDivider.astro'
+import PortableLink from './PortableLink.astro'
 
 interface Props {
   value: unknown
@@ -9,9 +12,12 @@ interface Props {
 
 const { value } = Astro.props
 const components = {
+  mark: { link: PortableLink },
   type: {
     figure: Figure,
     videoEmbed: VideoEmbed,
+    contentTable: ContentTable,
+    contentDivider: ContentDivider,
   },
 }
 ---

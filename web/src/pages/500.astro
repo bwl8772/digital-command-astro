@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import StatusPage from '../components/StatusPage.astro'
+---
+
+<BaseLayout title="Something went wrong | Digital Command" description="Digital Command could not complete this request. Return home, or continue with solutions and the blog." seo={{ noIndex: true }}>
+  <StatusPage
+    title="Something went wrong"
+    copy="Digital Command could not complete this request. Return home, or continue with solutions and the blog."
+    links={[
+      { href: '/', label: 'Back to home' },
+      { href: '/solutions', label: 'Solutions' },
+      { href: '/blog', label: 'Blog' },
+    ]}
+  />
+</BaseLayout>

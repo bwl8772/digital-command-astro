@@ -1,0 +1,38 @@
+---
+interface Props {
+  node: {
+    caption?: string | null
+    headerRow?: boolean | null
+    rowHeaders?: boolean | null
+    rows?: Array<{ cells?: string[] | null }> | null
+  }
+}
+
+const { node } = Astro.props
+const rows = node.rows || []
+const heading = node.headerRow ? rows[0] : null
+const body = node.headerRow ? rows.slice(1) : rows
+---
+
+{rows.length > 0 && (
+  <div class="table-scroll" role="region" aria-label={node.caption || 'Table'} tabindex="0">
+    <table>
+      {node.caption && <caption>{node.caption}</caption>}
+      {heading && <thead><tr>{(heading.cells || []).map(cell => <th scope="col">{cell}</th>)}</tr></thead>}
+      <tbody>
+        {body.map(row => <tr>{(row.cells || []).map((cell, index) =>
+          index === 0 && node.rowHeaders ? <th scope="row">{cell}</th> : <td>{cell}</td>
+        )}</tr>)}
+      </tbody>
+    </table>
+  </div>
+)}
+
+<style>
+  .table-scroll { max-width: 100%; overflow-x: auto; margin-block: 1.5rem; }
+  .table-scroll:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  table { width: 100%; border-collapse: collapse; }
+  caption { text-align: left; font-weight: 600; margin-bottom: .5rem; }
+  th, td { padding: .75rem; border: 1px solid #d6dce2; text-align: left; vertical-align: top; white-space: pre-line; }
+  th { font-weight: 700; }
+</style>

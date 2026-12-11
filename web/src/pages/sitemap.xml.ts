@@ -6,7 +6,8 @@ import { getSitemapContentPaths } from '../lib/sanity'
 
 export const GET: APIRoute = async ({ site }) => {
   if (!site) throw new Error('Set the Astro site URL before generating the sitemap.')
-  const paths = new Set<string>(CORE_PAGE_PATHS.filter((path) => path !== '/404'))
+  const systemPaths = new Set(['/404', '/500', '/3xx'])
+  const paths = new Set<string>(CORE_PAGE_PATHS.filter((path) => !systemPaths.has(path)))
   const documents = import.meta.env.CONTENT_SOURCE === 'export'
     ? getExportedDocuments()
     : await getSitemapContentPaths()
@@ -26,8 +27,8 @@ export const GET: APIRoute = async ({ site }) => {
     }
   }
 
-  const escape = (value: string) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&apos;')
-  const entries = [...paths].sort().map((path) => `  <url><loc>${escape(new URL(path, site).href)}</loc></url>`).join('\n')
+  const escapeXml = (value: string) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&apos;')
+  const entries = [...paths].sort().map((path) => `  <url><loc>${escapeXml(new URL(path, site).href)}</loc></url>`).join('\n')
   return new Response(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries}\n</urlset>\n`, {
     headers: { 'Content-Type': 'application/xml; charset=utf-8' },
   })

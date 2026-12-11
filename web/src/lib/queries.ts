@@ -46,6 +46,9 @@ export const POSTS_QUERY = defineQuery(/* groq */ `
     excerpt,
     publishedAt,
     "authorName": author->name,
+    "authorRef": author._ref,
+    "tagRefs": tags[]._ref,
+    useSanityTags,
     heroImage { ${figureFields} },
     legacyFeaturedImageUrl
   }

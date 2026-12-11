@@ -1,13 +1,36 @@
 /** Repair known malformed links in the imported WordPress content at render time.
  * The source remains intact in Sanity so editors can review it separately.
  */
-export function normalizeLegacyHtml(html: string) {
+const calendarFrame = (id: string) =>
+  `<iframe title="Digital Command calendar" src="https://embed.styledcalendar.com/#${id}" style="width:100%;min-height:720px;border:0" loading="lazy"></iframe>`
+
+const optionalSite = String.raw`(?:https?:\/\/(?:www\.)?digitalcommand\.co)?`
+
+export function repairLegacyEmbeds(html: string) {
   return html
+    .replace(/\[styled-calendar\s+calendar-id="([A-Za-z0-9]+)"\]/g, (_match, id: string) => calendarFrame(id))
+    .replace(/<div\b(?=[^>]*\bdata-src="https:\/\/embed\.styledcalendar\.com\/#([A-Za-z0-9]+)")(?=[^>]*\bsrc="cid:)[^>]*>\s*<\/div>/gi, (_match, id: string) => calendarFrame(id))
+}
+
+export function normalizeLegacyHtml(html: string, path = '') {
+  return repairLegacyEmbeds(html)
     // Elementor's export leaves a nonfunctional two-item breadcrumb fragment.
     .replace(/^\s*<ul>\s*<li>\s*Home\s*<\/li>\s*<li>\s*<svg\b[^>]*>[\s\S]*?<\/svg>\s*<\/li>\s*<\/ul>/i, '')
     .replace(/(<a\b[^>]*\bhref=)(["'])https?:\/\/command\s+academy\/?\2/gi, '$1$2/digital-academy$2')
     .replace(/(<a\b[^>]*\bhref=)(["'])#\2([^>]*>\s*Digital Command\s*<\/a>)/gi, '$1$2/$2$3')
     .replace(/(<a\b[^>]*\bhref=)(["'])https?:\/\/(?:www\.)?digitalcommand\.co\/untangle\/?\2([^>]*>\s*The Ai Lead\s*<\/a>)/gi, '$1$2https://drbrianlambert.com/ai-lead/$2$3')
+    .replace(new RegExp(`(<a\\b[^>]*\\bhref=)(["'])${optionalSite}/ai-guide/?\\2`, 'gi'), '$1$2/digital-academy$2')
+    .replace(new RegExp(`(<a\\b[^>]*\\bhref=)(["'])${optionalSite}/he/?\\2`, 'gi'), '$1$2/consulting$2')
+    .replace(new RegExp(`(<a\\b[^>]*\\bhref=)(["'])${optionalSite}/shift/?\\2`, 'gi'), '$1$2https://learn.digitalcommand.co/shift$2')
+    .replace(new RegExp(`(<a\\b[^>]*\\bhref=)(["'])${optionalSite}/untangle/?\\2`, 'gi'), '$1$2https://learn.digitalcommand.co/course/untangle$2')
+    .replace(/<a\b([^>]*?)\bhref=(["'])#\2([^>]*)>([\s\S]*?)<\/a>/gi, (_match, before: string, quote: string, after: string, contents: string) => {
+      const label = contents.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim()
+      if (path === '/switch' && ['Start My Pathway to Purple-Collar Success', 'Enroll in Your First Course'].includes(label)) {
+        return `<a${before}href=${quote}https://learn.digitalcommand.co/courses${quote}${after}>${contents}</a>`
+      }
+      // Preserve the original copy but do not present a destinationless link.
+      return `<span>${contents}</span>`
+    })
     // The shared page hero supplies the document's h1.
     .replace(/<(\/?)h1(?=[\s>])/gi, '<$1h2')
 }
