@@ -17,10 +17,6 @@ const {
 const projectId = PUBLIC_SANITY_PROJECT_ID
 const dataset = PUBLIC_SANITY_DATASET || 'production'
 
-if (!projectId) {
-  throw new Error('Set PUBLIC_SANITY_PROJECT_ID in web/.env before starting the Astro app.')
-}
-
 export default defineConfig({
   site: 'https://digitalcommand.co',
   trailingSlash: 'ignore',
@@ -36,14 +32,16 @@ export default defineConfig({
       '/rise-of-the-purple-collar-worker',
     '/digital-command-pathways': '/digital-academy',
   },
-  integrations: [
-    sanity({
-      projectId,
-      dataset,
-      token: SANITY_API_READ_TOKEN || undefined,
-      apiVersion: PUBLIC_SANITY_API_VERSION || '2026-11-09',
-      useCdn: false,
-      injectTypes: true,
-    }),
-  ],
+  integrations: projectId
+    ? [
+        sanity({
+          projectId,
+          dataset,
+          token: SANITY_API_READ_TOKEN || undefined,
+          apiVersion: PUBLIC_SANITY_API_VERSION || '2026-11-09',
+          useCdn: false,
+          injectTypes: true,
+        }),
+      ]
+    : [],
 })

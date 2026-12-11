@@ -1,71 +1,38 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro'
-import PortableBody from '../components/PortableBody.astro'
-import { urlFor } from '../lib/image'
-import {
-  getRoutableContentByPath,
-  getRoutableContentPaths,
-  isCorePagePath,
-  normalizeSitePath,
-  paramFromSitePath,
-} from '../lib/sanity'
+import { getExportedDocument, getExportedDocuments } from '../lib/exported-content'
+import { normalizeSitePath, paramFromSitePath } from '../lib/paths'
 
-export async function getStaticPaths() {
-  const items = await getRoutableContentPaths()
-  const routes = new Map<string, (typeof items)[number]>()
-
-  for (const item of items) {
-    const path = normalizeSitePath(item.path)
-    if (isCorePagePath(path)) continue
-
-    const param = paramFromSitePath(path)
-    if (!param) continue
-
-    const existing = routes.get(param)
-    if (existing) {
-      throw new Error(
-        `Sanity route collision at ${path}: ${existing._type} ${existing._id} and ${item._type} ${item._id}`,
-      )
-    }
-    routes.set(param, item)
-  }
-
-  return [...routes.keys()].map((path) => ({ params: { path } }))
+export function getStaticPaths() {
+  return getExportedDocuments().map((document) => ({
+    params: { path: paramFromSitePath(document.path) },
+  }))
 }
 
 const path = normalizeSitePath(Astro.params.path)
-const doc = await getRoutableContentByPath(path)
-const heroSrc = doc?.heroImage?.asset
-  ? urlFor(doc.heroImage).width(1600).url()
-  : doc?.legacyFeaturedImageUrl || null
-const legacyHtml = doc?.legacyHtml
-  ?.replace(/href=(['"])https?:\/\/command\s+academy\/?\1/gi, 'href=$1/digital-academy$1')
-  .replace(/href=(['"])#\1(?=>Digital Command<\/a>)/gi, 'href=$1/$1')
+const doc = getExportedDocument(path)
 ---
 
 {!doc ? (
   <BaseLayout title="Not found | Digital Command">
     <main>
       <h1>Page not found</h1>
-      <p>This path is not in Sanity yet. Check the WordPress URL inventory before adding a redirect.</p>
+      <p>This path is not part of the Digital Command site.</p>
       <p><a href="/">Back to home</a></p>
     </main>
   </BaseLayout>
 ) : (
-  <BaseLayout title={doc.title} description={doc.excerpt} seo={doc.seo}>
+  <BaseLayout title={doc.title} description={doc.excerpt}>
     <article class:list={['content-page', doc._type === 'post' ? 'blog-post' : 'marketing-page']}>
-      <header class:list={['page-hero', heroSrc && 'has-image']} style={heroSrc ? `--hero-image: url('${heroSrc}')` : undefined}>
+      <header class:list={['page-hero', doc.imageUrl && 'has-image']} style={doc.imageUrl ? `--hero-image: url('${doc.imageUrl}')` : undefined}>
         <p class="eyebrow">{doc._type === 'post' ? 'Digital Command Blog' : 'Digital Command'}</p>
         <h1>{doc.title}</h1>
-      {doc._type === 'post' && (
-        <p class="meta">
-          {doc.authorName}
-          {doc.publishedAt && ` · ${new Date(doc.publishedAt).toLocaleDateString('en-US')}`}
-        </p>
-      )}
+        {doc._type === 'post' && doc.publishedAt && (
+          <p class="meta">{new Date(doc.publishedAt).toLocaleDateString('en-US')}</p>
+        )}
       </header>
       <div class="content-shell">
-        {legacyHtml ? <div class="prose legacy-html" set:html={legacyHtml} /> : <PortableBody value={doc.body} />}
+        <div class="prose legacy-html" set:html={doc.legacyHtml} />
       </div>
     </article>
   </BaseLayout>

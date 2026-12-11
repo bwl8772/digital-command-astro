@@ -1,9 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro'
-import { urlFor } from '../../lib/image'
-import { getPosts } from '../../lib/sanity'
+import { getExportedPosts } from '../../lib/exported-content'
 
-const posts = await getPosts()
+const posts = getExportedPosts()
 ---
 
 <BaseLayout title="Blog | Digital Command" description="Digital Command articles.">
@@ -13,32 +12,23 @@ const posts = await getPosts()
       <h1>Latest Posts</h1>
       <p>Practical insight for leading, adapting, and building capability in the digital age.</p>
     </header>
-    {posts.length === 0 ? (
-      <p class="empty-state">Connect the Digital Command Sanity project and run the WordPress import to publish blog posts here.</p>
-    ) : (
-      <ul class="post-grid">
-        {posts.map((post) => (
-          <li class="post-card">
-            {(post.heroImage?.asset || post.legacyFeaturedImageUrl) && (
-              <a href={post.path} class="post-card-image" tabindex="-1">
-                <img
-                  src={post.heroImage?.asset
-                    ? urlFor(post.heroImage).width(720).height(420).fit('crop').url()
-                    : post.legacyFeaturedImageUrl}
-                  alt={post.heroImage?.alt || ''}
-                />
-              </a>
-            )}
-            <div class="post-card-body">
+    <ul class="post-grid">
+      {posts.map((post) => (
+        <li class="post-card">
+          {post.imageUrl && (
+            <a href={post.path} class="post-card-image" tabindex="-1">
+              <img src={post.imageUrl} alt="" />
+            </a>
+          )}
+          <div class="post-card-body">
             <a href={post.path}>{post.title}</a>
             {post.publishedAt && (
               <div class="meta">{new Date(post.publishedAt).toLocaleDateString('en-US')}</div>
             )}
             {post.excerpt && <p>{post.excerpt}</p>}
-            </div>
-          </li>
-        ))}
-      </ul>
-    )}
+          </div>
+        </li>
+      ))}
+    </ul>
   </main>
 </BaseLayout>
