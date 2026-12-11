@@ -6,11 +6,12 @@ import PageSections from '../components/PageSections.astro'
 import HumanSitemap from '../components/HumanSitemap.astro'
 import { getExportedDocuments } from '../lib/exported-content'
 import { getHumanSitemapContent, getRoutableContentByPath, getRoutableContentPaths } from '../lib/sanity'
-import { normalizeSitePath, paramFromSitePath } from '../lib/paths'
+import { isCorePagePath, normalizeSitePath, paramFromSitePath } from '../lib/paths'
 import { normalizeLegacyHtml, removeSwitchDemoTestimonials } from '../lib/legacy-html'
 import { contentDescription } from '../lib/seo'
 import { localizeWordPressAssets } from '../lib/wordpress-assets'
 import { readFileSync } from 'node:fs'
+import type { MarketingPage } from '../sanity.types'
 
 export async function getStaticPaths() {
   if (import.meta.env.CONTENT_SOURCE === 'export') {
@@ -18,11 +19,23 @@ export async function getStaticPaths() {
     const previewFile = import.meta.env.CONVERSION_PREVIEW_FILE
     const preview = previewFile ? JSON.parse(readFileSync(previewFile, 'utf8')) as { posts: Array<{ id: string; path: string; body: unknown[] }> } : null
     const candidates = new Map(preview?.posts.map(post => [post.id, post]) || [])
-    return getExportedDocuments().map((doc) => {
+    const documents = getExportedDocuments().map((doc) => {
       const candidate = doc._type === 'post' && doc.wordpressId != null ? candidates.get(`wordpress.post.${doc.wordpressId}`) : null
       if (candidate && candidate.path !== doc.path) throw new Error(`Conversion preview path mismatch for ${candidate.id}`)
       return { params: { path: paramFromSitePath(doc.path) }, props: { doc: candidate ? { ...doc, body: candidate.body } : doc } }
     })
+    const academyPreviewFile = import.meta.env.ACADEMY_PREVIEW_FILE
+    if (!academyPreviewFile) return documents
+    const draft = JSON.parse(readFileSync(academyPreviewFile, 'utf8')) as MarketingPage
+    if (draft._type !== 'marketingPage' || !draft._id?.startsWith('drafts.') || !draft.path || draft.path !== normalizeSitePath(draft.path) || isCorePagePath(draft.path) || !draft.title || !Array.isArray(draft.sections) || !draft.sections.length) {
+      throw new Error('Academy preview must be a draft marketing page with a non-core canonical path, title, and sections.')
+    }
+    if (documents.some(({ props }) => props.doc.path === draft.path)) throw new Error(`Academy preview route collides with exported content: ${draft.path}`)
+    return [...documents, { params: { path: paramFromSitePath(draft.path) }, props: { doc: {
+      _type: 'marketingPage' as const, title: draft.title, path: draft.path,
+      wordpressId: null, excerpt: '', publishedAt: null, legacyHtml: '', imageUrl: null,
+      sections: draft.sections, seo: { title: draft.seo?.title, description: draft.seo?.description, noIndex: true },
+    } } }]
   }
   const routes = await getRoutableContentPaths()
   if (!routes.length) throw new Error('Sanity has no published landing pages or posts. Import and verify the WordPress content before building, or use CONTENT_SOURCE=export for an offline preview.')
@@ -44,6 +57,7 @@ const { doc } = Astro.props
 const descriptionOverrides: Record<string, string> = {
   '/calendar': 'Find upcoming Digital Command events and opportunities to learn about digital skills and transformation.',
   '/fieldguide': 'Explore the AI Lead Field Guide, a companion to Dr. Brian Lambert’s book with frameworks for AI and digital leadership.',
+  '/privacy-policy': 'Learn how Digital Command collects, uses, and protects information when you visit our website.',
   '/sitemap': 'Find Digital Command pages, resources, training, and articles in one place.',
 }
 const legacyHtml = doc?.path === '/switch' ? removeSwitchDemoTestimonials(doc.legacyHtml || '') : doc?.legacyHtml || ''
@@ -91,3 +105,20 @@ const sitemapEntries = useSitemapFallback
     </article>
   </BaseLayout>
 )}
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.dc-copy-button').forEach((button) => {
+    button.addEventListener('click', async () => {
+      const template = button.previousElementSibling
+      const status = button.nextElementSibling
+      if (!template || !status) return
+      try {
+        if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable')
+        await navigator.clipboard.writeText(template.textContent?.trim() || '')
+        status.textContent = 'Email template copied.'
+      } catch {
+        status.textContent = 'Copy is unavailable here. Select the email template text and copy it manually.'
+      }
+    })
+  })
+</script>

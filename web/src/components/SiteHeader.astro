@@ -1,4 +1,7 @@
 ---
+interface Props { overlay?: boolean }
+const { overlay = false } = Astro.props
+
 const solutions = [
   ['/launchpad', 'AI Launchpad'],
   ['/consulting', 'Consulting'],
@@ -13,6 +16,7 @@ const resources = [
   ['/webinars', 'Webinars'],
   ['/blog', 'Blogs'],
   ['/digital-academy', 'Academy'],
+  ['https://learn.digitalcommand.co/courses', 'Courses'],
   ['/fellowship', 'Digital Fellowship'],
 ]
 
@@ -24,7 +28,7 @@ const about = [
 ]
 ---
 
-<header class="site-header">
+<header class:list={["site-header", { "site-header--overlay": overlay }]}>
   <a class="site-logo" href="/" aria-label="Digital Command home">
     <img src="/images/digital-command-white.png" alt="Digital Command" width="300" height="84" />
   </a>
@@ -109,5 +113,42 @@ const about = [
   document.addEventListener('click', (event) => {
     if (event.target instanceof Node && !header?.contains(event.target)) closeNavigation()
   })
-  window.matchMedia('(max-width: 900px)').addEventListener('change', closeNavigation)
+  window.matchMedia('(max-width: 1024px)').addEventListener('change', closeNavigation)
 </script>
+
+<style>
+  .site-header { position: relative; z-index: 100; display: flex; align-items: center; justify-content: space-between; min-height: 100px; padding: 0 50px; color: #fff; background: #160040; border-bottom: 1px solid rgb(255 255 255 / 18%); box-sizing: border-box; }
+  .site-header--overlay { position: absolute; inset: 0 0 auto; background: transparent; }
+  .site-logo { display: block; flex: 0 1 20%; max-width: 20%; }
+  .site-logo img { display: block; width: 15vw; max-width: 100%; height: auto; }
+  .primary-nav > ul, .submenu { padding: 0; margin: 0; list-style: none; }
+  .primary-nav > ul { display: flex; align-items: center; gap: 2.75rem; }
+  .primary-nav li { position: relative; }
+  .primary-nav a, .submenu-toggle { color: #fff; font-family: "Encode Sans", "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 1px; text-decoration: none; text-transform: uppercase; }
+  .primary-nav > ul > li > a { display: inline-block; padding: 40px 0; }
+  .primary-nav > ul > li > a:hover, .primary-nav > ul > li > a:focus-visible { color: #fed647; }
+  :global(body) .site-header .submenu-toggle { display: inline-block; min-width: 0; width: auto; padding: .5rem .35rem; color: #fff; background: transparent; border: 0; box-shadow: none; line-height: 1; cursor: pointer; }
+  .submenu { position: absolute; top: 100%; left: -1rem; display: none; width: 260px; max-width: calc(100vw - 2rem); padding: .65rem 0; background: #79018c; box-shadow: 0 18px 50px rgb(15 0 40 / 24%); z-index: 101; }
+  .submenu a { display: block; padding: .7rem 1rem; color: #fff; font-size: .75rem; }
+  .submenu a:hover, .submenu a:focus-visible { color: #fff; background: #160040; }
+  .nav-parent:hover .submenu, .nav-parent.is-open .submenu { display: block; }
+  .nav-toggle { display: none; width: 44px; padding: .55rem; background: transparent; border: 1px solid rgb(255 255 255 / 45%); cursor: pointer; }
+  .nav-toggle > span:not(.sr-only) { display: block; height: 2px; margin: 5px 0; background: #fff; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  .site-header :is(a,button):focus-visible { outline: 3px solid #fed647; outline-offset: 3px; }
+  @media (max-width: 1024px) {
+    .site-header { min-height: 84px; padding: 0 24px; }
+    .site-logo { flex-basis: 70%; max-width: 70%; }
+    .site-logo img { width: min(100%, 220px); }
+    :global(body) .site-header .nav-toggle { display: block; flex: none; min-width: 44px; min-height: 44px; color: white; background: transparent; box-shadow: none; }
+    .primary-nav { position: absolute; top: 100%; right: 0; left: 0; display: none; padding: 1rem 1.5rem max(2rem,env(safe-area-inset-bottom)); max-height: calc(100vh - 84px); max-height: calc(100dvh - 84px); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; background: #79018c; }
+    .primary-nav.is-open { display: block; }
+    .primary-nav > ul { display: block; }
+    .primary-nav > ul > li { padding: .3rem 0; }
+    .primary-nav > ul > li > a { padding: .7rem 0; }
+    :global(body) .site-header .submenu-toggle { min-width: 44px; min-height: 44px; }
+    .submenu { position: static; width: auto; max-width: none; margin-top: .2rem; box-shadow: none; background: #160040; }
+    .nav-parent:hover .submenu { display: none; }
+    .nav-parent.is-open .submenu { display: block; }
+  }
+</style>

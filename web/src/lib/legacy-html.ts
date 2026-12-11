@@ -33,6 +33,29 @@ export function markDisconnectedSnapshotForms(html: string) {
   })
 }
 
+function formatElementorCount(value: number, delimiter: string) {
+  const rounded = Math.round(value).toString()
+  if (!delimiter) return rounded
+  return rounded.replace(/\B(?=(\d{3})+(?!\d))/g, delimiter)
+}
+
+/** Elementor fills progress bars and counters from its frontend runtime.
+ * The captured markup often still has the pre-animation state. */
+export function primeElementorMotion(html: string) {
+  return html
+    .replace(
+      /<div class="elementor-progress-bar" data-max="([0-9]+(?:\.[0-9]+)?)"(?![^>]*\bstyle=)/g,
+      '<div class="elementor-progress-bar" data-max="$1" style="width: $1%;"',
+    )
+    .replace(/<span class="elementor-counter-number"([^>]*)>([^<]*)<\/span>/g, (match, attrs: string, text: string) => {
+      const to = attrs.match(/\bdata-to-value="([0-9]+(?:\.[0-9]+)?)"/)
+      if (!to) return match
+      const delimiter = attrs.match(/\bdata-delimiter="([^"]*)"/)?.[1] ?? ''
+      const formatted = formatElementorCount(Number(to[1]), delimiter)
+      return text.trim() === formatted ? match : `<span class="elementor-counter-number"${attrs}>${formatted}</span>`
+    })
+}
+
 /** Name icon-only video triggers in the captured Elementor markup. */
 export function labelSnapshotVideoLinks(html: string) {
   return html
@@ -52,7 +75,25 @@ export function repairLegacyEmbeds(html: string) {
 }
 
 export function normalizeLegacyHtml(html: string, path = '') {
-  return repairLegacyEmbeds(html)
+  let cleaned = path === '/lead' ? removeLeadDemoTestimonials(html) : html
+  if (path === '/getting-started-with-ai') cleaned = cleaned.replace(/<p>\s*Break down the process for accessibility and action:\s*<\/p>/gi, '')
+  if (path === '/live') cleaned = cleaned
+    // Elementor's absolute positioning loses its containing box on export.
+    .replace(/<iframe\b[^>]*\bsrc=(["'])(https:\/\/player\.restream\.io\/[^"']+)\1[^>]*>\s*<\/iframe>/gi, (_match, quote: string, src: string) => `<iframe title="The AI Lead live broadcast" src=${quote}${src}${quote} loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>`)
+    .replace(/\[automatic_youtube_gallery\s+playlist=["']([a-zA-Z0-9_-]+)["']\s*\]/gi, (_match, id: string) => `<p><a href="https://www.youtube.com/playlist?list=${id}">Watch previous shows on YouTube</a></p>`)
+  if (path === '/expense') cleaned = cleaned.replace(
+    /<!--\s*Add this where you want the text and copy button to appear\s*-->\s*([\s\S]*?)<button\s+id=["']copyButton["'][^>]*>\s*Copy Text\s*<\/button>\s*<style>[\s\S]*?<\/style>/i,
+    (_match, template: string) => `<div class="dc-copy-template" tabindex="0" aria-label="Email template">${template.trim()}</div><button class="dc-copy-button" type="button">Copy email template</button><p class="dc-copy-status" role="status" aria-live="polite"></p>`,
+  )
+  // Elementor accordion controls lost their behavior during import. Their
+  // accompanying text is already visible, so render the labels as headings.
+  if (path === '/ai-readiness') cleaned = cleaned.replace(/<a\s+role=["']button["']\s*>\s*Why It Matters\s*<\/a>/i, '<h2>Why It Matters</h2>')
+  if (path === '/capabilities') cleaned = cleaned
+    .replace(/(?:<svg\b[^>]*>[\s\S]*?<\/svg>\s*){2}<a\s+tabindex=["']0["']\s*>([^<]+)<\/a>/gi, '<h3>$1</h3>')
+    .replace(/<a\s+tabindex=["']0["']\s*>([^<]+)<\/a>/gi, '<h3>$1</h3>')
+  return repairLegacyEmbeds(cleaned)
+    // Remove a known authoring instruction that was published as page copy.
+    .replace(/<p>\s*Visually and verbally highlight these five zones with impact-driven one-liners:\s*<\/p>/gi, '')
     // Elementor's export leaves a nonfunctional two-item breadcrumb fragment.
     .replace(/^\s*<ul>\s*<li>\s*Home\s*<\/li>\s*<li>\s*<svg\b[^>]*>[\s\S]*?<\/svg>\s*<\/li>\s*<\/ul>/i, '')
     .replace(/(<a\b[^>]*\bhref=)(["'])https?:\/\/command\s+academy\/?\2/gi, '$1$2/digital-academy$2')
@@ -84,6 +125,14 @@ export function normalizeLegacyHtml(html: string, path = '') {
       if (path === '/fieldguide' && /youtube\.com\/live\//i.test(href)) label = 'Watch the AI Lead video'
       return label ? `<a${attributes} aria-label="${label}">${contents}</a>` : original
     })
+}
+
+/** Keep real testimonials if an editor replaces the imported demo content. */
+export function removeLeadDemoTestimonials(html: string) {
+  return html.replace(
+    /<p>\s*Testimonials\s*<\/p>\s*<h3>\s*Leadership in Action\s*<\/h3>[\s\S]*?(?=<h3>\s*Lead the Change Starting Today\.\s*<\/h3>)/i,
+    section => /Bopsum dolor sit amet/i.test(section) && /John Doe/i.test(section) && /Jess Doe/i.test(section) && /Josh Doe/i.test(section) ? '' : section,
+  )
 }
 
 /** Remove the known unedited demo testimonials from the imported Switch page.

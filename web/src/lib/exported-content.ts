@@ -35,6 +35,7 @@ function decodeText(value: string) {
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
     .replace(/&nbsp;/g, ' ')
+    .replace(/&hellip;/gi, '…')
     .replace(/\s+/g, ' ')
     .trim()
 }

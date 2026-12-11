@@ -1,5 +1,7 @@
 ---
-import { labelSnapshotVideoLinks, markDisconnectedSnapshotForms, repairLegacyEmbeds, uniqueSnapshotFormFields } from '../../lib/legacy-html'
+import { labelSnapshotVideoLinks, markDisconnectedSnapshotForms, primeElementorMotion, repairLegacyEmbeds, uniqueSnapshotFormFields } from '../../lib/legacy-html'
+import SiteHeader from '../SiteHeader.astro'
+import { stripSnapshotHeader } from '../../lib/strip-snapshot-header'
 import { isCorePagePath } from '../../lib/paths'
 import { absoluteSocialImage, robotsDirective, snapshotSocialImage } from '../../lib/seo'
 import { localizeWordPressAssets } from '../../lib/wordpress-assets'
@@ -54,7 +56,7 @@ const renderedBody = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLega
 const bodyWithContactFallback = page.path === '/contact'
   ? renderedBody.replace(/(<form\b(?=[^>]*\bid=["']contact_us["'])[^>]*>)/i, '$1<p class="dc-contact-fallback">This form is temporarily unavailable. You can <a href="https://drbrianlambert.com/contact/">contact Brian Lambert</a> instead.</p>')
   : renderedBody
-const body = markDisconnectedSnapshotForms(bodyWithContactFallback)
+const body = primeElementorMotion(stripSnapshotHeader(markDisconnectedSnapshotForms(bodyWithContactFallback)))
 ---
 
 <!doctype html>
@@ -95,9 +97,84 @@ const body = markDisconnectedSnapshotForms(bodyWithContactFallback)
         border: 0;
       }
 
-      /* Elementor marks entrance-animation targets invisible until its runtime
-         reveals them. The static Astro rendering does not load that runtime. */
+      /* Imported entrance effects must not hide content or leave blank areas. */
       .elementor-invisible { visibility: visible !important; }
+
+      /* The captured footer logo otherwise stretches to its entire column. */
+      [data-elementor-type='footer'] img[alt='Digital Command Master Change Lead with Command'] {
+        width: min(100%, 240px) !important;
+        height: auto !important;
+      }
+
+      /* The Launchpad export contains inline icons with 512px intrinsic sizes. */
+      body[data-page-path='/launchpad'] :is(.entry-header, .entry-content) {
+        width: min(70rem, calc(100% - 3rem));
+        margin-inline: auto;
+      }
+      body[data-page-path='/launchpad'] .entry-content li > svg {
+        display: inline-block;
+        width: 1.25rem;
+        height: 1.25rem;
+        max-width: 100%;
+        vertical-align: middle;
+      }
+      body[data-page-path='/launchpad'] .entry-content p > svg {
+        display: inline-block;
+        width: 3.5rem;
+        height: 3.5rem;
+        max-width: 100%;
+      }
+      body[data-page-path='/launchpad'] .entry-content p > a > svg {
+        display: inline-block;
+        width: 2.5rem;
+        height: 2.5rem;
+        max-width: 100%;
+        vertical-align: middle;
+      }
+      /* These near-transparent white layers were decorative overlays in the
+         original design; the export stacks them as full-size page images. */
+      body[data-page-path='/launchpad'] .entry-content img[src$='/Untitled-12.png'],
+      body[data-page-path='/launchpad'] .entry-content img[src$='/Untitled-13.png'],
+      body[data-page-path='/launchpad'] .entry-content img[src$='/Untitled-12.png'] + br,
+      body[data-page-path='/launchpad'] .entry-content img[src$='/Untitled-13.png'] + br {
+        display: none !important;
+      }
+
+      html.dc-motion .dc-animate {
+        animation-duration: 1.25s;
+        animation-fill-mode: both;
+      }
+
+      html.dc-motion .dc-animate.animated-slow { animation-duration: 2s; }
+      html.dc-motion .dc-animate.animated-fast { animation-duration: 0.75s; }
+
+      @keyframes dc-fade-in { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes dc-fade-in-up { from { opacity: 0; transform: translate3d(0, 32px, 0); } to { opacity: 1; transform: none; } }
+      @keyframes dc-fade-in-down { from { opacity: 0; transform: translate3d(0, -32px, 0); } to { opacity: 1; transform: none; } }
+      @keyframes dc-fade-in-left { from { opacity: 0; transform: translate3d(-32px, 0, 0); } to { opacity: 1; transform: none; } }
+      @keyframes dc-fade-in-right { from { opacity: 0; transform: translate3d(32px, 0, 0); } to { opacity: 1; transform: none; } }
+      @keyframes dc-zoom-in { from { opacity: 0; transform: scale3d(0.92, 0.92, 0.92); } to { opacity: 1; transform: none; } }
+      @keyframes dc-shake {
+        from, to { transform: translate3d(0, 0, 0); }
+        20%, 60% { transform: translate3d(-8px, 0, 0); }
+        40%, 80% { transform: translate3d(8px, 0, 0); }
+      }
+
+      html.dc-motion .dc-animate.fadeIn { animation-name: dc-fade-in; }
+      html.dc-motion .dc-animate.fadeInUp { animation-name: dc-fade-in-up; }
+      html.dc-motion .dc-animate.fadeInDown { animation-name: dc-fade-in-down; }
+      html.dc-motion .dc-animate.fadeInLeft { animation-name: dc-fade-in-left; }
+      html.dc-motion .dc-animate.fadeInRight { animation-name: dc-fade-in-right; }
+      html.dc-motion .dc-animate.zoomIn { animation-name: dc-zoom-in; }
+      html.dc-motion .dc-animate.shake { animation-name: dc-shake; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .elementor-headline--style-highlight svg path {
+          opacity: 1;
+          stroke-dasharray: 1500 1500;
+          animation: none;
+        }
+      }
 
       /* Snapshot import already restores data-src to src; Smush's runtime is
          absent, so its initial lazy-load opacity must not hide those images. */
@@ -230,46 +307,10 @@ const body = markDisconnectedSnapshotForms(bodyWithContactFallback)
         border: 0;
       }
 
-      /* Captured Elementor menus rely on JavaScript that is not shipped with
-         static snapshots. Keep the explicit disclosure state visible on both
-         desktop and touch, and let the mobile panel scroll on short screens. */
-      .elementor-nav-menu .menu-item-has-children.is-submenu-open > .sub-menu {
-        display: block !important;
-        visibility: visible !important;
-        opacity: 1 !important;
-        pointer-events: auto !important;
-      }
-      .elementor-nav-menu .dropdown-menu-toggle { display: none !important; }
-      .elementor-nav-menu .sub-arrow[role="button"] { cursor: pointer; }
-      @media (hover: hover) and (min-width: 1025px) {
-        .elementor-nav-menu--main .menu-item-has-children:hover > .sub-menu {
-          display: block !important; visibility: visible !important;
-          opacity: 1 !important; pointer-events: auto !important;
-        }
-      }
-      @media (max-width: 1024px) {
-        nav.elementor-nav-menu--dropdown.elementor-active {
-          position: fixed !important;
-          top: var(--dc-menu-top, 80px) !important;
-          left: 0 !important;
-          width: 100% !important;
-          max-height: calc(100vh - var(--dc-menu-top, 80px));
-          max-height: calc(100dvh - var(--dc-menu-top, 80px));
-          overflow-y: auto;
-          overscroll-behavior: contain;
-          -webkit-overflow-scrolling: touch;
-          z-index: 9999;
-        }
-
-        .elementor-nav-menu .menu-item-has-children.is-submenu-open > .sub-menu {
-          display: block !important;
-          position: static !important;
-          width: auto !important;
-        }
-      }
     </style>
   </head>
   <body class={page.bodyClass} data-snapshot-source={page.source} data-page-path={page.path}>
+    <SiteHeader overlay={page.path !== '/launchpad' && page.bodyClass.includes('ast-theme-transparent-header')} />
     {page.path === '/faq' && <h1 class="dc-visually-hidden">Frequently Asked Questions</h1>}
     <Fragment set:html={body} />
     <script is:inline>
@@ -277,6 +318,159 @@ const body = markDisconnectedSnapshotForms(bodyWithContactFallback)
         const image = element.getAttribute('data-bg-image')
         if (element instanceof HTMLElement && image && /^url\(/i.test(image)) element.style.setProperty('background-image', image, 'important')
       })
+
+      try {
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+        if (!reduceMotion) document.documentElement.classList.add('dc-motion')
+
+        const reveals = new WeakMap()
+        const onScreen = ('IntersectionObserver' in window) && !reduceMotion
+          ? new IntersectionObserver((entries) => {
+              for (const entry of entries) {
+                if (!entry.isIntersecting) continue
+                onScreen.unobserve(entry.target)
+                const play = reveals.get(entry.target)
+                reveals.delete(entry.target)
+                play?.()
+              }
+            }, { threshold: 0.3 })
+          : null
+
+        const whenVisible = (element, play) => {
+          if (!onScreen) {
+            play()
+            return
+          }
+          reveals.set(element, play)
+          onScreen.observe(element)
+        }
+
+        const readSettings = (element) => {
+          try {
+            return JSON.parse(element.getAttribute('data-settings') || '{}')
+          } catch {
+            return {}
+          }
+        }
+
+        const formatCount = (value, delimiter) => {
+          const rounded = Math.round(value).toString()
+          return delimiter ? rounded.replace(/\B(?=(\d{3})+(?!\d))/g, delimiter) : rounded
+        }
+
+        document.querySelectorAll('.elementor-progress-bar[data-max]').forEach((bar) => {
+          if (!(bar instanceof HTMLElement)) return
+          const value = Number(bar.getAttribute('data-max'))
+          if (!Number.isFinite(value)) return
+          bar.style.width = `${Math.max(0, Math.min(100, value))}%`
+        })
+
+        document.querySelectorAll('.elementor-counter-number[data-to-value]').forEach((node) => {
+          if (!(node instanceof HTMLElement)) return
+          const to = Number(node.dataset.toValue)
+          const delimiter = node.dataset.delimiter || ''
+          if (!Number.isFinite(to)) return
+          node.textContent = formatCount(to, delimiter)
+        })
+
+        // Elementor marks entrance-animation targets invisible in the export.
+        // Show the content immediately instead of relying on scroll observers.
+        document.querySelectorAll('.elementor-invisible').forEach((element) => element.classList.remove('elementor-invisible'))
+
+        const underline = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 150" preserveAspectRatio="none" aria-hidden="true"><path d="M5,125.4c30.5-3.8,137.9-7.6,177.3-7.6c117.2,0,252.2,4.7,312.7,7.6"></path><path d="M26.9,143.8c55.1-6.1,126-6.3,162.2-6.1c46.5,0.2,203.9,3.2,268.9,6.4"></path></svg>'
+        document.querySelectorAll('.elementor-widget-animated-headline').forEach((widget) => {
+          if (!(widget instanceof HTMLElement)) return
+          const settings = readSettings(widget)
+          if (settings.headline_style !== 'highlight' || settings.marker !== 'double_underline') return
+          const headline = widget.querySelector('.elementor-headline')
+          const wrap = widget.querySelector('.elementor-headline-dynamic-wrapper')
+          if (!(headline instanceof HTMLElement) || !(wrap instanceof HTMLElement)) return
+          headline.classList.add('elementor-headline--style-highlight')
+          if (!wrap.querySelector('svg')) wrap.insertAdjacentHTML('beforeend', underline)
+          const duration = Number(settings.highlight_animation_duration) || 1200
+          const pause = Number(settings.highlight_iteration_delay) || 8000
+          headline.style.setProperty('--animation-duration', `${duration}ms`)
+          if (reduceMotion || settings.loop !== 'yes') {
+            if (!reduceMotion) whenVisible(headline, () => headline.classList.add('e-animated'))
+            return
+          }
+          const play = () => {
+            headline.classList.remove('e-animated', 'e-hide-highlight')
+            headline.getBoundingClientRect()
+            headline.classList.add('e-animated')
+            window.setTimeout(() => {
+              headline.classList.remove('e-animated')
+              headline.classList.add('e-hide-highlight')
+              window.setTimeout(play, 450)
+            }, duration + pause)
+          }
+          whenVisible(headline, play)
+        })
+
+        const scales = []
+        document.querySelectorAll('[data-settings*="background_motion_fx_scale_effect"]').forEach((host) => {
+          if (!(host instanceof HTMLElement)) return
+          const settings = readSettings(host)
+          if (settings.background_motion_fx_scale_effect !== 'yes') return
+          const computed = getComputedStyle(host)
+          const background = computed.backgroundImage
+          if (!background || background === 'none') return
+          if (computed.position === 'static') host.style.position = 'relative'
+          let layer = host.querySelector('.elementor-motion-effects-layer')
+          if (!(layer instanceof HTMLElement)) {
+            const container = document.createElement('div')
+            container.className = 'elementor-motion-effects-container'
+            layer = document.createElement('div')
+            layer.className = 'elementor-motion-effects-layer'
+            layer.style.width = '100%'
+            layer.style.height = '100%'
+            container.append(layer)
+            const wrap = host.querySelector(':scope > .elementor-widget-wrap')
+            ;(wrap || host).prepend(container)
+          }
+          layer.style.backgroundImage = background
+          layer.style.backgroundSize = 'cover'
+          layer.style.backgroundPosition = 'center'
+          layer.style.transition = 'none'
+          layer.style.transform = 'scale(var(--scale, 1))'
+          host.style.backgroundImage = 'none'
+          const speed = Number(settings.background_motion_fx_scale_speed?.size) || 0
+          const start = Number(settings.background_motion_fx_scale_range?.sizes?.start ?? 20)
+          const end = Number(settings.background_motion_fx_scale_range?.sizes?.end ?? 80)
+          scales.push({
+            host,
+            layer,
+            speed,
+            start,
+            end,
+            direction: settings.background_motion_fx_scale_direction || 'out-in',
+          })
+        })
+
+        const updateScales = () => {
+          const view = window.innerHeight || 1
+          for (const item of scales) {
+            const rect = item.host.getBoundingClientRect()
+            const passed = ((view - rect.top) / (view + rect.height)) * 100
+            const span = Math.max(1, item.end - item.start)
+            const t = Math.min(1, Math.max(0, (passed - item.start) / span))
+            const amount = item.direction === 'out-in' ? 1 - t : t
+            item.layer.style.setProperty('--scale', (1 + item.speed * 0.1 * amount).toFixed(3))
+          }
+        }
+
+        if (scales.length && !reduceMotion) {
+          updateScales()
+          window.addEventListener('scroll', updateScales, { passive: true })
+          window.addEventListener('resize', updateScales)
+        } else {
+          for (const item of scales) item.layer.style.setProperty('--scale', '1')
+        }
+      } catch (error) {
+        document.documentElement.classList.remove('dc-motion')
+        document.querySelectorAll('.elementor-invisible').forEach((element) => element.classList.remove('elementor-invisible'))
+        console.error(error)
+      }
 
       document.querySelectorAll('[data-static-form]').forEach((form) => {
         form.addEventListener('submit', (event) => {
@@ -290,87 +484,6 @@ const body = markDisconnectedSnapshotForms(bodyWithContactFallback)
           }
           status.textContent = 'This form is temporarily unavailable. No information was sent.'
         })
-      })
-
-      document.querySelectorAll('.elementor-menu-toggle').forEach((toggle) => {
-        const toggleMenu = () => {
-          const menu = toggle.closest('.elementor-widget-nav-menu')
-          const dropdown = menu?.querySelector('nav.elementor-nav-menu--dropdown')
-          const open = toggle.getAttribute('aria-expanded') === 'true'
-          if (!open && dropdown instanceof HTMLElement) {
-            const header = toggle.closest('.elementor-location-header')
-            const top = header ? Math.max(0, header.getBoundingClientRect().bottom) : toggle.getBoundingClientRect().bottom
-            dropdown.style.setProperty('--dc-menu-top', `${Math.ceil(top)}px`)
-            dropdown.querySelectorAll('a[tabindex="-1"]').forEach((link) => link.removeAttribute('tabindex'))
-          }
-          toggle.setAttribute('aria-expanded', String(!open))
-          toggle.classList.toggle('elementor-active', !open)
-          dropdown?.classList.toggle('elementor-active', !open)
-          dropdown?.setAttribute('aria-hidden', String(open))
-        }
-
-        toggle.addEventListener('click', toggleMenu)
-        toggle.addEventListener('keydown', (event) => {
-          if (toggle instanceof HTMLButtonElement || (event.key !== 'Enter' && event.key !== ' ')) return
-          event.preventDefault()
-          toggleMenu()
-        })
-      })
-
-      const legacyHeader = document.querySelector('.elementor-location-header')
-      legacyHeader?.querySelectorAll('a[href="/digital-training/"], a[href="/digital-training"]').forEach((link) => {
-        link.setAttribute('href', '/training')
-        if (link.textContent?.trim() === 'Digital Skills Training') link.textContent = 'AI Training'
-      })
-      const disclosureArrows = [...document.querySelectorAll('.elementor-nav-menu .menu-item-has-children > a .sub-arrow')]
-      const closeLegacySubmenus = () => disclosureArrows.forEach((arrow) => {
-        const link = arrow.closest('a')
-        const item = arrow.closest('.menu-item-has-children')
-        item?.classList.remove('is-submenu-open')
-        arrow.setAttribute('aria-expanded', 'false')
-        link?.setAttribute('aria-expanded', 'false')
-        item?.querySelector(':scope > .sub-menu')?.setAttribute('aria-hidden', 'true')
-      })
-      disclosureArrows.forEach((arrow) => {
-        const link = arrow.closest('a')
-        const item = arrow.closest('.menu-item-has-children')
-        const submenu = item?.querySelector(':scope > .sub-menu')
-        const legacyToggle = link?.querySelector('.dropdown-menu-toggle')
-        legacyToggle?.setAttribute('aria-hidden', 'true')
-        legacyToggle?.setAttribute('tabindex', '-1')
-        arrow.setAttribute('role', 'button')
-        arrow.setAttribute('tabindex', '0')
-        arrow.setAttribute('aria-label', `Toggle ${link?.textContent.trim() || 'navigation'} submenu`)
-        arrow.setAttribute('aria-expanded', 'false')
-        submenu?.querySelectorAll('a[tabindex="-1"]').forEach((child) => child.removeAttribute('tabindex'))
-        const toggleSubmenu = (event) => {
-          event.preventDefault()
-          event.stopPropagation()
-          const open = item?.classList.contains('is-submenu-open') ?? false
-          closeLegacySubmenus()
-          if (!open) {
-            item?.classList.add('is-submenu-open')
-            link?.setAttribute('aria-expanded', 'true')
-            arrow.setAttribute('aria-expanded', 'true')
-            submenu?.setAttribute('aria-hidden', 'false')
-          }
-        }
-        arrow.addEventListener('click', toggleSubmenu)
-        arrow.addEventListener('keydown', (event) => {
-          if (event.key === 'Enter' || event.key === ' ') toggleSubmenu(event)
-        })
-      })
-      document.addEventListener('keydown', (event) => {
-        if (event.key !== 'Escape') return
-        const openArrow = disclosureArrows.find((arrow) => arrow.getAttribute('aria-expanded') === 'true')
-        if (openArrow) { closeLegacySubmenus(); openArrow.focus() }
-        else {
-          const menuToggle = document.querySelector('.elementor-menu-toggle[aria-expanded="true"]')
-          if (menuToggle) { menuToggle.click(); menuToggle.focus() }
-        }
-      })
-      document.addEventListener('click', (event) => {
-        if (event.target instanceof Node && !legacyHeader?.contains(event.target)) closeLegacySubmenus()
       })
 
       document.querySelectorAll('.elementor-accordion, .elementor-toggle').forEach((group) => {

@@ -1,9 +1,0 @@
----
-import BaseLayout from '../layouts/BaseLayout.astro'
-import PageSections from '../components/PageSections.astro'
-const sections = [
-  {_type: 'contentSection', heading: 'Explore practical AI training', tone: 'dark', imageSide: 'left', image: {sourceUrl: '/images/training/ai-workflows.png', alt: 'AI workflows'}, body: [{_type: 'block', _key: 'b', style: 'normal', children: [{_type: 'span', _key: 's', text: 'Build the skills your team needs to work with confidence.', marks: []}], markDefs: []}], link: {label: 'Explore resources', href: '/resources'}},
-  {_type: 'featureSection', heading: 'How teams learn', introduction: 'Flexible learning for the work your team does.', items: [{_key: 'one', title: 'Learn', description: 'Build practical skills.'}, {_key: 'two', title: 'Apply', description: 'Put learning to work.', link: {label: 'Explore training', href: '/training'}}]},
-]
----
-<BaseLayout title="Training template preview" description="Preview reusable Digital Command training page sections."><main><h1>Training preview</h1><PageSections sections={sections} /></main></BaseLayout>

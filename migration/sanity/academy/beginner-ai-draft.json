@@ -1,0 +1,120 @@
+{
+  "_id": "drafts.academy.beginner-ai",
+  "_type": "marketingPage",
+  "title": "The Beginner’s Guide to AI Tools",
+  "path": "/academy/beginner-ai",
+  "sourceUrl": "https://learn.digitalcommand.co/beginner-ai",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore essential AI tools and strategies for building confidence in a changing workplace.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "contentSection",
+      "_key": "intro",
+      "heading": "Why this guide matters",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "intro-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "intro-0-text",
+              "text": "Unlock the potential of Artificial Intelligence and become future-ready with essential insights into AI tools and strategies.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "intro-1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "intro-1-text",
+              "text": "Success in today’s digital economy isn’t only about coding or technical expertise—it’s more about mastering tools that make AI work for you. This guide empowers you to embrace AI without feeling overwhelmed, helping you stay competitive and confident in a rapidly evolving workplace.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://lwfiles.mycourse.app/66231412e57161e45bb2d66a-public/c7241b489548d704e8c48ebfb4b71d30.png",
+        "alt": "Cover of The Beginner’s Guide to AI Tools"
+      },
+      "imageSide": "right",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get your free guide",
+        "href": "https://learn.digitalcommand.co/beginner-ai"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "chapters",
+      "heading": "Ebook contents",
+      "introduction": "Each chapter provides actionable guidance to transform how you approach work and learning in the AI age.",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "chapters-0",
+          "title": "From Doubt to Discovery",
+          "description": "Understanding AI’s role in your career. Discover how AI can be a partner in boosting your productivity and overcoming intimidation."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-1",
+          "title": "Essential AI Tools for Beginners",
+          "description": "Discover simple AI tools to automate tasks, visualize data, and enhance creativity."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-2",
+          "title": "Practical Applications Across Industries",
+          "description": "Explore real-world examples of AI in action—from marketing to HR to leadership—and how you can apply them."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-3",
+          "title": "Overcoming Barriers to AI Mastery",
+          "description": "Apply strategies for embracing AI in daily tasks. Tackle common challenges like fear of failure, lack of time, and resistance to change."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "cta",
+      "heading": "Get your free guide",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "cta-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "cta-0-text",
+              "text": "Take the first step toward a future-proof career. Learn how AI can empower you to adapt, grow, and thrive in today’s digital-first world.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get your free guide",
+        "href": "https://learn.digitalcommand.co/beginner-ai"
+      }
+    }
+  ]
+}

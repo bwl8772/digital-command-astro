@@ -1,0 +1,176 @@
+{
+  "_id": "drafts.academy.design",
+  "_type": "marketingPage",
+  "title": "Transform Adult Learning with Curiosity-Driven Experiences",
+  "path": "/academy/design",
+  "sourceUrl": "https://learn.digitalcommand.co/design",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore ways to design curiosity-driven learning experiences for adults in a digital-first world.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "contentSection",
+      "_key": "intro",
+      "heading": "Explore the guide",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "intro-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "intro-0-text",
+              "text": "Empowering educators, leaders, and trainers to craft transformative learning journeys tailored to the digital-first world.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get your free guide",
+        "href": "https://learn.digitalcommand.co/design"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "benefits",
+      "heading": "What you’ll learn",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "benefits-0",
+          "title": "Tailor experiences",
+          "description": "Tailor learning experiences for adults in digital and hybrid environments."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "benefits-1",
+          "title": "Spark curiosity",
+          "description": "Foster engagement through curiosity as a learning driver."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "benefits-2",
+          "title": "Use real-world cases",
+          "description": "Design impactful programs using real-world case studies."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "benefits-3",
+          "title": "Apply AI",
+          "description": "Use AI to design real-world scenarios that engage problem-solving."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "benefits-4",
+          "title": "Create learning moments",
+          "description": "Create transformative learning moments with actionable insights backed by neuroscience."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "authors",
+      "heading": "Meet the authors",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "authors-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "authors-0-text",
+              "text": "Dr. Brian Lambert and Erich Starrett",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "chapters",
+      "heading": "Chapters",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "chapters-0",
+          "title": "Assess",
+          "description": "Evaluate your learners’ starting points and uncover their goals to create customized experiences."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-1",
+          "title": "Challenge",
+          "description": "Design engaging challenges that mimic real-world scenarios, sparking curiosity and critical thinking."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-2",
+          "title": "Try",
+          "description": "Incorporate opportunities for learners to experiment, make mistakes, and refine their approaches."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-3",
+          "title": "Succeed",
+          "description": "Introduce structured frameworks to help learners gain clarity and confidence in their problem-solving abilities."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-4",
+          "title": "Apply",
+          "description": "Enable learners to put their new skills into practice by creating actionable, real-world assignments."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-5",
+          "title": "Reflect",
+          "description": "Guide learners in evaluating their growth and planning future applications of their knowledge."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "chapters-6",
+          "title": "The Path Forward is Purple Collar",
+          "description": "Discover how blending technical tools and creative strategies can lead to innovative, transformative learning outcomes."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "cta",
+      "heading": "Get your free guide",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "cta-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "cta-0-text",
+              "text": "Take the first step in transformative learning design. Empower adult learners through curiosity-driven experiences and actionable strategies.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get your free guide",
+        "href": "https://learn.digitalcommand.co/design"
+      }
+    }
+  ]
+}
