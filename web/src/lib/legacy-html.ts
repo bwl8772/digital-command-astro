@@ -3,6 +3,8 @@
  */
 export function normalizeLegacyHtml(html: string) {
   return html
+    // Elementor's export leaves a nonfunctional two-item breadcrumb fragment.
+    .replace(/^\s*<ul>\s*<li>\s*Home\s*<\/li>\s*<li>\s*<svg\b[^>]*>[\s\S]*?<\/svg>\s*<\/li>\s*<\/ul>/i, '')
     .replace(/(<a\b[^>]*\bhref=)(["'])https?:\/\/command\s+academy\/?\2/gi, '$1$2/digital-academy$2')
     .replace(/(<a\b[^>]*\bhref=)(["'])#\2([^>]*>\s*Digital Command\s*<\/a>)/gi, '$1$2/$2$3')
     // The shared page hero supplies the document's h1.

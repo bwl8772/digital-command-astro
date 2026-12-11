@@ -269,6 +269,11 @@ body .site-header .nav-toggle {
   height: auto;
 }
 
+.legacy-html img[data-bdt-svg] {
+  display: block;
+  width: min(6rem, 100%);
+}
+
 /* Elementor's exported rich HTML no longer has its widget sizing rules. */
 .legacy-html svg {
   display: inline-block;
@@ -504,6 +509,10 @@ body .site-header .nav-toggle {
 }
 
 @media (max-width: 600px) {
+  .content-shell {
+    padding: 3rem 0;
+  }
+
   .post-grid,
   .footer-grid {
     grid-template-columns: 1fr;
