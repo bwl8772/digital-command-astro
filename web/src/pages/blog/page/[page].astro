@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro'
+import BlogArchive from '../../../components/BlogArchive.astro'
+import { getBlogData, POSTS_PER_PAGE } from '../../../lib/blog'
+
+export async function getStaticPaths() {
+  const { posts, categories } = await getBlogData()
+  const totalPages = Math.ceil(posts.length / POSTS_PER_PAGE)
+  return Array.from({ length: Math.max(0, totalPages - 1) }, (_, index) => {
+    const page = index + 2
+    return { params: { page: String(page) }, props: { posts: posts.slice((page - 1) * POSTS_PER_PAGE, page * POSTS_PER_PAGE), categories, page, totalPages } }
+  })
+}
+const { posts, categories, page, totalPages } = Astro.props
+---
+
+<BaseLayout title={`Blog – Page ${page} | Digital Command`} description={`Explore page ${page} of Digital Command articles on AI, digital skills, transformation, and leading change.`}>
+  <BlogArchive title="Digital Command Blog" basePath="/blog" {posts} {categories} {page} {totalPages} />
+</BaseLayout>

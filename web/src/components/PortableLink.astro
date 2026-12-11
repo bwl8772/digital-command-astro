@@ -1,0 +1,15 @@
+---
+import type { MarkProps } from '@portabletext/astro/types'
+import { contentLink } from '../lib/content-link'
+
+type Props = MarkProps<{ href?: string; openInNewTab?: boolean }>
+const { node } = Astro.props
+const href = contentLink(node.markDef?.href)
+const newTab = Boolean(node.markDef?.openInNewTab && href)
+---
+
+{href ? <a href={href} target={newTab ? '_blank' : undefined} rel={newTab ? 'noopener noreferrer' : undefined}><slot />{newTab && <span class="visually-hidden"> (opens in a new tab)</span>}</a> : <span><slot /></span>}
+
+<style>
+  .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+</style>

@@ -1,0 +1,31 @@
+{
+  "name": "web",
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=24.22.1 <25"
+  },
+  "volta": {
+    "extends": "../package.json"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@portabletext/astro": "^0.2.0",
+    "@sanity/astro": "^3.6.1",
+    "@sanity/client": "^8.15.0",
+    "@sanity/image-url": "^2.1.1",
+    "astro": "^7.4.8",
+    "groq": "^6.22.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^26.6.6",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import BlogArchive from '../../components/BlogArchive.astro'
+import { getTaxonomyPaths } from '../../lib/blog'
+
+export const getStaticPaths = () => getTaxonomyPaths('authors')
+const { archive, categories, posts, page, totalPages } = Astro.props
+---
+
+<BaseLayout title={`${archive.title} articles${page > 1 ? ` – Page ${page}` : ''} | Digital Command`} description={`Explore articles by ${archive.title} on the Digital Command blog.`}>
+  <BlogArchive title={archive.title} basePath={archive.path} {posts} {categories} {page} {totalPages} />
+</BaseLayout>

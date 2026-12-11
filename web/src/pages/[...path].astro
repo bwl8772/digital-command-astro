@@ -1,0 +1,69 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import NotFound from '../components/NotFound.astro'
+import PortableBody from '../components/PortableBody.astro'
+import { getExportedDocuments } from '../lib/exported-content'
+import { getRoutableContentByPath, getRoutableContentPaths } from '../lib/sanity'
+import { normalizeSitePath, paramFromSitePath } from '../lib/paths'
+import { normalizeLegacyHtml, removeSwitchDemoTestimonials } from '../lib/legacy-html'
+import { contentDescription } from '../lib/seo'
+import { localizeWordPressAssets } from '../lib/wordpress-assets'
+import { readFileSync } from 'node:fs'
+
+export async function getStaticPaths() {
+  if (import.meta.env.CONTENT_SOURCE === 'export') {
+    // Opt-in, local review only. Production Sanity builds never use this file.
+    const previewFile = import.meta.env.CONVERSION_PREVIEW_FILE
+    const preview = previewFile ? JSON.parse(readFileSync(previewFile, 'utf8')) as { posts: Array<{ id: string; path: string; body: unknown[] }> } : null
+    const candidates = new Map(preview?.posts.map(post => [post.id, post]) || [])
+    return getExportedDocuments().map((doc) => {
+      const candidate = doc._type === 'post' && doc.wordpressId != null ? candidates.get(`wordpress.post.${doc.wordpressId}`) : null
+      if (candidate && candidate.path !== doc.path) throw new Error(`Conversion preview path mismatch for ${candidate.id}`)
+      return { params: { path: paramFromSitePath(doc.path) }, props: { doc: candidate ? { ...doc, body: candidate.body } : doc } }
+    })
+  }
+  const routes = await getRoutableContentPaths()
+  if (!routes.length) throw new Error('Sanity has no published landing pages or posts. Import and verify the WordPress content before building, or use CONTENT_SOURCE=export for an offline preview.')
+  const seen = new Set<string>()
+  return Promise.all(routes.map(async (route) => {
+    const path = normalizeSitePath(route.path)
+    if (seen.has(path)) throw new Error(`Duplicate Sanity route: ${path}`)
+    seen.add(path)
+    const content = await getRoutableContentByPath(path)
+    if (!content) throw new Error(`Sanity document missing at ${path}`)
+    return { params: { path: paramFromSitePath(path) }, props: { doc: {
+      ...content,
+      imageUrl: content.heroImage?.asset?.url || (content.heroImage?.sourceUrl || content.legacyFeaturedImageUrl ? localizeWordPressAssets(content.heroImage?.sourceUrl || content.legacyFeaturedImageUrl || '') : null),
+    } } }
+  }))
+}
+
+const { doc } = Astro.props
+const description = doc && contentDescription(doc.title, doc.excerpt, doc.legacyHtml, 'body' in doc ? doc.body : undefined)
+const legacyHtml = doc?.path === '/switch' ? removeSwitchDemoTestimonials(doc.legacyHtml || '') : doc?.legacyHtml || ''
+---
+
+{!doc ? (
+  <BaseLayout title="Page not found | Digital Command" description="This address is not part of Digital Command. Return home, or continue with solutions and the blog." seo={{ noIndex: true }}>
+    <NotFound />
+  </BaseLayout>
+) : (
+  <BaseLayout title={doc.title} description={description} image={doc.imageUrl} seo={'seo' in doc ? doc.seo : null} socialType={doc._type === 'post' ? 'article' : 'website'}>
+    <article class:list={['content-page', doc._type === 'post' ? 'blog-post' : 'marketing-page']}>
+      <header class:list={['page-hero', doc.imageUrl && 'has-image']} style={doc.imageUrl ? `--hero-image: url('${doc.imageUrl}')` : undefined}>
+        <p class="eyebrow">{doc._type === 'post' ? 'Digital Command Blog' : 'Digital Command'}</p>
+        <h1>{doc.title}</h1>
+        {doc._type === 'post' && doc.publishedAt && (
+          <p class="meta">{new Date(doc.publishedAt).toLocaleDateString('en-US')}</p>
+        )}
+      </header>
+      <div class="content-shell">
+        {'body' in doc && Array.isArray(doc.body) && doc.body.length ? (
+          <PortableBody value={doc.body} />
+        ) : (
+          <div class="prose legacy-html" set:html={localizeWordPressAssets(normalizeLegacyHtml(legacyHtml, doc.path))} />
+        )}
+      </div>
+    </article>
+  </BaseLayout>
+)}

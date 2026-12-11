@@ -1,0 +1,24 @@
+{
+  "name": "digital-command",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix web",
+    "dev:studio": "npm run dev --prefix studio",
+    "build": "npm run build --prefix web && npm run audit:wordpress-links",
+    "audit:metadata": "node scripts/audit-build-metadata.mjs",
+    "audit:wordpress-links": "node scripts/audit-wordpress-links.mjs",
+    "build:studio": "npm run build --prefix studio",
+    "check": "npm run check --prefix web && npm run typecheck --prefix studio",
+    "sanity:prepare": "node scripts/build-sanity-import.mjs",
+    "sanity:preflight": "node --env-file=studio/.env --env-file=web/.env scripts/import-sanity.mjs",
+    "sanity:import": "node --env-file=studio/.env --env-file=web/.env scripts/import-sanity.mjs --commit",
+    "snapshot:core": "node scripts/import-wordpress-snapshots.mjs",
+    "typegen": "npm run typegen --prefix studio"
+  },
+  "engines": {
+    "node": ">=24.22.1 <25"
+  },
+  "volta": {
+    "node": "24.22.1"
+  }
+}

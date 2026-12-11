@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import BlogArchive from '../../components/BlogArchive.astro'
+import { getBlogData, POSTS_PER_PAGE } from '../../lib/blog'
+
+export async function getStaticPaths() {
+  const { posts, categories } = await getBlogData()
+  return categories.flatMap((category) => {
+    const categoryPosts = posts.filter((post) => category.postPaths.includes(post.path))
+    const totalPages = Math.max(1, Math.ceil(categoryPosts.length / POSTS_PER_PAGE))
+    const slug = category.path.replace(/^\/category\//, '').replace(/\/$/, '')
+    return Array.from({ length: totalPages }, (_, index) => {
+      const page = index + 1
+      return {
+        params: { archive: page === 1 ? slug : `${slug}/page/${page}` },
+        props: { category, categories, posts: categoryPosts.slice(index * POSTS_PER_PAGE, page * POSTS_PER_PAGE), page, totalPages },
+      }
+    })
+  })
+}
+const { category, categories, posts, page, totalPages } = Astro.props
+---
+
+<BaseLayout title={`${category.title} articles${page > 1 ? ` – Page ${page}` : ''} | Digital Command`} description={`Explore Digital Command articles about ${category.title.toLowerCase()} and leading in the digital age.`}>
+  <BlogArchive title={category.title} basePath={category.path} {posts} {categories} {page} {totalPages} />
+</BaseLayout>
