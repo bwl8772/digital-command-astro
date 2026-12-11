@@ -5,4 +5,15 @@ export function normalizeLegacyHtml(html: string) {
   return html
     .replace(/(<a\b[^>]*\bhref=)(["'])https?:\/\/command\s+academy\/?\2/gi, '$1$2/digital-academy$2')
     .replace(/(<a\b[^>]*\bhref=)(["'])#\2([^>]*>\s*Digital Command\s*<\/a>)/gi, '$1$2/$2$3')
+    // The shared page hero supplies the document's h1.
+    .replace(/<(\/?)h1(?=[\s>])/gi, '<$1h2')
+}
+
+/** Remove the known unedited demo testimonials from the imported Switch page.
+ * Keep the section if an editor replaces the placeholder content in Sanity. */
+export function removeSwitchDemoTestimonials(html: string) {
+  return html.replace(
+    /<h2[^>]*>\s*Your Journey Is Just Beginning\.\s*<\/h2>[\s\S]*?(?=<h2[^>]*>\s*Switch with Confidence Today!)/i,
+    (section) => /lorem ipsum/i.test(section) && /John DoeCEO/i.test(section) ? '' : section,
+  )
 }

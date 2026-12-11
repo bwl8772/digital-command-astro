@@ -4,7 +4,7 @@ import PortableBody from '../components/PortableBody.astro'
 import { getExportedDocuments } from '../lib/exported-content'
 import { getRoutableContentByPath, getRoutableContentPaths } from '../lib/sanity'
 import { normalizeSitePath, paramFromSitePath } from '../lib/paths'
-import { normalizeLegacyHtml } from '../lib/legacy-html'
+import { normalizeLegacyHtml, removeSwitchDemoTestimonials } from '../lib/legacy-html'
 import { contentDescription } from '../lib/seo'
 import { localizeWordPressAssets } from '../lib/wordpress-assets'
 
@@ -30,6 +30,7 @@ export async function getStaticPaths() {
 
 const { doc } = Astro.props
 const description = doc && contentDescription(doc.title, doc.excerpt, doc.legacyHtml, 'body' in doc ? doc.body : undefined)
+const legacyHtml = doc?.path === '/switch' ? removeSwitchDemoTestimonials(doc.legacyHtml || '') : doc?.legacyHtml || ''
 ---
 
 {!doc ? (
@@ -41,7 +42,7 @@ const description = doc && contentDescription(doc.title, doc.excerpt, doc.legacy
     </main>
   </BaseLayout>
 ) : (
-  <BaseLayout title={doc.title} description={description} seo={'seo' in doc ? doc.seo : null}>
+  <BaseLayout title={doc.title} description={description} seo={'seo' in doc ? doc.seo : null} socialType={doc._type === 'post' ? 'article' : 'website'}>
     <article class:list={['content-page', doc._type === 'post' ? 'blog-post' : 'marketing-page']}>
       <header class:list={['page-hero', doc.imageUrl && 'has-image']} style={doc.imageUrl ? `--hero-image: url('${doc.imageUrl}')` : undefined}>
         <p class="eyebrow">{doc._type === 'post' ? 'Digital Command Blog' : 'Digital Command'}</p>
@@ -54,7 +55,7 @@ const description = doc && contentDescription(doc.title, doc.excerpt, doc.legacy
         {'body' in doc && Array.isArray(doc.body) && doc.body.length ? (
           <PortableBody value={doc.body} />
         ) : (
-          <div class="prose legacy-html" set:html={localizeWordPressAssets(normalizeLegacyHtml(doc.legacyHtml || ''))} />
+          <div class="prose legacy-html" set:html={localizeWordPressAssets(normalizeLegacyHtml(legacyHtml))} />
         )}
       </div>
     </article>

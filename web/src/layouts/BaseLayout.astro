@@ -8,15 +8,17 @@ interface Seo {
   description?: string | null
   canonicalUrl?: string | null
   noIndex?: boolean | null
+  socialImage?: { alt?: string | null; asset?: { url?: string | null } | null } | null
 }
 
 interface Props {
   title: string
   description?: string | null
   seo?: Seo | null
+  socialType?: 'website' | 'article'
 }
 
-const { title, description, seo } = Astro.props
+const { title, description, seo, socialType = 'website' } = Astro.props
 const pageTitle = seo?.title || title
 const pageDescription = seo?.description || description || ''
 const canonical = seo?.canonicalUrl || new URL(Astro.url.pathname, Astro.site).toString()
@@ -32,6 +34,14 @@ const canonical = seo?.canonicalUrl || new URL(Astro.url.pathname, Astro.site).t
     <title>{pageTitle}</title>
     {pageDescription && <meta name="description" content={pageDescription} />}
     <link rel="canonical" href={canonical} />
+    <meta property="og:site_name" content="Digital Command" />
+    <meta property="og:type" content={socialType} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:url" content={canonical} />
+    {pageDescription && <meta property="og:description" content={pageDescription} />}
+    {seo?.socialImage?.asset?.url && <meta property="og:image" content={seo.socialImage.asset.url} />}
+    {seo?.socialImage?.alt && <meta property="og:image:alt" content={seo.socialImage.alt} />}
+    <meta name="twitter:card" content={seo?.socialImage?.asset?.url ? 'summary_large_image' : 'summary'} />
     {seo?.noIndex && <meta name="robots" content="noindex, nofollow" />}
   </head>
   <body>
