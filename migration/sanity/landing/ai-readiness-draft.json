@@ -1,0 +1,343 @@
+{
+  "_id": "drafts.wordpress.page.9646",
+  "_type": "marketingPage",
+  "title": "AI Readiness",
+  "path": "/ai-readiness",
+  "sourceUrl": "https://digitalcommand.co/ai-readiness/",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore the AI Readiness Radar and the areas leaders can assess when planning AI adoption.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Is Your Organization AI-Ready?",
+      "introduction": "Introducing the AI Readiness Radar – A strategic tool for executives to assess, plan, and accelerate AI adoption. Identify gaps in AI maturity, align AI initiatives with business objectives, and future-proof your enterprise for digital dominance.",
+      "size": "compact",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Ask about the AI Readiness Assessment",
+        "href": "/contact"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "questions",
+      "heading": "The Questions Leaders Are Asking",
+      "introduction": "These aren’t just tech questions. They’re leadership questions. And the AI Readiness Radar is how you start answering them—with clarity, confidence, and command.",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "question-1",
+          "title": "Where do we even start with AI?"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "question-2",
+          "title": "What should we do next?"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "question-3",
+          "title": "Who owns AI in our organization?"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "question-4",
+          "title": "What do our people need to succeed?"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "question-5",
+          "title": "How do we ensure our AI is secure, ethical, and effective?"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "why",
+      "heading": "Why It Matters",
+      "body": [
+        {
+          "_key": "155e21415989",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "AI is transforming business, but most organizations are underprepared. Without a clear AI strategy, leaders risk inefficiencies, missed ROI, and costly delays. This tool helps you take control before your competition does.",
+              "_key": "c6279100d0ce"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        }
+      ],
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/03/Screenshot_82.png",
+        "alt": "AI readiness radar covering strategy, data, architecture, operations, and impact"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "audience",
+      "heading": "Who It’s For",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "audience-1",
+          "title": "Executive Leadership",
+          "description": "CEO, COO, CFO",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/expert_network-qoagdx9xr5vl7yecs2qq6nnlspo5o96l8nf9oiktl6.png",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "audience-2",
+          "title": "Tech & Data Leaders",
+          "description": "CIO, CTO, CDO",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/icons8-terra-tech-100-r36vi0y5r0mb2wzbbgeu52lg7b0imtd71ynydljw5c.png",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "audience-3",
+          "title": "Transformation Owners",
+          "description": "Head of AI, Head of Digital Transformation",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/resilience-qoagebdil8mixxcjck10papjapwchspemvd3m93ce8.png",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "audience-4",
+          "title": "Operational Stakeholders",
+          "description": "HR, Sales, IT, Compliance",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/digital-calendar-qo3piz8h0lnmfzj7ap84z5c19ip0hh9gvdbe3axcao.png",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "audience-5",
+          "title": "Industries: Enterprise",
+          "description": "Mid-Market, Government, and Regulated Sectors",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/icons8-operational-risk-100-r36vlg30mbavbu0gcfmyppiu0s5ln5y16w4k8uhbi8.png",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "measures",
+      "heading": "What It Measures",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "measure-1",
+          "title": "🚀 AI Strategy",
+          "description": "Align AI to your business goals with a clear, ethical, and actionable roadmap."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "measure-2",
+          "title": "📊 AI Data",
+          "description": "Make your data usable, compliant, and powerful enough to fuel AI confidently."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "measure-3",
+          "title": "⚙️ AI Architecture",
+          "description": "Validate that your systems, infrastructure, and tech stack are AI-ready."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "measure-4",
+          "title": "💼 AI Operations",
+          "description": "Integrate AI into processes that actually move the business forward"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "measure-5",
+          "title": "📈 AI Impact",
+          "description": "Measure if your AI investments are delivering the value your board expects. Orange Zone"
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "outcomes",
+      "heading": "What You’ll Get",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "outcome-1",
+          "title": "An AI Maturity Score"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "outcome-2",
+          "title": "A Custom Strategy Roadmap"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "outcome-3",
+          "title": "Access to AI Experts"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "outcome-4",
+          "title": "Confidence in decision-making"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "guide",
+      "heading": "The Leader’s Guide to AI Readiness",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "guide-intro",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "guide-intro-text",
+              "marks": [],
+              "text": "This guide is your fast track to understanding, adopting, and accelerating AI inside your organization. Built for leaders who want clarity, not jargon."
+            }
+          ]
+        },
+        {
+          "_key": "955b29ae9202",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Diagnose your organization's AI readiness using real-world frameworks",
+              "_key": "ad3b87c57e1a"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "3658769ba495",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Overcome “data drag” and move from strategy to action",
+              "_key": "6f4684b8fdb2"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "a279df56feba",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Build speed layers that drive real-time decisions and agility",
+              "_key": "4eb18a1c05c8"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "b96011e1a180",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Empower your teams to lead change—not resist it",
+              "_key": "3b5d6a73966a"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "10f267f5cef9",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Translate AI into measurable business impact",
+              "_key": "83da7c0d6c39"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "close",
+      "heading": "Master change. Lead with command.",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "close-copy",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "close-copy-text",
+              "marks": [],
+              "text": "This is your roadmap to digital leadership."
+            }
+          ]
+        }
+      ],
+      "link": {
+        "_type": "sectionLink",
+        "label": "Ask about the AI Readiness Assessment",
+        "href": "/contact"
+      }
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "_id": "drafts.preview.solutions",
+  "_type": "marketingPage",
+  "title": "Digital Command: Solutions",
+  "path": "/solutions",
+  "sourceUrl": "https://digitalcommand.co/solutions",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore Digital Command solutions for AI strategy, digital skills, and organizational resilience.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "source-hero",
+      "heading": "Digital Command: Solutions",
+      "introduction": "Building the blueprint to remove data drag and accelerate agility in the digital economy.",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/wireless-connection-technology-in-city-.jpg",
+        "alt": ""
+      },
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "intro",
+      "heading": "Unlock digital command",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "intro-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "intro-body-text",
+              "text": "Take The AI Lead with a holistic approach to supporting digital transformation at both the individual and organizational levels, ensuring that professionals and companies not only adapt to but also thrive in the digital era.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Let’s talk",
+        "href": "/contact"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "intro-video",
+      "heading": "Unveiling AI's Hidden Potential",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "intro-video-video",
+          "title": "Unveiling AI's Hidden Potential",
+          "url": "https://www.youtube.com/watch?v=ZnnelBcaqws"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "services",
+      "heading": "Resources and expertise",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "guides",
+          "title": "Guides and reports",
+          "description": "Organized and published materials such as tools, job aids, primers, and roadmaps for success. Our content architecture includes deliverables and assets designed for real-world application, utilizing multimedia formats.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/digital-content-rgeag7hpo9ca6jw832oul8xiuucajg8lutiz9hbu68.png",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "methods",
+          "title": "Scalable, proven methods",
+          "description": "Learning new ways of digital work. Broad, holistic perspectives of digital transformation challenges across organizational silos and industries, including many data points and deep subject matter expertise.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/method-rgeag9de1xeutrths3i3q8gg1m30yug2j2ty8191ts.png",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "panel",
+          "title": "AI Lead expert panel",
+          "description": "Our ai leaders network comprises industry-leading professionals with extensive experience in digital transformation and resilience strategies. They provide invaluable insights and guidance, helping your organization navigate complex challenges and achieve sustained success.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/expertise-rgeag8fjv3dki5uuxl3h5qozg87nr5cc6y6gqrag00.png",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "network",
+          "title": "AI Leaders Network",
+          "description": "Subject matter expert-driven community exchanging knowledge and ideas. The community aspect emphasizes facilitation to ensure a dynamic exchange of information and lessons learned.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/noun-community-rgeagab88rg55ds4mlwqaq7wmzye6jjsv7hfpb7nnk.png",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "certification",
+          "title": "Purple Collar certification",
+          "description": "A pathway for learning and certification based on skills and actions. It includes a large library of curated organizational templates and methods on “how to do it,” centralizing authority to provide Digital Age credentials.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/expertise-rgeag8fjv3dki5uuxl3h5qozg87nr5cc6y6gqrag00.png",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "coaching",
+          "title": "Performance coaching",
+          "description": "Recognizing that one-size-fits-all approaches do not always yield the best results, Digital Command offers personalized coaching tailored to the specific needs of an individual.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/coaching-rgeag7hpo9ca6jw832oul8xiuucajg8lutiz9hbu68.png",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "metrics",
+      "heading": "Digital transformation challenges",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "overwhelm",
+          "title": "Eliminating overwhelm and prioritizing efforts",
+          "description": "78%"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "barriers",
+          "title": "Break through organizational barriers",
+          "description": "85%"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "start",
+          "title": "Figuring out where to start with AI transformation",
+          "description": "92%"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "process",
+          "title": "Building scalable, AI-enabled process",
+          "description": "63%"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "alignment",
+          "title": "Aligning digital initiatives with strategy",
+          "description": "70%"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "leadership",
+          "title": "Developing digital leadership capabilities",
+          "description": "80%"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "solutions-video",
+      "heading": "Collaborative Learning: Learning in the AI Age",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "solutions-video-video",
+          "title": "Collaborative Learning: Learning in the AI Age",
+          "url": "https://www.youtube.com/watch?v=GLyep4ZgBuw"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "solutions",
+      "heading": "Our solutions",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "change",
+          "title": "Change management",
+          "description": "Streamline the adoption of new technologies and processes.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/vr-businessman-and-web-developer-in-cyber-metaverse-seo-coding-and-big-data-digital-transformati-rgeagmjdodt0stqnqgd3930ue82yhxk05aj7emmp8g.jpg",
+            "alt": "Change management"
+          },
+          "imageStyle": "photo",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Learn more",
+            "href": "/change-management"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "expert",
+          "title": "Expert Network",
+          "description": "Access a wealth of expertise and collaborative opportunities.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/finger-touching-ai-technology-future-cyberspace-digital-neural-network-big-data-concept-rgeag8fstv9pyob50s9opokxhg0gah013cqx7h7lts.jpg",
+            "alt": "Expert Network"
+          },
+          "imageStyle": "photo",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Learn more",
+            "href": "/expert-network"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "training",
+          "title": "Training",
+          "description": "Elevate digital skills and competencies.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/ai-enhanced-education-the-bright-future-of-learning-and-innovation-driven-by-ai--rgeag5ma9d5uzuf8h91t07ajpaecndou2ysgrnbscg.jpg",
+            "alt": "Training"
+          },
+          "imageStyle": "photo",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Learn more",
+            "href": "/training"
+          }
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "steps",
+      "heading": "Next steps",
+      "introduction": "Engaging effectively with Digital Command to leverage our resources and expertise can kickstart or enhance your digital transformation journey.",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "consultation",
+          "title": "Schedule an AI strategy consultation",
+          "description": "Get expert guidance to align AI with your business goals and identify high-impact opportunities."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "briefing",
+          "title": "Attend an executive AI briefing",
+          "description": "Join an exclusive session to understand the latest AI trends and how they apply to your industry."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "plan",
+          "title": "Launch your AI acceleration plan",
+          "description": "Partner with us to build a scalable, future-proof AI roadmap tailored to your organization."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "leaders",
+          "title": "Join the Enterprise AI Leaders Network",
+          "description": "Connect with top executives and AI pioneers to exchange insights and best practices."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "guide",
+      "heading": "Mastering the Digital Shift",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "guide-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "guide-body-text",
+              "text": "Explore the Digital Command guide to the digital shift.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/11/Ebook-Mastering-the-Digital-Shift-Landing-Page-1024x576.png",
+        "alt": "Mastering the Digital Shift guide"
+      },
+      "imageSide": "right",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get the guide",
+        "href": "https://learn.digitalcommand.co/shift"
+      },
+      "imageIsLink": true
+    }
+  ]
+}

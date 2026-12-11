@@ -1,0 +1,681 @@
+{
+  "_id": "drafts.preview.faq",
+  "_type": "marketingPage",
+  "title": "Frequently Asked Questions",
+  "path": "/faq",
+  "sourceUrl": "https://digitalcommand.co/faq",
+  "seo": {
+    "_type": "seo",
+    "description": "Find answers about Digital Command programs, projects, and the Expert Network.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "faq-hero",
+      "eyebrow": "Get help",
+      "heading": "Frequently Asked Questions",
+      "introduction": "Welcome to the Digital Command FAQ page! Here, you’ll find answers to commonly asked questions about our project-based work, Expert Network, and Digital Command Academy, designed to help you understand the benefits, commitments, and processes involved across our comprehensive digital resilience initiatives.",
+      "tone": "light",
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "hub",
+      "heading": "FAQ hub",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "hub-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "hub-body-text",
+              "text": "Welcome to our FAQ Hub, your gateway to understanding everything about Digital Command. Explore the foundational concepts through our Approach FAQs, learn about the benefits and logistics of our Digital Command Academy, and discover how joining our Expert Network can enhance your professional growth. Lastly, our Why Participate FAQs highlight the tangible benefits and opportunities of engaging with our programs and methodologies to transform your organization and career.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light"
+    },
+    {
+      "_type": "faqSection",
+      "_key": "approach",
+      "heading": "Approach FAQs",
+      "questions": [
+        {
+          "_type": "faqItem",
+          "_key": "question-1",
+          "question": "What is the Digital Command Approach",
+          "answer": [
+            {
+              "_key": "661fc5812a4d",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The Digital Command approach embodies core principles and methodologies aimed at transforming organizations through digital innovation and strategic alignment. Unlike traditional methods, Digital Command focuses on holistic integration and agile responses to digital trends, emphasizing leadership and culture change.",
+                  "_key": "89de50736cae"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "bullet"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "question-2",
+          "question": "What Has Digital Command Helped Others Achieve",
+          "answer": [
+            {
+              "_key": "20c6e73b865c",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Digital Command has worked on a diverse range of projects, from building market entry strategy for climate technologies, providing environmental validations and modeling expertise, setting and implementing sustainability strategies, to conducting commercial due diligence on climate investments. You can see our ",
+                  "_key": "80c935f7bd9a"
+                },
+                {
+                  "_type": "span",
+                  "marks": [
+                    "strong",
+                    "237bb08d7557"
+                  ],
+                  "text": "case studies",
+                  "_key": "f1f77bc37b4e"
+                },
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": " for more examples. In all cases, we focus on tangible project outcomes and will flexibly adapt to changes as needed to successfully deliver these outcomes.",
+                  "_key": "e8aba4c3aee5"
+                }
+              ],
+              "markDefs": [
+                {
+                  "_key": "237bb08d7557",
+                  "_type": "link",
+                  "href": "/solutions/"
+                }
+              ],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "bullet"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "question-3",
+          "question": "What is Required to Implement",
+          "answer": [
+            {
+              "_key": "f1c0fd6b89c1",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Implementing Digital Command requires both employee and cultural shifts, including adopting new technologies, processes, and a mindset oriented towards continuous innovation.",
+                  "_key": "2da4cc440bc2"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "bullet"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "question-4",
+          "question": "What Impacts Should We Expect",
+          "answer": [
+            {
+              "_key": "b3daab389039",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We have several ways that we measure impact, namely: Customer feedback, satisfaction scores and testimonials; Project outcomes, including any digital transformation or adoption metrics; Number of experts matched on customer projects; Time experts spend on delivering digital work.",
+                  "_key": "b0a76d7370cb"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "bullet"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "question-5",
+          "question": "What Types of Companies or Industries Benefit Most",
+          "answer": [
+            {
+              "_key": "54326f67722f",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Our approach is versatile and benefits a wide range of industries, particularly those in sectors like technology, finance, healthcare, and retail, where adapting to digital change is crucial for success.",
+                  "_key": "5c321a9ca72c"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "bullet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "faqSection",
+      "_key": "academy-questions",
+      "heading": "Digital Command Academy questions",
+      "questions": [
+        {
+          "_type": "faqItem",
+          "_key": "question-6",
+          "question": "How Does the Leadership Program Work",
+          "answer": [
+            {
+              "_key": "fcb884d60695",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Our Leadership Program provides a structured Cohort of courses providing foundational digital skills and exploring advanced strategies for digital command in the digital and AI age.",
+                  "_key": "b388ba1c9fde"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "bullet"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "question-7",
+          "question": "Who Should Attend",
+          "answer": [
+            {
+              "_key": "580cc31be35c",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The Digital Command Leadership program is ideal for professionals at all levels seeking to enhance their digital capabilities, from new employees to seasoned leaders.",
+                  "_key": "3f8267b04b57"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "bullet"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "question-8",
+          "question": "What Are the Logistics of Attending",
+          "answer": [
+            {
+              "_key": "f24d47f57b98",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The Digital Command Leadership Program is available online with regular Cohort start dates scheduled to accommodate different time zones and work schedules. ",
+                  "_key": "3a7962a82aa2"
+                },
+                {
+                  "_type": "span",
+                  "marks": [
+                    "1f92c4b2b795",
+                    "strong"
+                  ],
+                  "text": "Find out more",
+                  "_key": "a3a972f798bc"
+                },
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": ".",
+                  "_key": "203ac385d90b"
+                }
+              ],
+              "markDefs": [
+                {
+                  "_key": "1f92c4b2b795",
+                  "_type": "link",
+                  "href": "/one-digital-world/",
+                  "openInNewTab": true
+                }
+              ],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "bullet"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "question-9",
+          "question": "What Certifications or Credentials Are Earned",
+          "answer": [
+            {
+              "_key": "0022ce10e8ac",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Participants can earn certifications that validate their newly acquired digital skills and digital leadership strategies.",
+                  "_key": "e44de52e5d83"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "bullet"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "question-10",
+          "question": "Any Ongoing Help After Training",
+          "answer": [
+            {
+              "_key": "afbc3d6fed51",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Yes, Digital Command offers follow-up support and continuous learning opportunities through our virtual Digital Command Academy, including advanced courses and refresher sessions to ensure ongoing development.",
+                  "_key": "28401e5fed4a"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "bullet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "academy",
+      "heading": "Digital Command Academy",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "academy-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "academy-body-text",
+              "text": "Digital Command Academy is an intensive virtual training program designed to equip professionals with the skills necessary to lead and succeed in the digital age. It offers a range of virtual courses that cover critical areas of digital transformation, from foundational concepts to advanced strategies and leadership. We also have the Digital Command Leadership Program, which is a cohort-based 8-week program designed to accelerate and bootstrap digital command. Participants gain practical knowledge, earn certifications, and join a community of peers dedicated to driving digital excellence.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Explore the Academy",
+        "href": "https://learn.digitalcommand.co/"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "expert-network",
+      "heading": "Expert Network",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "expert-network-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "expert-network-body-text",
+              "text": "Our Expert Network is a collaborative community of professionals with expertise in various aspects of digital transformation and technology. Members share insights, engage in discussions, and contribute to projects that drive innovation and best practices in the digital space. This network not only fosters professional growth through knowledge sharing and networking opportunities but also enhances the digital capabilities of organizations across industries.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Explore the Expert Network",
+        "href": "/expert-network"
+      }
+    },
+    {
+      "_type": "faqSection",
+      "_key": "experts",
+      "heading": "Expert Network questions",
+      "questions": [
+        {
+          "_type": "faqItem",
+          "_key": "question-11",
+          "question": "Who Qualifies for the Expert Network",
+          "answer": [
+            {
+              "_key": "6465449c8da2",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Qualification is based on professional experience and expertise in relevant fields, with an application process to assess suitability.",
+                  "_key": "4654c00a1d3c"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "bullet"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "question-12",
+          "question": "What are the Benefits of Joining the Expert Network",
+          "answer": [
+            {
+              "_key": "f03b2ad052fb",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Members gain access to exclusive networking events, professional development opportunities, and a platform to share and grow their expertise.",
+                  "_key": "a67ce69b1b02"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "bullet"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "question-13",
+          "question": "How Will My Skills Be Matched To Clients",
+          "answer": [
+            {
+              "_key": "b56da9896ea2",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We invite you to fill out an onboarding form to let us know your digital and industry expertise areas as well as your interests. We use this information to make sure you’re matched with projects where your skills and interests align with project needs. We acknowledge that skills and interests are not static, so we will periodically resurvey experts to make sure our records are up to date.",
+                  "_key": "d41ed54b4b4a"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "bullet"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "question-14",
+          "question": "What is the Commitment Required",
+          "answer": [
+            {
+              "_key": "9f9f68860035",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Members are expected to actively participate in discussions and initiatives, dedicating time to both personal growth and community contributions.",
+                  "_key": "c9494d902fd9"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "bullet"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "question-15",
+          "question": "Is There a Geographic Restriction",
+          "answer": [
+            {
+              "_key": "902fbc51b99a",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The Expert Network is global, accepting members from around the world to foster a diverse and comprehensive professional community.",
+                  "_key": "71f0ee2c6203"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "bullet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "faqSection",
+      "_key": "participate",
+      "heading": "Why participate?",
+      "questions": [
+        {
+          "_type": "faqItem",
+          "_key": "question-16",
+          "question": "How Does Digital Command Engage With Our Team",
+          "answer": [
+            {
+              "_key": "0fe4d0364e59",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Our aim is to act as an extension of your team or department. In previous engagements, we have created joint Slack channels, Google Drives, Notion directories and have collaborated using Google Suite to work in real-time and to keep our customers updated. We have also used project management software tools such as Asana, Jira, and Trello to work seamlessly with our customers’ team and existing systems.",
+                  "_key": "a423c60fb6cf"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "question-17",
+          "question": "What Does an Average Client Project Look Like? How Long is It",
+          "answer": [
+            {
+              "_key": "61760a0ada00",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "An average client project is typically between one to three months long on a fixed monthly retainer, with a core execution team of one to three experts. We offer flexible contract extensions generally on a quarterly basis. We help to co-create a clear scope of work, deliverables, and integrate our expert team with our customers’ relevant team or department – working self-sufficiently but also collaboratively with our customers.",
+                  "_key": "0a25b09a3613"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "question-18",
+          "question": "What Are the Benefits of Adopting the Digital Command Approach",
+          "answer": [
+            {
+              "_key": "0c9618ef2e6f",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Adopting this approach can significantly enhance your company’s adaptability, innovation, and market competitiveness.",
+                  "_key": "82729a2ce4a8"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "question-19",
+          "question": "How Will These Programs Advance My Career or Business",
+          "answer": [
+            {
+              "_key": "736f26ef1015",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Engaging with Digital Command programs supports career progression and business development through enhanced skills, networking, and recognition in the industry.",
+                  "_key": "a92d9e9e40c5"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "question-20",
+          "question": "Why Will This Differentiate Me",
+          "answer": [
+            {
+              "_key": "5191b153cba3",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Participation enhances leadership qualities by equipping you with insights into digital trends, better decision-making tools, and strategies for effectively managing change within your organization.",
+                  "_key": "c636c663c6eb"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "engage",
+      "heading": "Why engage",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "engage-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "engage-body-text",
+              "text": "Engaging with Digital Command offers you and your organization a structured yet flexible approach to navigating the complexities of digital transformation. Our focus is on delivering tangible outcomes through a partnership that extends beyond mere consultancy; we embed ourselves as part of your team to truly understand and tackle your unique challenges. By engaging with us, you gain access to industry-leading expertise, tailored solutions that drive competitive advantage, and a proactive approach to embracing digital change that ensures your organization is not just surviving but thriving in the digital era.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Contact us",
+        "href": "/contact"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "guide",
+      "heading": "Mastering the Digital Shift",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "guide-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "guide-body-text",
+              "text": "Explore the guide to turning digital challenges into career opportunities and growth.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get the guide",
+        "href": "https://learn.digitalcommand.co/shift"
+      },
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/11/Ebook-Mastering-the-Digital-Shift-Landing-Page-1024x576.png",
+        "alt": "Mastering the Digital Shift guide"
+      },
+      "imageSide": "right",
+      "imageIsLink": true
+    }
+  ]
+}

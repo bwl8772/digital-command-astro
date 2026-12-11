@@ -1,0 +1,337 @@
+{
+  "_id": "drafts.preview.resources",
+  "_type": "marketingPage",
+  "title": "Digital Command: Resources",
+  "path": "/resources",
+  "sourceUrl": "https://digitalcommand.co/resources",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore Digital Command courses, events, webinars, and resources for leading digital change.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Digital Command: Resources",
+      "introduction": "Your go-to hub for mastering change, leading with command, and future-proofing your career. Access cutting-edge virtual courses, live shows, certifications, webinars, and more. Start your journey to digital command today.",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/wireless-connection-technology-in-city-.jpg",
+        "alt": ""
+      },
+      "size": "compact"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "resources",
+      "heading": "Explore resources",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "courses",
+          "title": "Virtual courses",
+          "description": "Gain practical skills to navigate and lead in an AI-driven world without needing a coding background.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/digital-content-rgeag7hpo9ca6jw832oul8xiuucajg8lutiz9hbu68.png",
+            "alt": ""
+          },
+          "imageStyle": "icon",
+          "link": {
+            "_type": "sectionLink",
+            "label": "View courses",
+            "href": "https://learn.digitalcommand.co/"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "leadership",
+          "title": "AI leadership training",
+          "description": "Take the AI Lead. Join our fellowship program to connect with industry experts and elevate your digital leadership capabilities.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/method-rgeag9de1xeutrths3i3q8gg1m30yug2j2ty8191ts.png",
+            "alt": ""
+          },
+          "imageStyle": "icon",
+          "link": {
+            "_type": "sectionLink",
+            "label": "View fellowship",
+            "href": "/fellowship"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "show",
+          "title": "Live stream show",
+          "description": "Tune in every Friday to discover actionable strategies for embracing digital transformation through engaging, real-time discussions.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/expertise-rgeag8fjv3dki5uuxl3h5qozg87nr5cc6y6gqrag00.png",
+            "alt": ""
+          },
+          "imageStyle": "icon",
+          "link": {
+            "_type": "sectionLink",
+            "label": "View show",
+            "href": "https://www.brianlambert.live/"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "certifications",
+          "title": "Certifications",
+          "description": "Home of the Digital IQ industry certification. Validate your skills and stand out with certifications tailored to the needs of the digital-first economy.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/noun-community-rgeagab88rg55ds4mlwqaq7wmzye6jjsv7hfpb7nnk.png",
+            "alt": ""
+          },
+          "imageStyle": "icon",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Ask about certifications",
+            "href": "/contact"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "webinars",
+          "title": "Webinars",
+          "description": "Participate in exclusive webinars designed to tackle real-world digital transformation challenges.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/expertise-rgeag8fjv3dki5uuxl3h5qozg87nr5cc6y6gqrag00.png",
+            "alt": ""
+          },
+          "imageStyle": "icon",
+          "link": {
+            "_type": "sectionLink",
+            "label": "View webinars",
+            "href": "/webinars"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "events",
+          "title": "City-tour events",
+          "description": "Partner with us to explore enterprise AI strategy and leadership with Digital Command’s in-person city tour events.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/coaching-rgeag7hpo9ca6jw832oul8xiuucajg8lutiz9hbu68.png",
+            "alt": ""
+          },
+          "imageStyle": "icon",
+          "link": {
+            "_type": "sectionLink",
+            "label": "View events",
+            "href": "/events"
+          }
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "why",
+      "heading": "Why Digital Command?",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "future",
+          "title": "Future-proof your career",
+          "description": "Stay relevant in an evolving digital landscape."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "practical",
+          "title": "Practical learning",
+          "description": "Skills you can apply immediately."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "support",
+          "title": "Expert support",
+          "description": "Guidance tailored to your goals."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "accessible",
+          "title": "Accessible for all",
+          "description": "No technical background required."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "video-one",
+      "heading": "Unveiling AI's Hidden Potential",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "video-one-embed",
+          "title": "Unveiling AI's Hidden Potential",
+          "url": "https://www.youtube.com/watch?v=ZnnelBcaqws"
+        }
+      ],
+      "tone": "soft",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Let’s talk",
+        "href": "/contact"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "metrics",
+      "heading": "Resources at a glance",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "m1",
+          "title": "Virtual courses",
+          "description": "Completed: 87%"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "m2",
+          "title": "Fellowship enrollments",
+          "description": "Enrolled: 85%"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "m3",
+          "title": "Certifications achieved",
+          "description": "Certified: 92%"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "m4",
+          "title": "Webinar engagement",
+          "description": "Engagement: 63%"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "m5",
+          "title": "Live stream growth",
+          "description": "Audience growth: 100%"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "m6",
+          "title": "Event participation",
+          "description": "Participation: 80%"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "video-two",
+      "heading": "Collaborative Learning: Learning in the AI Age",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "video-two-embed",
+          "title": "Collaborative Learning: Learning in the AI Age",
+          "url": "https://www.youtube.com/watch?v=GLyep4ZgBuw"
+        }
+      ],
+      "tone": "light"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "solutions",
+      "heading": "Our solutions",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "change",
+          "title": "Change management",
+          "description": "Streamline the adoption of new technologies and processes.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/vr-businessman-and-web-developer-in-cyber-metaverse-seo-coding-and-big-data-digital-transformati-rgeagmjdodt0stqnqgd3930ue82yhxk05aj7emmp8g.jpg",
+            "alt": "Change management"
+          },
+          "imageStyle": "photo",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Learn more",
+            "href": "/change-management"
+          },
+          "eyebrow": "Activate"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "network",
+          "title": "Expert network",
+          "description": "Access a wealth of expertise and collaborative opportunities.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/finger-touching-ai-technology-future-cyberspace-digital-neural-network-big-data-concept-rgeag8fstv9pyob50s9opokxhg0gah013cqx7h7lts.jpg",
+            "alt": "Expert network"
+          },
+          "imageStyle": "photo",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Learn more",
+            "href": "/expert-network"
+          },
+          "eyebrow": "Connect"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "training",
+          "title": "Digital skills acumen and training",
+          "description": "Elevate digital skills and competencies.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/ai-enhanced-education-the-bright-future-of-learning-and-innovation-driven-by-ai--rgeag5ma9d5uzuf8h91t07ajpaecndou2ysgrnbscg.jpg",
+            "alt": "Digital skills acumen and training"
+          },
+          "imageStyle": "photo",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Learn more",
+            "href": "/training"
+          },
+          "eyebrow": "Enable"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "guide",
+      "heading": "Mastering the Digital Shift",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "guide-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "guide-text",
+              "text": "Explore the guide to turning digital challenges into career opportunities and growth.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/11/Ebook-Mastering-the-Digital-Shift-Landing-Page-1024x576.png",
+        "alt": "Mastering the Digital Shift guide"
+      },
+      "imageSide": "right",
+      "imageIsLink": true,
+      "link": {
+        "_type": "sectionLink",
+        "label": "Explore the guide",
+        "href": "https://learn.digitalcommand.co/shift"
+      }
+    }
+  ]
+}

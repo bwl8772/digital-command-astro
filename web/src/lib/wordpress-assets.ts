@@ -6,7 +6,7 @@ const paths = new Set(assetPaths)
 
 export function localizeWordPressAssets(value: string) {
   return value.replace(
-    /https?:\/\/(?:www\.)?digitalcommand\.co(\/wp-(?:content|includes)\/[^\s"'<>\\)]+)/gi,
+    /(?:https?:)?\/\/(?:www\.)?(?:digitalcommand\.co|wordpress-1565623-6085193\.cloudwaysapps\.com)(\/wp-(?:content|includes)\/[^\s"'<>\\)]+)/gi,
     (original, relative: string) => {
       try {
         const url = new URL(relative.replaceAll('&amp;', '&'), 'https://digitalcommand.co')

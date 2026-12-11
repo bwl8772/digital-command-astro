@@ -1,0 +1,490 @@
+{
+  "_id": "drafts.preview.home",
+  "_type": "marketingPage",
+  "title": "Your Partners in Seamless Digital Transition",
+  "path": "/",
+  "sourceUrl": "https://digitalcommand.co/",
+  "seo": {
+    "_type": "seo",
+    "description": "Digital Command helps people and organizations lead change with digital skills, expertise, and resilience.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Your Partners in Seamless Digital Transition",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get started",
+        "href": "/solutions"
+      },
+      "introduction": "Unlocking economic growth and unlimited possibilities with people-focused resilience services.",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/smart-pretty-business-woman-taking-a-break-while-cheaking-her-digital-tablet-in-the-office.jpg",
+        "alt": ""
+      },
+      "size": "large"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "organizations",
+      "heading": "Organizations",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "spectrum",
+          "title": "Spectrum",
+          "description": "",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/spectrum.png",
+            "alt": "Spectrum logo"
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "macys",
+          "title": "Macy’s",
+          "description": "",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/macys.png",
+            "alt": "Macy’s logo"
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "ford",
+          "title": "Ford",
+          "description": "",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/ford.png",
+            "alt": "Ford logo"
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "elastic",
+          "title": "Elastic",
+          "description": "",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/elastic.png",
+            "alt": "Elastic logo"
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "avalara",
+          "title": "Avalara",
+          "description": "",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/avalara.png",
+            "alt": "Avalara logo"
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "broadcom",
+          "title": "Broadcom",
+          "description": "",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/broadcom.png",
+            "alt": "Broadcom logo"
+          },
+          "imageStyle": "icon"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "intro-video",
+      "heading": "Possibility Pioneering: Creating the Future, Today",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "intro-video-video",
+          "title": "Possibility Pioneering: Creating the Future, Today",
+          "url": "https://www.youtube.com/watch?v=7lW5qQAkHaw"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "change",
+      "heading": "People must go digital",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "change-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "change-body-text",
+              "text": "According to McKinsey, 70% of digital transformations fail, primarily due to resistance from employees. This resistance often stems from a lack of understanding, fear of obsolescence, or discomfort with new workflows.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Our story",
+        "href": "/our-story"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "metrics",
+      "heading": "The future is now",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "interactions",
+          "title": "Digital interactions",
+          "description": "Over 4.95 billion people use the internet worldwide, accounting for more than 62% of the global population (DataReportal)."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "roi",
+          "title": "Digital ROI",
+          "description": "Organizations driving digital transformation report up to 45% revenue growth following their transformation efforts (SAP)."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "tools",
+          "title": "Digital tools",
+          "description": "300% increase in remote work in the U.S. alone since COVID (US Census Bureau)."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "productivity",
+          "title": "Digital productivity gain",
+          "description": "Up to 20% productivity improvements in industries fully leveraging digital technologies (McKinsey)."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "paradox",
+      "heading": "The digital paradox",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "paradox-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "paradox-text",
+              "text": "Smart people often don’t know what they don’t know.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "about",
+      "heading": "We empower people to thrive in the digital age",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "about-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "about-body-text",
+              "text": "Choose the right experts for the job. Future proof and grow your organization. Increase your organization’s capacity for change. Help people and teams command the future.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Learn more",
+        "href": "/about-us"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "services",
+      "heading": "Ways we help",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "resilience",
+          "title": "Resilience as a Service",
+          "description": ""
+        },
+        {
+          "_type": "featureItem",
+          "_key": "cohorts",
+          "title": "Virtual training and cohorts",
+          "description": ""
+        },
+        {
+          "_type": "featureItem",
+          "_key": "academy",
+          "title": "Digital Command Academy",
+          "description": ""
+        },
+        {
+          "_type": "featureItem",
+          "_key": "labs",
+          "title": "Innovation labs",
+          "description": ""
+        },
+        {
+          "_type": "featureItem",
+          "_key": "packages",
+          "title": "Flexible packages",
+          "description": ""
+        },
+        {
+          "_type": "featureItem",
+          "_key": "customer",
+          "title": "Customer-centric strategy planning",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "genius",
+      "heading": "Everyone has a genius zone",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "genius-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "genius-body-text",
+              "text": "At Digital Command, we believe digital transformation challenges can be solved by deploying human ingenuity for its most creative and innovative good and fullest potential to command the digital age.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "help-metrics",
+      "heading": "How we help",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "training",
+          "title": "Virtual training",
+          "description": "95%"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "consulting",
+          "title": "Consulting services",
+          "description": "88%"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "workshops",
+          "title": "Workshops",
+          "description": "92%"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "network",
+          "title": "Expert Network",
+          "description": "80%"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "help-video",
+      "heading": "Digital Transformation: Tips for Success",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "help-video-video",
+          "title": "Digital Transformation: Tips for Success",
+          "url": "https://www.youtube.com/watch?v=C2JoXQm-yx4"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "solutions",
+      "heading": "How we make it happen",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "network",
+          "title": "Expert network",
+          "description": "Our team of experts enhance digital fluency in all fields while elevating resilience and execution across the organization.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Explore the network",
+            "href": "/expert-network"
+          },
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/expert_network-rgeag8fjvj5xmcc72rwl6i2yv01z52dhuo0x0670lm.png",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "academy",
+          "title": "Digital Command Academy",
+          "description": "Prepare to innovate and adapt in a digital first world with action-oriented experiences that blend reality, action, and creativity.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Explore the Academy",
+            "href": "/digital-academy"
+          },
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/digital-calendar-rgeag7hpo9ca6jw832oul8xiuucajg8lutiz9hbu68.png",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "resilience",
+          "title": "Resiliency services",
+          "description": "We model the desired change and provide ongoing support to facilitate positive disruption while maintaining continuity of operations.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Explore resiliency services",
+            "href": "/change-management"
+          },
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/elementor/thumbs/resilience-rgeagab88rg55ds4mlwqaq7wmzye6jjsv7hfpb7nnk.png",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "clients",
+      "heading": "Our clients activate us to accelerate",
+      "introduction": "Organizational change and personal change are often required to compete in today’s customer-centric digital economy.",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "time",
+          "title": "We save time",
+          "description": "Digital Command streamlines decision-making and enhances efficiency by equipping individuals and organizations with structured frameworks and tools."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "partner",
+          "title": "We partner for your success",
+          "description": "We foster a collaborative environment that allows for seamless communication and strategy implementation to facilitate a more effective and efficient path to achieving digital transformation."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "details",
+          "title": "We immerse in the details",
+          "description": "Our approach minimizes delays and errors, accelerating both organizational and personal adaptations necessary to thrive in the digital age."
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "testimonials",
+      "heading": "Client perspectives",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "sara",
+          "title": "Sara T., Lead Program Manager",
+          "description": "Digital Command's expertise was pivotal in overcoming our digital transformation challenges, providing us with the tools and strategies needed to drive change and get started after we got bogged down."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "mark",
+          "title": "Mark E., SCRUM Master",
+          "description": "Thanks to Digital Command, we successfully navigated our digital journey, enhancing our product launch process, and boosting our team unity."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "bill",
+          "title": "Bill R., Chief Innovation Officer",
+          "description": "The guidance and support from Digital Command made a significant impact on our digital strategy, enabling us to seamlessly integrate new technologies."
+        }
+      ]
+    },
+    {
+      "_type": "latestPostsSection",
+      "_key": "latest",
+      "heading": "Latest posts",
+      "limit": 3
+    },
+    {
+      "_type": "contentSection",
+      "_key": "guide",
+      "heading": "Mastering the Digital Shift",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "guide-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "guide-body-text",
+              "text": "Explore the Digital Command guide to the digital shift.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/11/Ebook-Mastering-the-Digital-Shift-Landing-Page-1024x576.png",
+        "alt": "Mastering the Digital Shift guide"
+      },
+      "imageSide": "right",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get the guide",
+        "href": "https://learn.digitalcommand.co/shift"
+      },
+      "imageIsLink": true
+    }
+  ]
+}

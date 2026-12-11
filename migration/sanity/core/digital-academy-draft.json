@@ -1,0 +1,328 @@
+{
+  "_id": "drafts.preview.digital-academy",
+  "_type": "marketingPage",
+  "title": "Digital Skills Platform",
+  "path": "/digital-academy",
+  "sourceUrl": "https://digitalcommand.co/digital-academy",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore Digital Command Academy courses and build the skills to lead digital transformation.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "source-hero",
+      "heading": "Digital Skills Platform",
+      "introduction": "Access strategic insights, engage with industry peers and develop the capabilities required to drive successful digital transformation initiatives within your organization.",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/images/generated/academy-journey-v1.png",
+        "alt": ""
+      },
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "intro",
+      "heading": "Digital transformation accelerator",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "intro-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "intro-body-text",
+              "text": "Level up your digital skills to help grow organizations without disrupting continuity.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/close-up-screen-groupd-of-asian-colleage-video-confernece-business-plan-with-laptop-on-table-at-home-1024x682.jpg",
+        "alt": "People collaborating on a video call"
+      },
+      "imageSide": "right",
+      "link": {
+        "_type": "sectionLink",
+        "label": "View our courses",
+        "href": "https://learn.digitalcommand.co/courses"
+      }
+    },
+    {
+      "_type": "imageGallerySection",
+      "_key": "learning-gallery",
+      "heading": "Digital learning imagery",
+      "hideHeading": true,
+      "layout": "carousel",
+      "images": [
+        {
+          "_type": "figure",
+          "_key": "image-1",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/the-robotic-hand-technology-teacher-is-instructing-new-students.jpg",
+          "alt": ""
+        },
+        {
+          "_type": "figure",
+          "_key": "image-2",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/a-woman-with-glasses-uses-a-phone-records-and-sends-an-olos-message-a-happy-person-uses-the-app-.jpg",
+          "alt": ""
+        },
+        {
+          "_type": "figure",
+          "_key": "image-3",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/handsome-middle-aged-businessman-recording-voice-message-at-workplace-in-office.jpg",
+          "alt": ""
+        },
+        {
+          "_type": "figure",
+          "_key": "image-4",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/young-woman-having-webinar-online-wearing-headphones-on-laptop-.jpg",
+          "alt": ""
+        },
+        {
+          "_type": "figure",
+          "_key": "image-5",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/young-man-moving-down-underground-station-escalator-looking-at-digital-tablet.jpg",
+          "alt": ""
+        },
+        {
+          "_type": "figure",
+          "_key": "image-6",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/thoughtful-caucasian-female-engineer-using-digital-tablet-in-computer-server-room.jpg",
+          "alt": ""
+        },
+        {
+          "_type": "figure",
+          "_key": "image-7",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/portrait-of-young-businessman-commuter-using-digital-tablet-at-train-station-.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "quote",
+      "heading": "A digital-first mindset",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "quote-body",
+          "style": "blockquote",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "quote-text",
+              "text": "“Digital transformation demands not just new tools but a new mindset: one that champions agility empowers our teams, and redefines our approach to meet the digital-first world head-on. Our mantra must evolve from ‘do more with less’ to ‘achieve more through innovation.’” — Dr. Brian Lambert",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "intro-video",
+      "heading": "Unveiling AI's Hidden Potential",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "intro-video-video",
+          "title": "Unveiling AI's Hidden Potential",
+          "url": "https://www.youtube.com/watch?v=ZnnelBcaqws"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "careers",
+      "heading": "Interested in evolving or switching careers?",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "careers-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "careers-body-text",
+              "text": "The transition from the agricultural age, where farming was the primary source of livelihood, to the industrial age introduced new machinery and factory work, creating a significant gap in skills and causing widespread upheaval. Despite these challenges, humans adapted, learning new skills and eventually thriving in this new industrial environment. Similarly, as we now move from the industrial age to the digital age, marked by rapid technological advances, we are facing new challenges but, just like before, we will learn, adapt, and succeed.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "View our courses",
+        "href": "https://learn.digitalcommand.co/courses"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "how",
+      "heading": "How it works",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "self-paced",
+          "title": "Self-paced learning",
+          "description": "Modules on digital transformation, resilience, and leadership are available online, allowing you to move through the material at your own pace."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "interactive",
+          "title": "Interactive content",
+          "description": "Interactive elements such as digital transformation case studies, scenario-based quizzes, and video demonstrations help you apply and retain information."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "community",
+          "title": "Support and community",
+          "description": "An online community platform where you can discuss topics, share experiences, and get support from instructors and peers."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "progress",
+          "title": "Progress tracking and assessments",
+          "description": "Regular assessments and progress tracking tools help you stay on track and ensure you are achieving learning outcomes."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "collaborative",
+      "heading": "Collaborative Learning: Learning in the AI Age",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "collaborative-video",
+          "title": "Collaborative Learning: Learning in the AI Age",
+          "url": "https://www.youtube.com/watch?v=GLyep4ZgBuw"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "enroll",
+      "heading": "Why enroll?",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "enroll-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "enroll-body-text",
+              "text": "Digital Command Academy offers professionals a unique opportunity to advance their careers through specialized training. This digital skills accelerator program is built upon proven roadmaps and competencies required for excelling in today’s digital era. Each curriculum is specifically designed to significantly impact mid-level career professionals who are eager to demonstrate their digital value and command. Whether you’re an experienced professional or just starting, our Academy offers a range of educational and networking opportunities to help you achieve your goals. By experiencing Digital Command Academy, you’ll gain the skills, knowledge, and confidence to take your career to the next level.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/teamwork-laptop-hologram-and-people-with-data-analytics-cyber-security-research-and-cloud-computi-1024x682.jpg",
+        "alt": "A team working with digital tools"
+      },
+      "imageSide": "right",
+      "link": {
+        "_type": "sectionLink",
+        "label": "View our courses",
+        "href": "https://learn.digitalcommand.co/courses"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "benefits",
+      "heading": "Learn with Digital Command",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "content",
+          "title": "Digital age content",
+          "description": ""
+        },
+        {
+          "_type": "featureItem",
+          "_key": "tools",
+          "title": "Reality based tools",
+          "description": ""
+        },
+        {
+          "_type": "featureItem",
+          "_key": "training",
+          "title": "Virtual training",
+          "description": ""
+        },
+        {
+          "_type": "featureItem",
+          "_key": "webinars",
+          "title": "Interactive webinars",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "fellowship",
+      "heading": "Become a Digital Fellow to Shape the Future with Us",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "fellowship-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "fellowship-body-text",
+              "text": "Join the One Digital World Leadership Program to shape the future with us.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Find out more",
+        "href": "/fellowship"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "fellows",
+      "heading": "Digital fellows",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "allan",
+          "title": "Allan Mills",
+          "description": "Digital fellow"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "mark",
+          "title": "Mark Ondash",
+          "description": "Digital fellow"
+        }
+      ]
+    }
+  ]
+}

@@ -2,52 +2,135 @@
 import Figure from './Figure.astro'
 import PortableBody from './PortableBody.astro'
 import { contentLink } from '../lib/content-link'
+import LatestPosts from './LatestPosts.astro'
+import CopyTemplate from './CopyTemplate.astro'
+import ImageCarousel from './ImageCarousel.astro'
+import { validatePageSections } from '../lib/section-validation'
 
 interface PageLink { label?: string | null; href?: string | null }
 interface Section {
   _type?: string
   _key?: string
   heading?: string | null
+  eyebrow?: string | null
   body?: unknown
   image?: { asset?: unknown; alt?: string | null; caption?: string | null; sourceUrl?: string | null } | null
+  illustration?: { asset?: unknown; alt?: string | null; caption?: string | null; sourceUrl?: string | null } | null
   imageSide?: string | null
+  imageIsLink?: boolean | null
   tone?: string | null
+  size?: string | null
+  alignment?: string | null
+  layout?: string | null
+  hideHeading?: boolean | null
   link?: PageLink | null
+  secondaryLink?: PageLink | null
+  brandImage?: { asset?: unknown; alt?: string | null; caption?: string | null; sourceUrl?: string | null } | null
+  images?: Array<{ _key?: string; asset?: unknown; alt?: string | null; caption?: string | null; sourceUrl?: string | null }> | null
   introduction?: string | null
-  items?: Array<{ _key?: string; title?: string | null; description?: string | null; link?: PageLink | null }> | null
+  closing?: string | null
+  limit?: number | null
+  template?: string | null
+  buttonLabel?: string | null
+  items?: Array<{ _key?: string; eyebrow?: string | null; title?: string | null; description?: string | null; image?: { asset?: unknown; alt?: string | null; caption?: string | null; sourceUrl?: string | null } | null; imageStyle?: string | null; link?: PageLink | null }> | null
+  questions?: Array<{ _key?: string; question?: string | null; answer?: unknown }> | null
 }
 interface Props { sections: Section[] }
 const { sections } = Astro.props
+validatePageSections(sections)
 ---
 
-{sections.map(section => section._type === 'contentSection' ? (
-  <section class:list={['page-section', `tone-${section.tone === 'dark' || section.tone === 'soft' ? section.tone : 'light'}`]}>
+{sections.map(section => section._type === 'heroSection' ? (
+  <header class:list={['editable-hero', section.size !== 'large' && 'editable-hero--compact', section.alignment === 'center' && 'editable-hero--center', section.tone === 'light' && 'editable-hero--light']}>
+    {section.image && <div class="hero-image"><Figure node={section.image} eager /></div>}
+    <div class:list={['hero-inner', section.illustration && 'hero-inner--illustrated']}>
+      <div class="hero-copy">
+      <p class="hero-eyebrow">{section.eyebrow || 'Digital Command'}</p>
+      {section.heading && <h1>{section.heading}</h1>}
+      {section.introduction && <p class="hero-introduction">{section.introduction}</p>}
+      {section.link?.label && contentLink(section.link.href) && <a class="section-link" href={contentLink(section.link.href)}>{section.link.label}</a>}
+      {section.secondaryLink?.label && contentLink(section.secondaryLink.href) && <a class="section-link section-link--secondary" href={contentLink(section.secondaryLink.href)}>{section.secondaryLink.label}</a>}
+      {section.brandImage && <div class="hero-brand"><p>Powered by</p><Figure node={section.brandImage} eager /></div>}
+      </div>
+      {section.illustration && <div class="hero-illustration"><Figure node={section.illustration} eager sizes="(max-width: 700px) calc(100vw - 2.5rem), 50vw" /></div>}
+    </div>
+  </header>
+) : section._type === 'contentSection' ? (
+  <section id={section._key ? `section-${section._key}` : undefined} class:list={['page-section', `tone-${section.tone === 'dark' || section.tone === 'soft' ? section.tone : 'light'}`]}>
     <div class:list={['section-inner', section.image && 'has-image', section.imageSide === 'left' && 'image-left']}>
       <div class="section-copy">
         {section.heading && <h2>{section.heading}</h2>}
         <PortableBody value={section.body} />
         {section.link?.label && contentLink(section.link.href) && <a class="section-link" href={contentLink(section.link.href)}>{section.link.label}</a>}
       </div>
-      {section.image && <div class="section-image"><Figure node={section.image} /></div>}
+      {section.image && <div class="section-image"><Figure node={section.imageIsLink && section.link?.label && contentLink(section.link.href) ? { ...section.image, linkHref: section.link.href, linkLabel: section.link.label } : section.image} /></div>}
     </div>
   </section>
 ) : section._type === 'featureSection' ? (
-  <section class="page-section feature-section">
+  <section id={section._key ? `section-${section._key}` : undefined} class="page-section feature-section">
     <div class="section-inner">
       {section.heading && <h2>{section.heading}</h2>}
       {section.introduction && <p class="feature-introduction">{section.introduction}</p>}
       <ul class="features">
         {(section.items || []).map(item => <li>
+          {item.image && <div class:list={['feature-image', item.imageStyle === 'photo' ? 'feature-image--photo' : item.imageStyle === 'portrait' ? 'feature-image--portrait' : 'feature-image--icon']}><Figure node={item.image} /></div>}
+          {item.eyebrow && <p class="feature-eyebrow">{item.eyebrow}</p>}
           {item.title && <h3>{item.title}</h3>}
           {item.description && <p>{item.description}</p>}
-          {item.link?.label && contentLink(item.link.href) && <a href={contentLink(item.link.href)}>{item.link.label}</a>}
+          {item.link?.label && contentLink(item.link.href) && <a href={contentLink(item.link.href)} aria-label={item.title ? `${item.link.label}: ${item.title}` : undefined}>{item.link.label}</a>}
         </li>)}
       </ul>
+      {section.closing && <p class="feature-closing">{section.closing}</p>}
+      {section.link?.label && contentLink(section.link.href) && <a class="section-link" href={contentLink(section.link.href)}>{section.link.label}</a>}
+    </div>
+</section>
+) : section._type === 'faqSection' ? (
+  <section id={section._key ? `section-${section._key}` : undefined} class="page-section faq-section">
+    <div class="section-inner">
+      {section.heading && <h2>{section.heading}</h2>}
+      {section.introduction && <p class="feature-introduction">{section.introduction}</p>}
+      <div class="questions">
+        {(section.questions || []).filter(item => item.question).map(item => <details>
+          <summary>{item.question}<span aria-hidden="true">+</span></summary>
+          <div class="answer"><PortableBody value={item.answer} /></div>
+        </details>)}
+      </div>
     </div>
   </section>
-) : null)}
+) : section._type === 'imageGallerySection' ? (
+  section.layout === 'carousel' ? <ImageCarousel heading={section.heading || ''} images={section.images || []} hideHeading={section.hideHeading} sectionId={section._key ? `section-${section._key}` : undefined} /> : (
+  <section id={section._key ? `section-${section._key}` : undefined} class="page-section image-gallery">
+    <div class="section-inner">
+      {section.heading && <h2 class:list={section.hideHeading ? 'gallery-heading-hidden' : undefined}>{section.heading}</h2>}
+      <div class="gallery-grid">{(section.images || []).map(image => <Figure node={image} sizes="(max-width: 700px) calc((100vw - 3.5rem) / 2), 35rem" />)}</div>
+    </div>
+  </section>
+  )
+) : section._type === 'copyTemplateSection' ? (
+  <CopyTemplate heading={section.heading || ''} introduction={section.introduction} template={section.template || ''} buttonLabel={section.buttonLabel} sectionId={section._key ? `section-${section._key}` : undefined} />
+) : section._type === 'latestPostsSection' ? <LatestPosts heading={section.heading} limit={section.limit} /> : null)}
 
 <style>
+  .editable-hero { position: relative; isolation: isolate; min-height: clamp(30rem, 62vw, 44rem); display: flex; align-items: center; overflow: hidden; color: #fff; background: #160040; }
+  .editable-hero--compact { min-height: clamp(19rem, 38vw, 27rem); }
+  .editable-hero--light { background: #fff; color: #160040; }
+  .hero-image, .hero-image :global(figure), .hero-image :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; }
+  .hero-image { z-index: -2; }
+  .hero-image :global(img) { display: block; object-fit: cover; }
+  .editable-hero::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(110deg, rgba(22, 0, 64, .94), rgba(75, 0, 92, .72)); }
+  .editable-hero--light::before { display: none; }
+  .hero-inner { width: min(100% - 2.5rem, 72rem); margin-inline: auto; padding-block: clamp(5rem, 10vw, 9rem); }
+  .editable-hero--compact .hero-inner { padding-block: clamp(4rem, 6vw, 6rem); }
+  .hero-inner--illustrated { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(2rem, 5vw, 5rem); }
+  .editable-hero--center .hero-inner { text-align: center; }
+  .editable-hero--center h1, .editable-hero--center .hero-introduction { margin-inline: auto; }
+  .hero-eyebrow { margin: 0 0 1rem; color: #fed647; font-size: .85rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+  .editable-hero h1 { max-width: 15ch; margin: 0; color: #fff; font-size: clamp(2.5rem, 5.5vw, 5rem); line-height: 1.06; overflow-wrap: anywhere; }
+  .editable-hero--light h1 { color: #160040; }
+  .editable-hero--light .hero-eyebrow { color: #79018c; }
+  .hero-illustration :global(figure) { margin: 0; }
+  .hero-illustration :global(img) { display: block; width: 100%; height: auto; border-radius: .5rem; }
+  .hero-introduction { max-width: 38rem; margin: 1.4rem 0 0; font-size: clamp(1.05rem, 1.6vw, 1.3rem); line-height: 1.55; }
   .page-section { padding: clamp(3rem, 7vw, 6rem) 1.25rem; }
   .tone-light, .feature-section { background: #fff; color: #160040; }
   .tone-soft { background: #f4eff8; color: #160040; }
@@ -63,10 +146,38 @@ const { sections } = Astro.props
   .section-image :global(img) { display: block; width: 100%; height: auto; border-radius: .5rem; }
   .section-image :global(figcaption) { margin-top: .6rem; font-size: .875rem; }
   .section-link { display: inline-block; margin-top: 1rem; padding: .85rem 1.35rem; background: #fed647; color: #160040; font-weight: 700; text-decoration: none; border-radius: .25rem; }
+  .section-link--secondary { margin-inline-start: .75rem; border: 2px solid currentColor; background: transparent; color: inherit; }
+  .hero-brand { margin-top: 2.5rem; }
+  .hero-brand p { margin: 0 0 .75rem; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; }
+  .hero-brand :global(figure) { margin: 0; }
+  .hero-brand :global(img) { display: inline-block; max-width: 125px; max-height: 60px; width: auto; height: auto; object-fit: contain; }
   .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 2rem; list-style: none; margin: 2.5rem 0 0; padding: 0; }
   .features li { border-top: .2rem solid #79018c; padding-top: 1.25rem; min-width: 0; }
+  .feature-image :global(figure) { margin: 0 0 1.25rem; }
+  .feature-image :global(img) { display: block; max-width: 100%; height: auto; }
+  .feature-image--icon :global(img) { width: 4rem; max-height: 4rem; object-fit: contain; object-position: left center; }
+  .feature-image--photo :global(img) { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: .35rem; }
+  .feature-image--portrait :global(img) { width: min(100%, 18rem); aspect-ratio: 1; object-fit: cover; object-position: center top; border-radius: .35rem; }
+  .feature-image :global(figcaption) { margin-top: .5rem; font-size: .875rem; }
   .features h3 { margin: 0 0 .75rem; font-size: 1.3rem; }
   .features p { margin: 0 0 1rem; }
+  .features .feature-eyebrow { margin: 0 0 .5rem; color: #79018c; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
   .features a { color: #79018c; font-weight: 700; }
-  @media (max-width: 700px) { .has-image { grid-template-columns: minmax(0, 1fr); } .image-left .section-image { order: initial; } }
+  .feature-closing { max-width: 48rem; margin: 2rem 0 0; }
+  .image-gallery { background: #f4eff8; color: #160040; }
+  .gallery-heading-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+  .gallery-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .gallery-grid :global(figure) { margin: 0; min-width: 0; }
+  .gallery-grid :global(img) { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .35rem; }
+  .gallery-grid :global(figcaption) { margin-top: .5rem; font-size: .875rem; }
+  .faq-section { background: #fff; color: #160040; }
+  .questions { max-width: 56rem; margin-top: 2rem; border-top: 1px solid #d9cde0; }
+  .questions details { border-bottom: 1px solid #d9cde0; }
+  .questions summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.25rem 0; cursor: pointer; font-weight: 700; font-size: 1.125rem; list-style: none; }
+  .questions summary::-webkit-details-marker { display: none; }
+  .questions summary span { flex: none; color: #79018c; font-size: 1.75rem; line-height: 1; }
+  .questions details[open] summary span { transform: rotate(45deg); }
+  .questions summary:focus-visible { outline: 3px solid #79018c; outline-offset: 3px; }
+  .answer { padding: 0 0 1.25rem; }
+  @media (max-width: 700px) { .has-image, .hero-inner--illustrated { grid-template-columns: minmax(0, 1fr); } .image-left .section-image { order: initial; } }
 </style>

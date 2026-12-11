@@ -1,0 +1,124 @@
+{
+  "_id": "drafts.academy.about",
+  "_type": "marketingPage",
+  "title": "About Digital Command Academy",
+  "path": "/academy/about",
+  "sourceUrl": "https://learn.digitalcommand.co/about",
+  "seo": {
+    "_type": "seo",
+    "description": "Meet the Digital Command Academy team and explore the principles behind its digital-age learning.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "eyebrow": "Digital Command Academy",
+      "heading": "It's time to thrive in the digital age.",
+      "introduction": "We are committed to creating and continuously improving digital age learning methods.",
+      "tone": "light",
+      "size": "compact",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Explore courses",
+        "href": "https://learn.digitalcommand.co/courses"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "team",
+      "heading": "Meet our team",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "brian",
+          "title": "Brian Lambert, PhD",
+          "description": "Digital Dean & Mentor — Dr. Brian Lambert serves as the Digital Guide at Digital Command Camp, using his expertise to help professionals navigate the digital landscape with innovative strategies and a mastery-driven approach.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://lwfiles.mycourse.app/66231412e57161e45bb2d66a-public/88be5cc083e514f5c361f229b95faf05.png",
+            "alt": "Brian Lambert, PhD"
+          },
+          "imageStyle": "portrait"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "mark",
+          "title": "Mark Ondash, CPTD®, Master Performance Consultant™",
+          "description": "Digital Fellow & Lead Trainer — Mark brings expertise in sales efficiency by connecting sales methodologies, sales analytics, change management, and instructional design, and offers a perspective on digital fluency and the future of work.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://lwfiles.mycourse.app/66231412e57161e45bb2d66a-public/4b08dcd6765d334d830eb6043917c6c6.jpg",
+            "alt": "Mark Ondash, CPTD®, Master Performance Consultant™"
+          },
+          "imageStyle": "portrait"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "jen",
+          "title": "Jen Marie Jacober, MBA",
+          "description": "Digital Fellow & Transformation Expert — Jen Marie Jacober is a digital transformation and technology adoption leadership expert focused on enterprise change, value stream optimization, and digital transformation. She helps leaders bridge the gap between data, technology, and business impact.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://lwfiles.mycourse.app/66231412e57161e45bb2d66a-public/582eac787e39a22f5cdda16379014ce5.jpg",
+            "alt": "Jen Marie Jacober, MBA"
+          },
+          "imageStyle": "portrait"
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "principles",
+      "heading": "Our principles and guiding values",
+      "introduction": "Our principles guide you toward mastery in the digital age.",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "curiosity",
+          "title": "Curiosity"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "growth",
+          "title": "Growth mindset"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "courage",
+          "title": "Courage"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "doing",
+          "title": "Learn by doing"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "collaboration",
+          "title": "Collaboration"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "sharing",
+          "title": "Share economy"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "inclusion",
+          "title": "Inclusivity"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "patience",
+          "title": "Patience"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "humanness",
+          "title": "Humanness"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "_id": "drafts.preview.expert-network",
+  "_type": "marketingPage",
+  "title": "Expert Network",
+  "path": "/expert-network",
+  "sourceUrl": "https://digitalcommand.co/expert-network",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore the Digital Command Expert Network and its community of digital transformation specialists.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "source-hero",
+      "heading": "Expert Network",
+      "introduction": "Join our network of vetted experts. The Digital Command Network develops specialized, impactful digital solutions for organizations across the globe.",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/businessman-holding-of-global-data-network-and-social-network-of-databases.jpg",
+        "alt": ""
+      },
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "network",
+      "heading": "What is the Digital Command Network?",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "network-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "network-body-text",
+              "text": "We celebrate specialization and match bespoke, in-network digital experts with relevant customer project needs. When you join Digital Command as an Expert, you’ll be part of a growing community committed to digital transformation and Digital Command’s vision of a world of people who can adapt, innovate, and thrive amidst the rapid technological changes shaping our world while fostering a culture of continuous learning and proactive leadership in digital environments. Digital Command Experts work and collaborate on Slack, where we support each other’s learning and growth and deploy talent on fractional digital and resiliency projects with measurable impact.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Ask about the network",
+        "href": "/contact"
+      },
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/business-team-and-meeting-at-the-office-of-happy-employee-workers-with-digital-tablet-working-toge-1024x590.jpg",
+        "alt": "Team collaborating in an office"
+      },
+      "imageSide": "right"
+    },
+    {
+      "_type": "imageGallerySection",
+      "_key": "network-gallery",
+      "heading": "Expert network imagery",
+      "hideHeading": true,
+      "layout": "carousel",
+      "images": [
+        {
+          "_type": "figure",
+          "_key": "image-1",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/black-woman-manager-having-virtual-meeting-with-diverse-business-people-1-1.jpg",
+          "alt": ""
+        },
+        {
+          "_type": "figure",
+          "_key": "image-2",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/virtual-business-meeting-man-multitasking-signing-contract-documents-at-computer-desk-.jpg",
+          "alt": ""
+        },
+        {
+          "_type": "figure",
+          "_key": "image-3",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/diverse-business-men-talking-on-video-conference-call-virtual-meeting-.jpg",
+          "alt": ""
+        },
+        {
+          "_type": "figure",
+          "_key": "image-4",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/working-on-website-design-1-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "video",
+      "heading": "Unlocking the Power of Augmented Autonomy",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "video-embed",
+          "title": "Unlocking the Power of Augmented Autonomy",
+          "url": "https://www.youtube.com/watch?v=w27Tekh1UxY"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "impact",
+      "heading": "Real-world impact",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "impact-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "impact-body-text",
+              "text": "A showcase of the tangible results and success stories achieved through the implementation of Digital Command methodologies. Each narrative is a testament to the transformative power of digital proficiency in various aspects of business and personal development. From increasing personal resilience to enhancing go-to-market strategies, these examples highlight the significant strides our members have made in the digital landscape. Grit and persistent effort are required to achieve innovative outcomes, principles that are at the heart of every success story you will find here.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "testimonial",
+      "heading": "A client perspective",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "testimonial-body",
+          "style": "blockquote",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "testimonial-body-text",
+              "text": "“Digital Command truly empowered us to exceed our goals and set new standards in user engagement. Implementing their methodologies was integral to our platform launch. They not only streamlined our processes but also enhanced our team’s agility and innovation capacity. As a result, we saw a 30% increase in user adoption rate in the first quarter post-launch compared to our projections.” — Devin Rhoadez",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "outcomes",
+      "heading": "Examples of impact",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "resilience",
+          "title": "Personal resilience",
+          "description": "40% increase in ability to manage work-related stress through digital tools and strategies."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "market",
+          "title": "Go-to-market",
+          "description": "30% increase in initial customer acquisition within the first three months of launch."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "launch",
+          "title": "Product launch",
+          "description": "25% improvement in customer satisfaction ratings compared to previous product launches."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "training",
+          "title": "Virtual training",
+          "description": "45% improvement in trainee engagement scores across multiple programs."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "faq",
+      "heading": "Frequently asked questions",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "faq-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "faq-body-text",
+              "text": "Find the answers to commonly asked questions about mastering the digital landscape. We’ve compiled a wealth of information to assist you on your journey.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark",
+      "link": {
+        "_type": "sectionLink",
+        "label": "View FAQs",
+        "href": "/faq"
+      }
+    }
+  ]
+}

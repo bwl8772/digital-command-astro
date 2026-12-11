@@ -1,0 +1,1069 @@
+{
+  "_id": "drafts.wordpress.page.3",
+  "_type": "marketingPage",
+  "title": "Privacy Policy",
+  "path": "/privacy-policy",
+  "sourceUrl": "https://digitalcommand.co/privacy-policy/",
+  "seo": {
+    "_type": "seo",
+    "description": "Learn how Digital Command collects, uses, and protects information when you visit our website.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Privacy Policy",
+      "eyebrow": "privacy",
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "policy",
+      "heading": "we care about your privacy",
+      "body": [
+        {
+          "_key": "7523ed0772a8",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Who we are",
+              "_key": "1e33718e67e4"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h4"
+        },
+        {
+          "_key": "0d82f58e99f4",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "a57bcb8d9511",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "dbe8462e1ede",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Our website address is: https://digitalcommand.co.",
+              "_key": "69c59cbbca54"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "6adaa6054c0f",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "f7c7216a9adf",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "4d0e1d0db444",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Comments",
+              "_key": "cf1c2e70c91f"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h4"
+        },
+        {
+          "_key": "8be410a1aa73",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ece378732e84",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "3a7d9ce28bfa",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "When visitors leave comments on the site, we collect the data shown in the comments form, as well as the visitor’s IP address and browser user agent string to help with spam detection.",
+              "_key": "eef12a1fa370"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "04c1d58a9bb6",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "An anonymized string created from your email address (also called a hash) may be provided to the Gravatar service to see if you are using it. The Gravatar service privacy policy is available ",
+              "_key": "3d5975710aff"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "31dd46a9e39e"
+              ],
+              "text": "here",
+              "_key": "de651d01d3ce"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ". After approval of your comment, your profile picture is visible to the public in the context of your comment.",
+              "_key": "b1cdbbf61002"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "31dd46a9e39e",
+              "_type": "link",
+              "href": "https://automattic.com/privacy/",
+              "openInNewTab": true
+            }
+          ],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "aab86dfb2160",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "258ea5f164de",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "a7e5af856900",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Media",
+              "_key": "2444fd1f7abd"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h4"
+        },
+        {
+          "_key": "d9fc0b86c9e6",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "687c8f02b67c",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "3404e1c3d366",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "If you upload images to the website, you should avoid uploading images with embedded location data (EXIF GPS) included. Visitors to the website can download and extract any location data from images on the website.",
+              "_key": "2ab1b71ff6f0"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "69af74941c14",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "01fb7cda39bd",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "90563b998643",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "0b140f378d42",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "cf09251beddb",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Cookies",
+              "_key": "7fb12d01bb98"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h4"
+        },
+        {
+          "_key": "f00b0d02d0d2",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "b248bf826864",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "65dce95f15a7",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "If you leave a comment on our site, you may opt-in to saving your name, email address, and website in cookies. These are for your convenience so that you do not have to fill in your details again when you leave another comment. These cookies will last for one year.",
+              "_key": "9e2817abfcdc"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "41412158784a",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "If you visit our login page, we will set a temporary cookie to determine if your browser accepts cookies. This cookie contains no personal data and is discarded when you close your browser.",
+              "_key": "485870a7ba31"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "1574ff53d5f9",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "When you log in, we will also set up several cookies to save your login information and your screen display choices. Login cookies last for two days, and screen options cookies last for a year. If you select \"Remember Me\", your login will persist for two weeks. If you log out of your account, the login cookies will be removed.",
+              "_key": "c2db2e419876"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "b172329180f8",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "If you edit or publish an article, an additional cookie will be saved in your browser. This cookie includes no personal data and simply indicates the post ID of the article you just edited. It expires after one day.",
+              "_key": "16c91332bdaa"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "42afecfed3f0",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "18c894a90482",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "a5b357058726",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Embedded content from other websites",
+              "_key": "1da69ac7e6b1"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h4"
+        },
+        {
+          "_key": "749e3a165be7",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "60c8cffcc91a",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "42a50ee034df",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Articles on this site may include embedded content (e.g. videos, images, articles, etc.). Embedded content from other websites behaves in the exact same way as if the visitor has visited the other website.",
+              "_key": "80a333c571d5"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "f3852098617c",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "These websites may collect data about you, use cookies, embed additional third-party tracking, and monitor your interaction with that embedded content, including tracking your interaction with the embedded content if you have an account and are logged in to that website.",
+              "_key": "0eab59c2f96a"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "5e9b7cfa24f6",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Why we process your data",
+              "_key": "6aa3a566ff2f"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h4"
+        },
+        {
+          "_key": "0bba1a883056",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "We process personal data based on the following legal grounds:",
+              "_key": "e30cf3b04560"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "3dafa4efc409",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Consent: By using our site and providing your personal data, you consent to our processing of your data as described in this policy.",
+              "_key": "230c3d20dcb6"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "534ea04ba396",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Contract: Processing your data is necessary for the performance of a contract with you or to take steps at your request before entering into such a contract.",
+              "_key": "ee72bb67deea"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "89be819bcad9",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Legal Obligation: We may process your personal data to comply with a legal obligation.",
+              "_key": "dbd6e4fd7a0c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "5099bf68f99f",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Legitimate Interests: Processing is necessary for our legitimate interests, except where such interests are overridden by your rights and interests.",
+              "_key": "6af9d30f82fe"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "f21b8c638f5a",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "07e05e31e032",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "f60625f168b1",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Who we share your data with",
+              "_key": "c86fd200c050"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h4"
+        },
+        {
+          "_key": "a62dbb76a6f8",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "7e0481b6dd9d",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "dc2fd8b54286",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "We do not share your personal data with third parties except as necessary to provide our services or comply with legal obligations. If you request a password reset, your IP address will be included in the reset email.",
+              "_key": "5d333a159b18"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "dd5f2acd6301",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "SMS Privacy Policy",
+              "_key": "6222b7bc0655"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "4c9824f00be3",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Information Collection",
+              "_key": "ad56a73023c4"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "\nWe collect your mobile phone number when you opt-in to receive SMS messages from us. We may also collect additional information, such as the date, time, and content of messages sent and received.",
+              "_key": "906a5f15b1e5"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "number"
+        },
+        {
+          "_key": "e9f1e36ece38",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Use of Information",
+              "_key": "0397f8d45a0c"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "\nYour mobile number and other SMS-related data will only be used to send messages you have requested, including updates, promotional content, and service notifications.",
+              "_key": "24c09393ab77"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "number"
+        },
+        {
+          "_key": "b76d7e78a79e",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Third-Party Sharing",
+              "_key": "e3922c737e74"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "\nWe do not sell, rent, or share your mobile number with third parties, except as required to deliver our SMS services (e.g., with SMS gateway providers).",
+              "_key": "b95c81cdfe58"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "number"
+        },
+        {
+          "_key": "0d7a56b34841",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Data Security",
+              "_key": "874ca0f86043"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "\nWe implement reasonable security measures to protect your personal information from unauthorized access, use, or disclosure. However, no transmission over the internet or mobile networks is completely secure.",
+              "_key": "e9fa065cc706"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "number"
+        },
+        {
+          "_key": "12b463279776",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Retention of Data",
+              "_key": "7d81e759f851"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "\nWe retain your SMS-related information only as long as necessary to provide the SMS services or comply with legal obligations.",
+              "_key": "24d98e97a070"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "number"
+        },
+        {
+          "_key": "c1cee9532836",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Your Rights",
+              "_key": "91277dfc6b9c"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "\nYou may request access to or deletion of your SMS-related information by contacting us at info@digitalcommand.co .",
+              "_key": "116554916577"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "number"
+        },
+        {
+          "_key": "0c1dd339b044",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "56c1c11f4c44",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "45d6fd249e3e",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "How long we retain your data",
+              "_key": "050785f579de"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h4"
+        },
+        {
+          "_key": "0a24c2df09d8",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "5946943ac0d9",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "ed95cd5255d5",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "If you leave a comment, the comment and its metadata are retained indefinitely. This is so we can recognize and approve any follow-up comments automatically instead of holding them in a moderation queue.",
+              "_key": "79a3f83309a2"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "dae38dc30b03",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "We store the personal information provided by users who register on our website (if any) in their user profiles. All users can see, edit, or delete their personal information at any time (except they cannot change their username). Website administrators can also see and edit that information.",
+              "_key": "c5559ad21d2a"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "b9c73939a9ff",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "67995f42884c",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "25fe644e9cba",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "What rights you have over your data",
+              "_key": "eadfeee9acbe"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h4"
+        },
+        {
+          "_key": "53df094e0ea5",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "ddf8a86da506",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "870dfb0076d0",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "If you have an account on this site or have left comments, you can request to receive an exported file of the personal data we hold about you, including any data you have provided to us. You can also request that we erase any personal data we hold about you. This does not include any data we are obliged to keep for administrative, legal, or security purposes.",
+              "_key": "ae2d356dd7a8"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "ad71ac8fbf50",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "e95b41767971",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "1eeaa0b07e4c",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Where your data is sent",
+              "_key": "13537634b376"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h4"
+        },
+        {
+          "_key": "aec86722c9a4",
+          "children": [
+            {
+              "_type": "span",
+              "_key": "d29b464c2b64",
+              "text": "",
+              "marks": []
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "36258522525a",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Visitor comments may be checked through an automated spam detection service.",
+              "_key": "f2e191e0e6b9"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "85d83423b984",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Your Data Protection Rights Under GDPR",
+              "_key": "181f8985f782"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h4"
+        },
+        {
+          "_key": "0a7643eaa43d",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Under the General Data Protection Regulation (GDPR), you have the following rights:",
+              "_key": "cdcb3e1b36c1"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "8dcb492b0c0f",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Access: You have the right to request copies of your personal data.",
+              "_key": "6e15df64b199"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "f2dbfc340509",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Rectification: You have the right to request that we correct any information you believe is inaccurate or complete information you believe is incomplete.",
+              "_key": "73c3b121a891"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "db8326e98fd6",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Erasure: You have the right to request that we erase your personal data, under certain conditions.",
+              "_key": "90f3ee8a13d7"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "6eddc350aa56",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Restriction of Processing: You have the right to request that we restrict the processing of your personal data, under certain conditions.",
+              "_key": "72961341a6dc"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "41b4bc168bf7",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Objection to Processing: You have the right to object to our processing of your personal data, under certain conditions.",
+              "_key": "b1901f1fa9e8"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "5f8687c32b5c",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Data Portability: You have the right to request that we transfer the data that we have collected to another organization, or directly to you, under certain conditions.",
+              "_key": "7100caabd793"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "c0161256a5b2",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "If you make a request, we have one month to respond to you. If you would like to exercise any of these rights, please contact us at our email: contact@digitalcommand.co.",
+              "_key": "50f8e59cdd5a"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "b2f6dc6da337",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Contact Information",
+              "_key": "70ec7a8b9d7f"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h4"
+        },
+        {
+          "_key": "450fb7553e85",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "For any questions or concerns regarding this privacy policy or our data practices, please contact us at:",
+              "_key": "f5603694c65e"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "f14f5f501270",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Email: contact@digitalcommand.co\nAddress: Digital Command, LLC, 9716 Rea Rd, Charlotte NC 28277",
+              "_key": "81cb1d046c14"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2613 @@
+{
+  "_id": "drafts.academy.terms",
+  "_type": "marketingPage",
+  "title": "Terms and conditions",
+  "path": "/academy/terms",
+  "sourceUrl": "https://learn.digitalcommand.co/terms",
+  "seo": {
+    "_type": "seo",
+    "description": "Read the Digital Command Academy terms and conditions.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Terms and conditions",
+      "tone": "light",
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "policy",
+      "heading": "Terms and conditions",
+      "body": [
+        {
+          "_key": "7a6fda5f491e",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "This agreement applies as between you, the User of this Website and ",
+              "_key": "6b03283c1604"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "bdd12129c7ba"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ", the owner(s) of this Website. Your agreement to comply with and be bound by Clauses 1, 2, 4 – 11 and 15 – 25 of these Terms and Conditions is deemed to occur upon your first use of the Website. Clauses 3 and 12 – 14 apply only to the sale of Services. If you do not agree to be bound by these Terms and Conditions, you should stop using the Website immediately.\n\nNo part of this Website is intended to constitute a contractual offer capable of acceptance. Your order constitutes a contractual offer and Our acceptance of that offer is deemed to occur upon Our sending a confirmation email to you indicating that your order has been accepted.",
+              "_key": "16966d96a396"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "cf04b114af61",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "1. Definitions and Interpretation",
+              "_key": "9bc2e12e454a"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "08fc08834eb3",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "In this Agreement the following terms shall have the following meanings: \"Account\": means collectively the personal information, Payment Information and credentials used by Users to access Paid Content and / or any communications System on the Website; \"Content\": means any text, graphics, images, audio, video, software, data compilations and any other form of information capable of being stored in a computer that appears on or forms part of this Website; \"Facilities\": means collectively any online facilities, tools, services or information that ",
+              "_key": "5a4b61ca8068"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "5e9df89af6b2"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " makes available through the Website either now or in the future; \"Services\": means the services available to you through this Website, specifically use of the ",
+              "_key": "e6809e53062c"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "27caa96ab5fb"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " proprietary e-learning platform; \"Payment Information\": means any details required for the purchase of Services from this Website. This includes, but is not limited to, credit / debit card numbers, bank account numbers and sort codes; \"Premises\": Means Our place(s) of business located at [ADDRESS]; \"System\": means any online communications infrastructure that ",
+              "_key": "9d552310b468"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "ac9951a7780f"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " makes available through the Website either now or in the future. This includes, but is not limited to, web-based email, message boards, live chat facilities and email links; \"User\" / \"Users\": means any third party that accesses the Website and is not employed by ",
+              "_key": "01ea7974642a"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "2975c2171c46"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Ltd and acting in the course of their employment; \"Website\": means the website that you are currently using (",
+              "_key": "bd856e05fd49"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "learn.digitalcommand.co",
+              "_key": "fe9f8ae10720"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ") and any sub-domains of this site (e.g. subdomain.yourschool.com) unless expressly excluded by their own terms and conditions; and \"We/Us/Our\": means ",
+              "_key": "e3258dd9642c"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "1276328962ea"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ", a company incorporated in [COUNTRY] with Company registration Number [123456] , located at [Address].",
+              "_key": "d8ff522f8e75"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "747d208f463a",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "2. Age Restrictions",
+              "_key": "3a59ad748bd8"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "981c1a42a71f",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Persons under the age of 18 should use this Website only with the supervision of an Adult. Payment Information must be provided by or with the permission of an Adult.",
+              "_key": "425e2d90dc1e"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "c8658fa95b87",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "3. Business Customers",
+              "_key": "10922b742a1b"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "53e8e9f0ecae",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "These Terms and Conditions also apply to customers procuring Services in the course of business.",
+              "_key": "fcf17c36b187"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "6b7b9d0cc0fc",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "4. Intellectual Property",
+              "_key": "8cbcbd3216c1"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "7ae2ab2a8262",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "4.1",
+              "_key": "75bc4e037352"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Subject to the exceptions in Clause 5 of these Terms and Conditions, all Content included on the Website, unless uploaded by Users, including, but not limited to, text, graphics, logos, icons, images, sound clips, video clips, data compilations, page layout, underlying code and software is the property of ",
+              "_key": "af791ceb3a17"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "92e284bb9f8b"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ", our affiliates or other relevant third parties. By continuing to use the Website you acknowledge that such material is protected by applicable [COUNTRY] and International intellectual property and other laws.",
+              "_key": "f4173e08ca0e"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "2d1bc05c8d33",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "4.2",
+              "_key": "8a73e7168c93"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Subject to Clause 6 you may not reproduce, copy, distribute, store or in any other fashion re-use material from the Website unless otherwise indicated on the Website or unless given Our express written permission to do so.",
+              "_key": "08dace5b4bec"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "a71466e4edc5",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "5. Third Party Intellectual Property",
+              "_key": "91a74539b9b6"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "9e7a4ac45bad",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "5.1",
+              "_key": "bb3ba22adfb9"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Unless otherwise expressly indicated, all Intellectual Property rights including, but not limited to, Copyright and Trademarks, in product images and descriptions belong to the manufacturers or distributors of such products as may be applicable.",
+              "_key": "18dcc4f2e1d2"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "759898d0645b",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "5.2",
+              "_key": "1b4d280f33b7"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Subject to Clause 6 you may not reproduce, copy, distribute, store or in any other fashion re-use such material unless otherwise indicated on the Website or unless given express written permission to do so by the relevant manufacturer or supplier.",
+              "_key": "ff1f163f54f1"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "681a1f3e0b65",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "6. Fair Use of Intellectual Property",
+              "_key": "e4679680715c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "a8baf2ab97c1",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Material from the Website may be re-used without written permission where any of the exceptions detailed in Chapter III of the Copyright Designs and Patents Act 1988 apply.",
+              "_key": "2605e087804b"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "064fcaee4216",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "7. Links to Other Websites",
+              "_key": "79d6c47cf47c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "96766b8e32c7",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "This Website may contain links to other sites. Unless expressly stated, these sites are not under the control of ",
+              "_key": "42c513a8d49c"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "853e8aa4cb3d"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " or that of Our affiliates. We assume no responsibility for the content of such websites and disclaim liability for any and all forms of loss or damage arising out of the use of them. The inclusion of a link to another site on this Website does not imply any endorsement of the sites themselves or of those in control of them.",
+              "_key": "5d5acf548ec3"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "3bd126f0981a",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "8. Links to this Website",
+              "_key": "13b027a8ea4d"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "0cf2154c43a1",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Those wishing to place a link to this Website on other sites may do so only to the home page of the site ",
+              "_key": "5ef29325acd8"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "learn.digitalcommand.co",
+              "_key": "0bd43af9d326"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " without Our prior permission. Deep linking (i.e. links to specific pages within the site) requires Our express written permission. To find out more please contact Us by email at ",
+              "_key": "754ca043f5e8"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "info@digitalcommand.co",
+              "_key": "02463d14582d"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " or call us in the following number: your_number.",
+              "_key": "c234569cfb4c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "cfcfc8c35179",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "9. Use of Communications Facilities",
+              "_key": "7f4e29286729"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "d4d058e76d8a",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "9.1",
+              "_key": "732e4d274dce"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " When using any System on the Website you should do so in accordance with the following rules. Failure to comply with these rules may result in your Account being suspended or closed:",
+              "_key": "6faf1b04e067"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "f03152c46b08",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "9.1.1",
+              "_key": "f62b0129400d"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " You must not use obscene or vulgar language;",
+              "_key": "1612bb4b46a4"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "0cf0763669c5",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "9.1.2",
+              "_key": "cd118469a28c"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " You must not submit Content that is unlawful or otherwise objectionable. This includes, but is not limited to, Content that is abusive, threatening, harassing, defamatory, ageist, sexist or racist;",
+              "_key": "c146f4ab3faf"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "866c4317d6f8",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "9.1.3",
+              "_key": "e26cc904e269"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " You must not submit Content that is intended to promote or incite violence;",
+              "_key": "a521bdcccdd7"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "e523fa6d1cd3",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "9.1.4 ",
+              "_key": "868d68d8f74b"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "It is advised that submissions are made using the English language as We may be unable to respond to enquiries submitted in any other languages;",
+              "_key": "fc6a1f91c1c8"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "7069a751d5df",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "9.1.5",
+              "_key": "5589932c320c"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " The means by which you identify yourself must not violate these Terms and Conditions or any applicable laws;",
+              "_key": "d76a45a0aef2"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "8bb722862612",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "9.1.6",
+              "_key": "1a073ec60403"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " You must not impersonate other people, particularly employees and representatives of ",
+              "_key": "9017746e0d3b"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "eca3437452c4"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " or Our affiliates; and",
+              "_key": "1ddb89df6822"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "015ec2c1c898",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "9.1.7",
+              "_key": "786eae07b223"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " You must not use Our System for unauthorised mass-communication such as \"spam\" or \"junk mail\".",
+              "_key": "c65ace92ccd3"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "2b316d482ae4",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "9.2",
+              "_key": "5a61ac5c728b"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " You acknowledge that ",
+              "_key": "7547f6e7db3d"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "377f33ac7a8b"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " reserves the right to monitor any and all communications made to Us or using Our System.",
+              "_key": "4ba225f64785"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "1defcf7a2fad",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "9.3",
+              "_key": "d539baf1173e"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " You acknowledge that ",
+              "_key": "30c128f01de8"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "f57927b6ce14"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " may retain copies of any and all communications made to Us or using Our System.",
+              "_key": "1f43471d8630"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "2fb8abfcde45",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "9.4",
+              "_key": "5ce956dbb790"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " You acknowledge that any information you send to Us through Our System may be modified by Us in any way and you hereby waive your moral right to be identified as the author of such information. Any restrictions you may wish to place upon Our use of such information must be communicated to Us in advance and We reserve the right to reject such terms and associated information.",
+              "_key": "a22df3167492"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "fa8aeab3354e",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "10. Accounts",
+              "_key": "ead291a056ab"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "aaf1152884f5",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "10.1",
+              "_key": "efd3d60f50a4"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " In order to procure Services on this Website and to use certain other parts of the System, you are required to create an Account which will contain certain personal details and Payment Information which may vary based upon your use of the Website as We may not require payment information until you wish to make a purchase. By continuing to use this Websiteyou represent and warrant that:",
+              "_key": "92fb220ad39c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "f20e6ddcdc72",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "10.1.1",
+              "_key": "b27662908792"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " all information you submit is accurate and truthful;",
+              "_key": "0a40f1ee6c9b"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "8cf7e4df3049",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "10.1.2",
+              "_key": "620e49037d34"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " you have permission to submit Payment Information where permission may be required; and",
+              "_key": "8f3c55e8bd01"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "e6c2c79900d0",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "10.1.3",
+              "_key": "b08204f0628c"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " you will keep this information accurate and up-to-date. Your creation of an Account is further affirmation of your representation and warranty.",
+              "_key": "c81f717ef046"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "95a91391698c",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "10.2",
+              "_key": "bc0e681a8b1a"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " It is recommended that you do not share your Account details, particularly your username and password. We accept no liability for any losses or damages incurred as a result of your Account details being shared by you. If you use a shared computer, it is recommended that you do not save your Account details in your internet browser.",
+              "_key": "cd1f3ace9dc5"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "5ef0830df103",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "10.3",
+              "_key": "32ee50750e72"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " If you have reason to believe that your Account details have been obtained by another person without consent, you should contact Us immediately to suspend your Account and cancel any unauthorised orders or payments that may be pending. Please be aware that orders or payments can only be cancelled up until provision of Services has commenced. In the event that an unauthorised provision commences prior to your notifying Us of the unauthorised nature of the order or payment then you shall be charged for the period from the commencement of the provision of services until the date you notified us and may be charged for a billing cycle of one month.",
+              "_key": "8a4ad7789d44"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "e77aca4e909b",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "10.4",
+              "_key": "15223499cd3d"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " When choosing your username you are required to adhere to the terms set out above in Clause 9. Any failure to do so could result in the suspension and/or deletion of your Account.",
+              "_key": "eb884885e0e1"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "6ec5cdcf548b",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "11. Termination and Cancellation of Accounts",
+              "_key": "89be0f30b0ff"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "5a7150028f0f",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "11.1",
+              "_key": "dff391984bf3"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Either ",
+              "_key": "6b08a9ade1c4"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "e74fed44f139"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " or you may terminate your Account. If We terminate your Account, you will be notified by email and an explanation for the termination will be provided. Notwithstanding the foregoing, We reserve the right to terminate without giving reasons.",
+              "_key": "29efc3c29726"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "75fa2fc57a3a",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "11.2",
+              "_key": "a5cc342b757b"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " If We terminate your Account, any current or pending orders or payments on your Account will be cancelled and provision of Services will not commence.",
+              "_key": "d0dbcc9e95b7"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "c81766f5ec10",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "12. Services, Pricing and Availability",
+              "_key": "fd2ded0a9150"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "523b35cb86df",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "12.1",
+              "_key": "c923829f4f84"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Whilst every effort has been made to ensure that all general descriptions of Services available from ",
+              "_key": "82b5d6bf5f55"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "c6afa83dada8"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " correspond to the actual Services that will be provided to you, We are not responsible for any variations from these descriptions as the exact nature of the Services may vary depending on your individual requirements and circumstances. This does not exclude Our liability for mistakes due to negligence on Our part and refers only to variations of the correct Services, not different Services altogether. Please refer to sub-Clause 13.8 for incorrect Services.",
+              "_key": "28a34020b14b"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "b0da00a1e510",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "12.2",
+              "_key": "a087847f8a79"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Where appropriate, you may be required to select the required Plan of Services.",
+              "_key": "7924253fc0ec"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "4f8d34f77e55",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "12.3",
+              "_key": "61ce940f2982"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " We neither represent nor warrant that such Services will be available at all times and cannot necessarily confirm availability until confirming your Order. Availability indications are not provided on the Website.",
+              "_key": "02fa3ad79a45"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "8b06333ee4a2",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "12.4",
+              "_key": "efa5b24712c4"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " All pricing information on the Website is correct at the time of going online. We reserve the right to change prices and alter or remove any special offers from time to time and as necessary.",
+              "_key": "85d6cd4a97c0"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "6156410809ba",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "12.5 ",
+              "_key": "e0ef6d9cf890"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "In the event that prices are changed during the period between an order being placed for Services and Us processing that order and taking payment, then the price that was valid at the time of the order shall be used.",
+              "_key": "81be2d9b34af"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "cda22a687f1e",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "13. Orders and Provision of Services",
+              "_key": "c6b8b03743ff"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "c32754c99ce6",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "13.1",
+              "_key": "73983d662cc2"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " No part of this Website constitutes a contractual offer capable of acceptance. Your order constitutes a contractual offer that We may, at Our sole discretion, accept. Our acceptance is indicated by Us sending to you an order confirmation email. Only once We have sent you an order confirmation email will there be a binding contract between ",
+              "_key": "136416d53e92"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "819e449c6cc4"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " and you.",
+              "_key": "8436d1a2e345"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "5cf8c7c298e9",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "13.2",
+              "_key": "07efd2f71387"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Order confirmations under sub-Clause 13.1 will be sent to you before the Services begin and shall contain the following information:",
+              "_key": "fdb8e28822f9"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "43a4d0d527a4",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "13.2.1",
+              "_key": "266dd1410309"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Confirmation of the Services ordered including full details of the main characteristics of those Services;",
+              "_key": "512770a0825a"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "cfc7b2c9818a",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "13.2.2",
+              "_key": "589d8dbb9a2b"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Fully itemised pricing for the Services ordered including, where appropriate, taxes, delivery and other additional charges;",
+              "_key": "b88f1a870f40"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "58752aee988d",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "13.2.3",
+              "_key": "f2e8728bdcbb"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Relevant times and dates for the provision of the Services;",
+              "_key": "e44a5405f0eb"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "8cf61bb635a8",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "13.2.4",
+              "_key": "60efaabc9a24"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " User credentials and relevant information for accessing those services.",
+              "_key": "64cc37800f26"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "dc2635a1bf2d",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "13.3",
+              "_key": "1e9c06f8f19b"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " If We, for any reason, do not accept your order, no payment shall be taken under normal circumstances. In any event, any sums paid by you in relation to that order will be refunded within 14 calendar days.",
+              "_key": "2afdd0f3efd5"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "66284f23a788",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "13.4",
+              "_key": "2c1b1256e83d"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Payment for the Services shall be taken via your chosen payment method, immediately for any setup fee that corresponds to the service plan you purchased and at the same day of each subsequent month (“billing cycle”) for charges accrued during the previous month (“billing cycle”) AND/OR as indicated in the order confirmation you received.",
+              "_key": "288c9a62a7bb"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "b25308e319ec",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "13.5",
+              "_key": "4951a18d58ff"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " We aim to fulfill your Order within 2-3 working days or if not, within a reasonable period following your Order, unless there are exceptional circumstances. If we cannot fulfill your Order within a reasonable period, we will inform you at the time you place the Order by a note on the relevant web page or by contacting you directly after you place your Order. Time is not of the essence of the Contract, which means we will aim to fulfill your Order within any agreed timescales but this is not an essential term of the Contract and we will not be liable to you if we do not do so. If the Services are to begin within 14 calendar days of Our acceptance of your order, at your express request, you will be required to expressly acknowledge that your statutory cancellation rights, detailed below in Clause 14, will be affected.",
+              "_key": "51f9dbb7857c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "a626a26004c9",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "13.6",
+              "_key": "226268b58cb1"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " ",
+              "_key": "b43de11c8a27"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "8582bc096df0"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " shall use all Our reasonable endeavours to provide the Services with reasonable skill and care, commensurate with best trade practice.",
+              "_key": "4546be10ff9f"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "3ff7f6224ea7",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "13.7",
+              "_key": "4c4593ccb24f"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " In the event that Services are provided that are not in conformity with your order and thus incorrect, you should contact Us immediately to inform Us of the mistake. We will ensure that any necessary corrections are made within five (5) working days.",
+              "_key": "0df9ca244638"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "bb3f9d694950",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Additional terms and conditions may apply to the provision of certain Services. You will be asked to read and confirm your acceptance of any such terms and conditions when completing your Order.",
+              "_key": "02e78bb0f13e"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "cafb7edf29dc",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "13.8",
+              "_key": "0faaaccf7a61"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " ",
+              "_key": "cfac7de6a0e2"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "47c06fa6d78b"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " provides technical support via our online support forum and/or phone. ",
+              "_key": "ecc1f50790bc"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "e4ae82068ad7"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " makes every effort possible to respond in a timely manner but we do not guarantee a particular response time.",
+              "_key": "3aa9fab9fed0"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "42882be63569",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "14. Cancellation of Orders and Services",
+              "_key": "f87ca8d4217e"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "54e66ba281fd",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "We want you to be completely satisfied with the Products or Services you order from ",
+              "_key": "b174f529066e"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "7daeb8d2caf8"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ". If you need to speak to us about your Order, then please contact customer care on [PHONE NUMBER], or by email at ",
+              "_key": "21f70a23f597"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "info@digitalcommand.co",
+              "_key": "4d905651d902"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " or write to us at our address (see section 1 above). You may cancel an Order that we have accepted or cancel the Contract. If any Specific Terms accompanying the Service contain terms about cancelling the Service, the cancellation policy in the Specific Terms will apply.\n",
+              "_key": "614eda245cc4"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "1873d1e716a4",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "14.1 ",
+              "_key": "09c46bfc0756"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "If you are a consumer based within the European Union, you have a statutory right to a “cooling off” period. This period begins once your order is confirmed and the contract between ",
+              "_key": "ed097e9ffdc4"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "c43230f372dc"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " and you is formed and ends at the end of 14 calendar days after that date. If you change your mind about the Services within this period and wish to cancel your order, please inform Us immediately using the following email: ",
+              "_key": "a79a1ffc6c70"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "info@digitalcommand.co",
+              "_key": "ee0c529c3cb9"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ". Your right to cancel during the cooling off period is subject to the provisions of sub-Clause 14.2.",
+              "_key": "9d449d4b394b"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "8406cab37220",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "14.2",
+              "_key": "85fa18daf3e8"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " As specified in sub-Clause 13.6, if the Services are to begin within the cooling off period you are required to make an express request to that effect. By requesting that the Services begin within the 14 calendar day cooling off period you acknowledge and agree to the following:",
+              "_key": "eac5aac53aa0"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "bb0f274eddcd",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "14.2.1",
+              "_key": "cb9fdd8efbf8"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " If the Services are fully performed within the 14 calendar day cooling off period, you will lose your right to cancel after the Services are complete.",
+              "_key": "0d1f22334661"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "bf42512d76a4",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "14.2.2",
+              "_key": "52aa90ee59ec"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " If you cancel the Services after provision has begun but is not yet complete you will still be required to pay for the Services supplied up until the point at which you inform Us that you wish to cancel. The amount due shall be calculated in proportion to the full price of the Services and the actual Services already provided. Any sums that have already been paid for the Services shall be refunded subject to deductions calculated in accordance with the foregoing. Refunds, where applicable, will be issued within 5 working days and in any event no later than 14 calendar days after you inform Us that you wish to cancel.",
+              "_key": "ab5519cb2b3a"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "1e1ef5a07160",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "14.3",
+              "_key": "00ed9b41085a"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Cancellation of Services after the 14 calendar day cooling off period has elapsed shall be subject to the specific terms governing those Services and may be subject to a minimum contract duration.",
+              "_key": "a099016add74"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "005e2d010433",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "15. Privacy",
+              "_key": "5743a96c8675"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "cf7b785bfcca",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Use of the Website is also governed by Our Privacy Policy (",
+              "_key": "b8b94257813b"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "learn.digitalcommand.co/privacy",
+              "_key": "3b617e90bd00"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ") which is incorporated into these Terms and Conditions by this reference. To view the Privacy Policy, please click on the link above.",
+              "_key": "cc1747ef7b55"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "f772a30ea6b8",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "16. How We Use Your Personal Information (Data Protection)",
+              "_key": "4b2bbcf5868e"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "fed63e797536",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "16.1",
+              "_key": "567ef20c7c4a"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " All personal information that We may collect (including, but not limited to, your name and address) will be collected, used and held in accordance with the provisions of the Data Protection Act 1998 and your rights under that Act.",
+              "_key": "f426c09e6f1f"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "a7fb3b686eed",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "16.2",
+              "_key": "041bde298f55"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " We may use your personal information to:",
+              "_key": "ec1a99de5508"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "cbda510e4a1e",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "16.2.1",
+              "_key": "185a052f9a27"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Provide Our Services to you;",
+              "_key": "a4ae7a82a2d3"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "252d2597ef1f",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "16.2.2",
+              "_key": "b49d0347f0ee"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Process your payment for the Services; and",
+              "_key": "46b8d595240c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "e96a9d3d2515",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "16.2.3",
+              "_key": "b030ad82eadf"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Inform you of new products and services available from Us. You may request that We stop sending you this information at any time.",
+              "_key": "47e91b067461"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "c7baeb8789c5",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "16.3",
+              "_key": "4a84ab5d64c4"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " In certain circumstances (if, for example, you wish to purchase Services on credit), and with your consent, We may pass your personal information on to credit reference agencies. These agencies are also bound by the Data Protection Act 1998 and should use and hold your personal information accordingly.",
+              "_key": "b6d4e71c836c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "a49311080f6c",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "16.4",
+              "_key": "051949845485"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " We will not pass on your personal information to any other third parties without first obtaining your express permission.",
+              "_key": "2408515cf1f8"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "8933487b4c49",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "17. Disclaimers",
+              "_key": "69bec7f5e348"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "cab03b440e3b",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "17.1",
+              "_key": "48c07b127468"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " We make no warranty or representation that the Website will meet your requirements, that it will be of satisfactory quality, that it will be fit for a particular purpose, that it will not infringe the rights of third parties, that it will be compatible with all systems, that it will be secure and that all information provided will be accurate. We make no guarantee of any specific results from the use of our Service or Services.",
+              "_key": "a8ab17e9f67a"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "dd719f703e65",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "17.2",
+              "_key": "6af0790affe4"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " No part of this Website is intended to constitute advice and the Content of this Website should not be relied upon when making any decisions or taking any action of any kind.",
+              "_key": "ab6502bb4fdc"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "476772aba704",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "17.3",
+              "_key": "f62f3be6d4c3"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " No part of this Website is intended to constitute a contractual offer capable of acceptance.",
+              "_key": "435a62ee8292"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "137ec48be248",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "17.4 ",
+              "_key": "9a1ce7a8f015"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Whilst We use reasonable endeavours to ensure that the Website is secure and free of errors, viruses and other malware, you are strongly advised to take responsibility for your own internet security, that of your personal details and your computers.",
+              "_key": "62bd8ddc9a91"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "e614088901ff",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "18. Changes to the Facilities and these Terms and Conditions",
+              "_key": "8fa9912cb5eb"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "b7be2e489ff8",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "We reserve the right to change the Website, its Content or these Terms and Conditions at any time. You will be bound by any changes to the Terms and Conditions from the first time you use the Website following the changes. If We are required to make any changes to these Terms and Conditions by law, these changes will apply automatically to any orders currently pending in addition to any orders placed by you in the future.",
+              "_key": "cf3bf3320f90"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "774653d50af3",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "19. Availability of the Website",
+              "_key": "76bede61b3f4"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "74e54a2d1b6a",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "19.1",
+              "_key": "d2488cef3d38"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " The Website is provided “as is” and on an “as available” basis. ",
+              "_key": "afd6575dfcce"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "d48c0f307057"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " uses industry best practices to provide a high uptime, including a fault-tolerant architecture hosted in cloud servers. We give no warranty that the Website or Facilities will be free of defects and / or faults and we do not provide any kind of refund for outages. We provide no warranties (express or implied) of fitness for a particular purpose, accuracy of information, compatibility and satisfactory quality.",
+              "_key": "c7537708767b"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "0ea102953de4",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "19.2",
+              "_key": "f06dba2312bd"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " We accept no liability for any disruption or non-availability of the Website resulting from external causes including, but not limited to, ISP equipment failure, host equipment failure, communications network failure, power failure, natural events, acts of war or legal restrictions and censorship.",
+              "_key": "c04a263a297e"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "2bf98aef8b13",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "20. Limitation of Liability",
+              "_key": "5858bdbad712"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "bcab65fcae1f",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "20.1",
+              "_key": "4dbfbcb7270c"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " To the maximum extent permitted by law, We accept no liability for any direct or indirect loss or damage, foreseeable or otherwise, including any indirect, consequential, special or exemplary damages arising from the use of the Website or any information contained therein. You should be aware that you use the Website and its Content at your own risk.",
+              "_key": "e4beb252930c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "ce6771df2c8e",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "20.2 ",
+              "_key": "755581d0d5a3"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Nothing in these Terms and Conditions excludes or restricts ",
+              "_key": "fdc6a662b771"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "{{school.company_name}",
+              "_key": "c621072bc469"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "} liability for death or personal injury resulting from any negligence or fraud on the part of ",
+              "_key": "02c615bfe57e"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "c59847a54ad9"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ".",
+              "_key": "b2133ed392f4"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "0d8f608d0804",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "20.3",
+              "_key": "d5414fc8f809"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Nothing in these Terms and Conditions excludes or restricts ",
+              "_key": "8fcf28ee63b6"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command's",
+              "_key": "6650fc83f3ef"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " liability for any direct or indirect loss or damage arising out of the incorrect provision of Services or out of reliance on incorrect information included on the Website.",
+              "_key": "c25eb28de76f"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "6391fa28b0fe",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "20.4",
+              "_key": "4947ae949bac"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " In the event that any of these terms are found to be unlawful, invalid or otherwise unenforceable, that term is to be deemed severed from these Terms and Conditions and shall not affect the validity and enforceability of the remaining Terms and Conditions. This term shall apply only within jurisdictions where a particular term is illegal.",
+              "_key": "351b07c6eb87"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "1133ade8ea37",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "21. No Waiver",
+              "_key": "9ba0427c6b2a"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "46acc25e3304",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "In the event that any party to these Terms and Conditions fails to exercise any right or remedy contained herein, this shall not be construed as a waiver of that right or remedy.",
+              "_key": "c14e416bd69a"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "852a65db82e0",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "22. Previous Terms and Conditions",
+              "_key": "91a911ba5ad3"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "d0572138ad85",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "In the event of any conflict between these Terms and Conditions and any prior versions thereof, the provisions of these Terms and Conditions shall prevail unless it is expressly stated otherwise.",
+              "_key": "b9d675d144f7"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "16e8c3d54254",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "23. Third Party Rights",
+              "_key": "366d624a5d2e"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "c86be86ab219",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Nothing in these Terms and Conditions shall confer any rights upon any third party. The agreement created by these Terms and Conditions is between you and ",
+              "_key": "c819380655e5"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "10375e9a7f7e"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ".",
+              "_key": "6fcf06b484d1"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "d93ede2b1db7",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "24. Communications",
+              "_key": "059240d981f5"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "7a6ed0ae4d55",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "24.1",
+              "_key": "f745a576e011"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " All notices / communications shall be given to Us either by post to Our Premises (see address above) or by email to ",
+              "_key": "d4bc96d05f91"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "info@digitalcommand.co",
+              "_key": "af37f17462aa"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ". Such notice will be deemed received 3 days after posting if sent by first class post, the day of sending if the email is received in full on a business day and on the next business day if the email is sent on a weekend or public holiday.",
+              "_key": "a6206f2dcdff"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "19663cd584b8",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "24.2",
+              "_key": "2177734ef308"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " We may from time to time, if you opt to receive it, send you information about Our products and/or services. If you do not wish to receive such information, please click on the ‘Unsubscribe’ link in any email which you receive from Us.",
+              "_key": "d36f5da02bc2"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "657cefde8b64",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "25. Law and Jurisdiction",
+              "_key": "72d154073192"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "699726264e08",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "These Terms and Conditions and the relationship between you and ",
+              "_key": "f03073f1482b"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "4101e4477b3b"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " shall be governed by and construed in accordance with the Law of England and Wales and ",
+              "_key": "dd21fb1a5e80"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "ed78c12d6ee8"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " and you agree to submit to the exclusive jurisdiction of [COUNTRY].",
+              "_key": "f42dc0759f92"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        }
+      ],
+      "tone": "light"
+    }
+  ]
+}

@@ -285,6 +285,12 @@ iframe {
   overflow: hidden;
 }
 
+.post-card-image picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
 .post-card-image img {
   width: 100%;
   height: 100%;
@@ -321,6 +327,22 @@ iframe {
   color: rgb(255 255 255 / 78%);
   background: linear-gradient(150deg, var(--navy), var(--purple));
 }
+
+.footer-callouts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  max-width: 1180px;
+  margin: 0 auto 3.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgb(255 255 255 / 18%);
+}
+
+.footer-book { display: flex; align-items: flex-start; gap: 1rem; }
+.footer-book svg { flex: none; width: 2rem; height: 2rem; color: var(--yellow); }
+.site-footer .footer-book a { color: #fff; font-weight: 700; font-size: 1.1rem; }
+.footer-book p, .footer-newsletter p { margin: .35rem 0 0; }
+.footer-newsletter h2 { margin-bottom: .35rem; }
 
 .footer-grid {
   display: grid;
@@ -370,7 +392,8 @@ iframe {
 
 @media (max-width: 900px) {
   .post-grid,
-  .footer-grid {
+  .footer-grid,
+  .footer-callouts {
     grid-template-columns: 1fr 1fr;
   }
 }
@@ -381,7 +404,8 @@ iframe {
   }
 
   .post-grid,
-  .footer-grid {
+  .footer-grid,
+  .footer-callouts {
     grid-template-columns: 1fr;
   }
 

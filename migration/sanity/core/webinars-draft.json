@@ -1,0 +1,199 @@
+{
+  "_id": "drafts.preview.webinars",
+  "_type": "marketingPage",
+  "title": "Webinars",
+  "path": "/webinars",
+  "sourceUrl": "https://digitalcommand.co/webinars",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore Digital Command webinars and recordings on AI leadership and digital transformation.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Webinars",
+      "introduction": "Discover actionable strategies, expert insights, and practical tools to thrive in the digital economy.",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/12/portrait-of-young-successful-businesswoman-giving-presentation-online-attending-webinar-on-laptop.jpg",
+        "alt": ""
+      },
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "video",
+      "heading": "Possibility Pioneering: Creating the Future, Today",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "intro-video",
+          "title": "Possibility Pioneering: Creating the Future, Today",
+          "url": "https://www.youtube.com/watch?v=7lW5qQAkHaw"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "featured",
+      "heading": "Charting a Path to Digital Dominance",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "featured-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "featured-body-text",
+              "text": "A webinar with Dr. Brian Lambert of Digital Command and Anudeep Katangoori of Skillo explores how AI can transform organizations, products, and customers. More information about this session is currently unavailable.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "past",
+      "heading": "Past webinars",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "everyone",
+          "title": "AI is for Everyone: Breaking Barriers to Drive Innovation",
+          "description": "Explore the webinar page for information about this session.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "View session",
+            "href": "/webinars/ai-for-everyone/"
+          },
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/12/Webinar-Hero-Page-300x169.png",
+            "alt": ""
+          },
+          "imageStyle": "photo"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "unlocked",
+          "title": "AI Unlocked – Enterprise AI Made Easy with Simple Steps",
+          "description": "Watch the recorded webinar.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Watch and learn more",
+            "href": "/webinars/ai-unlocked/"
+          },
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/12/Webinar-Hero-Page-300x169.png",
+            "alt": ""
+          },
+          "imageStyle": "photo"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "impact",
+          "title": "Drive Impact with AI – Use Cases and Best Practices",
+          "description": "Watch the recorded webinar.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Watch and learn more",
+            "href": "/webinars/drive-impact-with-ai/"
+          },
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/12/Webinar-Hero-Page-300x169.png",
+            "alt": ""
+          },
+          "imageStyle": "photo"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "book-launch",
+          "title": "The AI Lead: Master Data-Driven Success and Book Launch",
+          "description": "Watch the replay on demand.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Watch and learn more",
+            "href": "/webinars/ai-lead-brian-lambert/"
+          },
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/12/Webinar-Hero-Page-300x169.png",
+            "alt": ""
+          },
+          "imageStyle": "photo"
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "more",
+      "heading": "Explore more",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "event",
+          "title": "Attend an upcoming event",
+          "description": "Master Change, Lead with Command: Your Path to Digital Fluency Starts Here.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Explore events",
+            "href": "/events"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "show",
+          "title": "Watch the AI Lead Show",
+          "description": "Uncover insights from industry leaders and game-changers. Watch episodes on how to overcome digital hurdles and accelerate transformation.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Watch the show",
+            "href": "https://www.aileadshow.com/"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "youtube",
+          "title": "Follow the YouTube channel",
+          "description": "Explore a library of expert-led discussions, thought leadership, and real-world case studies designed to empower your digital journey.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Visit the channel",
+            "href": "https://www.youtube.com/@DrBrianLambert"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "book",
+          "title": "Get the book",
+          "description": "Navigate the complexities of digital transformation with actionable insights and proven strategies. Equip yourself with the tools to lead in the AI-driven economy.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Explore the book",
+            "href": "https://www.drbrianlambert.com/ai-lead"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "podcast",
+          "title": "Listen to the podcast",
+          "description": "The AI Lead Podcast with Brian Lambert is a high-impact show designed to help leaders and professionals navigate AI-driven transformation. Aligned with the book The AI Lead: Overcoming Data Drag to Accelerate Digital Dominance, this podcast provides real-time insights, expert interviews, and actionable strategies to master AI leadership.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Explore the podcast",
+            "href": "https://drbrianlambert.com/podcasts/"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "_id": "drafts.wordpress.page.9747",
+  "_type": "marketingPage",
+  "title": "Getting Started with AI",
+  "path": "/getting-started-with-ai",
+  "sourceUrl": "https://digitalcommand.co/getting-started-with-ai/",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore AI literacy, practical ways to build fluency, and a four-step learning path.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "AI Fluency Starts Here",
+      "introduction": "It’s not about becoming a tech expert. It’s about understanding how AI works—and how to make it work for you.",
+      "size": "compact"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "why",
+      "heading": "You Can’t Lead What You Don’t Understand",
+      "introduction": "AI is changing how people work. Are you preparing to lead that change?",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "why-1",
+          "title": "AI is already embedded in how we search, hire, write, and decide."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "why-2",
+          "title": "Those fluent in AI will lead teams, drive innovation, and stay relevant."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "why-3",
+          "title": "This is your career advantage—starting now."
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "literacy",
+      "heading": "What Is AI Literacy?",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "literacy-1",
+          "title": "It’s not coding. It’s comprehension."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "literacy-2",
+          "title": "It’s not hype. It’s practical."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "literacy-3",
+          "title": "It’s how you lead with confidence in a digital-first world."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "fluency",
+      "heading": "🧠 AI Fluency Matters",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "fluency-copy",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "fluency-copy-text",
+              "marks": [],
+              "text": "AI fluency means you understand what AI can do, where it fits in your business, and how to use it—without needing to be a data scientist."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "reasons",
+      "heading": "Here’s why that matters:",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "reason-1",
+          "title": "AI is Already Driving Decisions",
+          "description": "From hiring tools to content generation to forecasting—AI is shaping your business whether you engage with it or not.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/concentrated-coworkers-holding-digital-camera-in-t-PSWJMW5.jpg",
+            "alt": ""
+          },
+          "imageStyle": "photo"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "reason-2",
+          "title": "Your Team Is Waiting on You",
+          "description": "Leaders who are AI fluent can ask better questions, avoid bad tools, and build smarter strategies.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/colleagues-sitting-using-tablet-and-laptop-in-the-PN5TXYP.jpg",
+            "alt": ""
+          },
+          "imageStyle": "photo"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "reason-3",
+          "title": "Fluency Builds Credibility",
+          "description": "Whether in boardrooms or client conversations, being able to speak AI sets you apart from those still guessing.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/concentrated-business-colleagues-working-on-comput-PRT7A4M.jpg",
+            "alt": ""
+          },
+          "imageStyle": "photo"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "work",
+      "heading": "AI Will Reshape Work",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "historical-report",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_type": "link",
+              "_key": "report-link",
+              "href": "https://www.weforum.org/publications/the-future-of-jobs-report-2020/executive-summary"
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "report-copy",
+              "marks": [],
+              "text": "In 2020, the World Economic Forum projected that shifts between people and machines could displace 85 million jobs by 2025. This was a forecast, not a count of jobs lost. "
+            },
+            {
+              "_type": "span",
+              "_key": "report-link-text",
+              "marks": [
+                "report-link"
+              ],
+              "text": "Read the report"
+            },
+            {
+              "_type": "span",
+              "_key": "report-period",
+              "marks": [],
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/images/generated/team-learning-v1.png",
+        "alt": ""
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "path",
+      "heading": "The 4-Step Fluency Path",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "step-1",
+          "eyebrow": "01",
+          "title": "Understand the Language",
+          "description": "Decode terms like LLMs, models, and automation."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "step-2",
+          "eyebrow": "02",
+          "title": "Use AI Hands-On",
+          "description": "Simple tools to build confidence, not confusion."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "step-3",
+          "eyebrow": "03",
+          "title": "Connect It to Your Work",
+          "description": "See exactly where AI fits into your role."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "step-4",
+          "eyebrow": "04",
+          "title": "Grow as a Leader",
+          "description": "Turn fluency into influence."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "guide",
+      "heading": "AI Starter Checklist",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "guide-copy",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "guide-copy-text",
+              "marks": [],
+              "text": "The AI Starter Checklist covers AI terms, tools to try, tasks to build confidence, and next steps. The checklist is currently unavailable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "replay",
+      "heading": "AI literacy on the AI Lead Show",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "replay-copy",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "replay-copy-text",
+              "marks": [],
+              "text": "The specific replay is currently unavailable. Explore more AI conversations on the Digital Transformed YouTube channel."
+            }
+          ]
+        }
+      ],
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/ai-image-6-2.jpg",
+        "alt": ""
+      },
+      "link": {
+        "_type": "sectionLink",
+        "label": "Visit the YouTube channel",
+        "href": "https://www.youtube.com/@DrBrianLambert"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "close",
+      "heading": "If You’re Not Learning AI, Others Are, and They’re Leading",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "close-copy",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "close-copy-text",
+              "marks": [],
+              "text": "You don’t need to do everything. But you do need to start something."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

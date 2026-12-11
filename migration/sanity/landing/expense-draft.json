@@ -1,0 +1,245 @@
+{
+  "_id": "drafts.wordpress.page.8110",
+  "_type": "marketingPage",
+  "title": "Expensing courses",
+  "path": "/expense",
+  "sourceUrl": "https://digitalcommand.co/expense/",
+  "seo": {
+    "_type": "seo",
+    "description": "Find course reimbursement information and an email template for requesting manager approval.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Expensing courses",
+      "introduction": "Invest in your digital leadership and get your team on board with courses designed to drive transformation and results.",
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "master",
+      "heading": "Master Change with Digital Command",
+      "body": [
+        {
+          "_key": "3c8e0f72850e",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Secure your future. Empower your skills. Transform the organization and team.",
+              "_key": "8cdcbd13caed"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "e399b4370709",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Forward our detailed reimbursement receipt directly to your manager or team.",
+              "_key": "0b32aad05d37"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "804bde4ea1a6",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Learn at your own pace or in live sessions. Adapt to your schedule without compromising result",
+              "_key": "c4427600c417"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "enrollment",
+      "heading": "After Enrolling in a Digital Command Path or Course",
+      "body": [
+        {
+          "_key": "fc4fa7c791eb",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "When you enroll in a Digital Command course, you will receive an official receipt. If applicable, you can forward this receipt to your team for reimbursement. If you require customization, such as adding your organization’s name or address, contact us at ",
+              "_key": "fbd4462b2680"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "9caf236c1809",
+                "strong"
+              ],
+              "text": "info@digitalcommand.co",
+              "_key": "438b8823f0c0"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "9caf236c1809"
+              ],
+              "text": ",",
+              "_key": "9e381230ec3a"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " and we’ll assist you promptly.",
+              "_key": "77d3dfaf750e"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "9caf236c1809",
+              "_type": "link",
+              "href": "mailto:info@digitalcommand.co"
+            }
+          ],
+          "_type": "block",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "certificate",
+      "heading": "Certificate of Completion",
+      "body": [
+        {
+          "_key": "df3ea70c8c90",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Upon successfully completing your Digital Command course, you’ll receive a ",
+              "_key": "68b0ad323e00"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Certificate of Completion",
+              "_key": "e31d7c32f922"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "—a testament to your mastery of critical digital skills. This certificate will feature your name, course specifics, and the official Digital Command logo. Here's what you can expect:",
+              "_key": "042bda425bed"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "d54699bfce44",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Your personalized certificate will align with our \"Digital First, Job Second\" philosophy.",
+              "_key": "710c00a1399c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "88977762701c",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "It proves your dedication to acquiring future-ready skills.",
+              "_key": "e4a7bbe9bf3f"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "copyTemplateSection",
+      "_key": "email-template",
+      "heading": "Email Template for Manager Approval",
+      "introduction": "If you need your manager’s approval to enroll in a Digital Command course, we’ve created an email template to make the process seamless.\n\nThis template highlights how your training will benefit not just your career but your organization’s goals.",
+      "template": "Subject: Request to Enroll in Digital Command Course\nHi [Manager's Name],\nI've identified a Digital Command course that I believe will significantly benefit our team and align with our organization's goals. This course is part of Digital Command's suite of programs designed to empower professionals with digital leadership skills and practical tools tailored for immediate application.\nA few highlights of this course:\n• Direct access to leading instructors with expertise in [specific skill or focus].\n• Practical, hands-on sessions to apply new strategies to real-world challenges.\n• The latest thinking and frameworks to solve the digital transformation issues we face today.\nI'm confident this training will enable me to:\n• Drive better outcomes by mastering [specific skill].\n• Share actionable insights with the team to elevate our collective impact.\nThe course cost is [price], and you can explore the details, including the instructor's background and agenda, here: [course link].\nThis training aligns with our mission to stay competitive and adapt in today's fast-paced digital economy. I'd love to discuss this further if you have questions.\nThank you,\n[Your Name]\nP.S. Several teams have found value in sending multiple participants to Digital Command courses to create a shared foundation of skills and accelerate transformation. Perhaps we can consider this approach?",
+      "buttonLabel": "Copy email template"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "why",
+      "heading": "Why Choose Digital Command?",
+      "body": [
+        {
+          "_key": "670b07ed0b15",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Digital Command isn’t just about learning—it’s about transformation. Our courses are specifically designed to equip you with actionable skills to excel in the digital-first world. With Digital Command, you’re not just keeping pace—you’re leading the way.",
+              "_key": "389deb535602"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "e447aa79cb67",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Ready to begin your transformation? ",
+              "_key": "b568c9261123"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "42ef625b586f"
+              ],
+              "text": "View our courses.",
+              "_key": "cdc1ac12886b"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "42ef625b586f",
+              "_type": "link",
+              "href": "https://learn.digitalcommand.co",
+              "openInNewTab": true
+            }
+          ],
+          "_type": "block",
+          "style": "normal"
+        }
+      ]
+    }
+  ]
+}

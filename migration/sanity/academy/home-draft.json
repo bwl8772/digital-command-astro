@@ -1,0 +1,139 @@
+{
+  "_id": "drafts.academy.home",
+  "_type": "marketingPage",
+  "title": "Digital Command Academy",
+  "path": "/academy",
+  "sourceUrl": "https://learn.digitalcommand.co/",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore Digital Command Academy courses and learning paths for the digital economy.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "eyebrow": "Digital Command Academy",
+      "heading": "Accelerate Your Career With Digital Command",
+      "introduction": "At Digital Command Academy, we are focused on preparing today’s workforce to embrace the digital economy and ever-changing technology landscape. Artificial Intelligence technologies are rapidly changing how we work. We help leaders and teams master change, eliminate skill gaps, and accelerate their digital knowledge.",
+      "tone": "light",
+      "size": "large",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Explore courses",
+        "href": "https://learn.digitalcommand.co/courses"
+      },
+      "illustration": {
+        "_type": "figure",
+        "sourceUrl": "https://lwfiles.mycourse.app/66231412e57161e45bb2d66a-public/2e611e78130c9ab27827befbb57a9d75.jpg",
+        "alt": "Digital Command Academy learning"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "offerings",
+      "heading": "Online Courses For Employees",
+      "introduction": "Our instructors design focused learning paths that guide you from beginner to advanced levels throughout your digital career journey.",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "courses",
+          "title": "Comprehensive courses",
+          "description": "We offer self-paced online courses designed to transform you into a skilled digital professional, covering everything from basic digital tools to advanced transformation strategies."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "webinars",
+          "title": "Webinars",
+          "description": "During webinars, we dissect current digital trends and strategies, equipping you to understand and use upcoming shifts in technology and markets."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "mentorship",
+          "title": "Mentorship",
+          "description": "Observe real-time actions of digital professionals at Digital Command Academy, gaining insight into their day-to-day problem-solving and success-driving strategies."
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "paths",
+      "heading": "Discover your path",
+      "introduction": "Our programs are built to fit your job, your time, and your goals.",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "lead",
+          "title": "Lead",
+          "description": "Focused content for leaders, or aspiring leaders, who are ready to guide teams through digital transformation."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "switch",
+          "title": "Switch",
+          "description": "Aligned to pivot career paths in order to transition into a high-demand digital role with confidence."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "climb",
+          "title": "Climb",
+          "description": "Designed for professionals who want to advance within their current role, sharpen skills, and stay competitive."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "about",
+      "heading": "Digital First",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "about-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "about-body-text",
+              "text": "Driven by a passion for education and innovation, we continue to evolve our offerings to meet the ever-changing demands of the digital world. Digital Command Academy is more than just a learning center—it’s a launching pad for the next generation of digital leaders and knowledge workers.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Meet our team",
+        "href": "https://learn.digitalcommand.co/about"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "cta",
+      "heading": "Learning for the digital age",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "cta-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "cta-body-text",
+              "text": "Explore courses from Digital Command Academy.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Explore courses",
+        "href": "https://learn.digitalcommand.co/courses"
+      }
+    }
+  ]
+}

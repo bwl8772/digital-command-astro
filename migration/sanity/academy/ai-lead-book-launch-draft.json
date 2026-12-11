@@ -1,0 +1,39 @@
+{
+  "_id": "drafts.preview.academy-ai-lead-book-launch",
+  "_type": "marketingPage",
+  "title": "The AI Lead Book Launch",
+  "path": "/academy/ai-lead-book-launch",
+  "sourceUrl": "https://learn.digitalcommand.co/ai-lead-book-launch",
+  "seo": {
+    "_type": "seo",
+    "description": "Watch the AI Lead book launch and explore Dr. Brian Lambert's book on digital leadership.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "The AI Lead Book Launch",
+      "introduction": "Watch the conversation about The AI Lead and explore the book.",
+      "size": "compact",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Explore the book",
+        "href": "https://drbrianlambert.com/ai-lead/"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "recording",
+      "heading": "Watch the book launch",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "recording-video",
+          "title": "The AI Lead: Master Data-Driven Success and Book Launch!",
+          "url": "https://www.youtube.com/watch?v=fuXNeolA974"
+        }
+      ]
+    }
+  ]
+}

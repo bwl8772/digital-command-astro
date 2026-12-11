@@ -56,7 +56,15 @@ try {
   await click('Check imported article')
   assert.match(document.body.textContent, /Unsupported element: svg/)
   assert(![...document.querySelectorAll('button')].some(button => button.textContent === 'Copy into draft for review'))
+  assert(![...document.querySelectorAll('button')].some(button => button.textContent === 'Copy into draft for manual review'))
   assert.equal(changes.length, 1, 'A warning must not change the document')
+
+  legacyHtml = '<p style="font-size:20px">Styled text</p>'
+  await render({ ...props, value: [] })
+  await click('Check imported article')
+  assert.match(document.body.textContent, /Inline text styling requires manual review/)
+  assert(![...document.querySelectorAll('button')].some(button => button.textContent === 'Copy into draft for review'))
+  assert.equal(changes.length, 1, 'Unsupported inline styling must block an automatic draft copy')
 
   legacyHtml = '<p>Original</p>'
   await render(props)
@@ -86,7 +94,41 @@ try {
   await render(props)
   assert(!document.body.textContent.includes('Copy into draft for review'), 'Existing page sections must block replacement')
   assert.equal(changes.length, 2)
-  console.log('Imported content checks passed: preview, explicit draft copy, warnings, stale source, existing content, read-only mode, page headings, and section protection.')
+
+  sections = []
+  documentType = 'post'
+  legacyHtml = '<p style="font-size:16px">By 2025, automation is expected to displace 85 million jobs, yet this transformation also unveils unprecedented opportunities.</p>'
+  await render(props)
+  await click('Check imported article')
+  let manualButton = [...document.querySelectorAll('button')].find(button => button.textContent === 'Copy into draft for manual review')
+  assert(manualButton?.disabled, 'Manual draft copy must require explicit review acknowledgement')
+  await click('Copy into draft for manual review')
+  assert.equal(changes.length, 2, 'Unacknowledged warnings must not change the draft')
+  const checkbox = document.querySelector('input[type="checkbox"]')
+  assert(checkbox)
+  await act(async () => checkbox.click())
+  legacyHtml = '<p>Source changed while awaiting review</p>'
+  await render(props)
+  assert.match(document.body.textContent, /source changed/i)
+  assert(!document.body.textContent.includes('Copy into draft for manual review'))
+
+  legacyHtml = '<p style="font-size:16px">By 2025, automation is expected to displace 85 million jobs, yet this transformation also unveils unprecedented opportunities.</p>'
+  await render(props)
+  await click('Check imported article')
+  manualButton = [...document.querySelectorAll('button')].find(button => button.textContent === 'Copy into draft for manual review')
+  assert(manualButton?.disabled, 'Checking again must reset the acknowledgement')
+  await act(async () => document.querySelector('input[type="checkbox"]').click())
+  await click('Copy into draft for manual review')
+  assert.equal(changes.length, 3, 'Acknowledged review should copy only into the draft')
+  assert(changes[2].value.some(block => block._type === 'block'))
+
+  legacyHtml = '<p style="font-size:16px">Styled</p><svg><path d="M0 0" /></svg>'
+  await render(props)
+  await click('Check imported article')
+  assert.match(document.body.textContent, /Unsupported element: svg/)
+  assert(!document.body.textContent.includes('Copy into draft for manual review'), 'A non-overridable warning must block manual copying even with an eligible warning')
+  assert.equal(changes.length, 3)
+  console.log('Imported content checks passed: warnings, explicit manual review, stale source, read-only mode, existing content, page headings, and section protection.')
 } finally {
   await act(async () => root.unmount())
   dom.window.close()

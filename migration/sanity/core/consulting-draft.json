@@ -1,0 +1,325 @@
+{
+  "_id": "drafts.preview.consulting",
+  "_type": "marketingPage",
+  "title": "Enterprise AI Consulting",
+  "path": "/consulting",
+  "sourceUrl": "https://digitalcommand.co/consulting",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore enterprise AI transformation consulting from Digital Command, including strategy, data, and cyber resilience.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Enterprise AI",
+      "introduction": "Staying competitive means transforming how you think, operate, and lead. Our enterprise AI Transformation Consulting empowers organizations to harness artificial intelligence’s full potential to drive growth, efficiency, and innovation.",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/12/business-people-analyze-fund-investment-by-digital-tablet-business-consulting-meeting-finance.jpg",
+        "alt": ""
+      },
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "unlock-future",
+      "heading": "Unlock the Future of Your Organization",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "unlock-future-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "unlock-future-text",
+              "text": "Our AI Transformation Consulting empowers organizations to harness artificial intelligence’s full potential to drive growth, efficiency, and innovation.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "expertise",
+      "heading": "Our expertise",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "cyber",
+          "title": "Data and cyber experts",
+          "description": "Leverage advanced data insights and fortified cybersecurity to drive innovation while safeguarding what matters most."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "distributed",
+          "title": "Distributed by design",
+          "description": "Our team of experts is distributed by design and driven by a passion for collaboration and resilience in a digital-first world."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "story",
+      "heading": "Our story",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "story-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "story-body-text",
+              "text": "Transformation isn’t just an option—it’s the only way forward. At Digital Command, we accelerate what’s possible by combining AI strategy, data fluency, and cyber resilience to create a sustainable impact.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "intro-video",
+      "heading": "Unveiling AI's Hidden Potential",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "intro-video-video",
+          "title": "Unveiling AI's Hidden Potential",
+          "url": "https://www.youtube.com/watch?v=ZnnelBcaqws"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "approach",
+      "heading": "From ambition to action",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "strategy",
+          "title": "AI strategy: From ambition to action",
+          "description": "Unlock growth with AI-powered strategies that align with your business goals, ensuring smarter, faster decisions."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "data",
+          "title": "Data drag: Break free from silos",
+          "description": "Overcome the barriers of siloed, outdated data systems. Transform your operations with real-time, AI-driven insights."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "change",
+          "title": "Change: Foster resilient innovation",
+          "description": "Embrace a culture of innovation and adaptability to propel your organization into the future."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "speed",
+          "title": "Speed layer: Accelerate agility and action",
+          "description": "Achieve unmatched operational efficiency by integrating real-time AI processing into your workflows."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "transition-video",
+      "heading": "Break FREE from Data Drag and Unleash AI's FULL Potential!",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "transition-video-video",
+          "title": "Break FREE from Data Drag and Unleash AI's FULL Potential!",
+          "url": "https://www.youtube.com/watch?v=G5kyZk92ZtA"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "transition",
+      "heading": "Digital transition begins here",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "transition-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "transition-body-text",
+              "text": "Secure your future by building a distributed, data-driven, and cyber-resilient organization.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Let’s talk",
+        "href": "/contact"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "delivery",
+      "heading": "How we work",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "team",
+          "title": "Professional team",
+          "description": ""
+        },
+        {
+          "_type": "featureItem",
+          "_key": "pricing",
+          "title": "Best pricing package",
+          "description": ""
+        },
+        {
+          "_type": "featureItem",
+          "_key": "deliverables",
+          "title": "Fixed price deliverables",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "quote",
+      "heading": "The AI Lead",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "quote-body",
+          "style": "blockquote",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "quote-body-text",
+              "text": "“AI isn’t just a tool—it’s the catalyst for transformation. The leaders who harness its potential today will define the future of tomorrow.” — Brian Lambert, PhD, author of The AI Lead",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "book",
+      "heading": "Get The AI Lead",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "book-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "book-body-text",
+              "text": "Unlock the blueprint to digital dominance—get The AI Lead and transform data into action, agility, and success.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/12/mockup-of-a-hard-cover-book-on-a-table-with-gadgets-3407-el1-768x513.png",
+        "alt": "The AI Lead book by Dr. Brian Lambert"
+      },
+      "imageSide": "right",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get The AI Lead",
+        "href": "https://www.drbrianlambert.com/ai-lead"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "experience",
+      "heading": "Experience matters",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "experience-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "experience-body-text",
+              "text": "Leverage the expertise of industry leaders to navigate your AI journey with confidence and success.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Let’s talk",
+        "href": "/contact"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "team",
+      "heading": "Our team",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "brad",
+          "title": "Brad Southwell",
+          "description": "AI Practice Leader",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/11/Brad-Southwell-e1734731740169.jpeg",
+            "alt": "Brad Southwell"
+          },
+          "imageStyle": "portrait"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "erich",
+          "title": "Erich Starrett",
+          "description": "AI Enablement Orchestrator",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/10/Erich-Starrett-1024x1024.png",
+            "alt": "Erich Starrett"
+          },
+          "imageStyle": "portrait"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "allan",
+          "title": "Allan Mills",
+          "description": "Agile Operations Consultant",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/10/Allan-Mills2.png",
+            "alt": "Allan Mills"
+          },
+          "imageStyle": "portrait"
+        }
+      ]
+    }
+  ]
+}

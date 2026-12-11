@@ -1,0 +1,85 @@
+{
+  "_id": "drafts.wordpress.page.8362",
+  "_type": "marketingPage",
+  "title": "Calendar",
+  "path": "/calendar",
+  "sourceUrl": "https://digitalcommand.co/calendar/",
+  "seo": {
+    "_type": "seo",
+    "description": "Find upcoming Digital Command events and opportunities to learn about digital skills and transformation.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Calendar",
+      "introduction": "Discover actionable strategies, expert insights, and practical tools to thrive in the digital economy.",
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "events",
+      "heading": "Calendar of Upcoming Events",
+      "body": [
+        {
+          "_type": "calendarEmbed",
+          "_key": "events-calendar",
+          "title": "Digital Command calendar",
+          "calendarId": "2q0mKLw0ljuYqvxBPcdS"
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "resources",
+      "heading": "Explore more resources",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "webinars",
+          "title": "Attend Upcoming Webinars!",
+          "description": "Master Change, Lead with Command: Your Path to Digital Fluency Starts Here.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "View webinars",
+            "href": "/webinars"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "show",
+          "title": "Watch The Brian Lambert Show!",
+          "description": "Uncover insights from industry leaders and game-changers. Watch episodes on how to overcome digital hurdles and accelerate transformation.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Watch the show",
+            "href": "https://www.brianlambert.live"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "youtube",
+          "title": "Follow the YouTube Channel!",
+          "description": "Explore a library of expert-led discussions, thought leadership, and real-world case studies designed to empower your digital journey.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Visit the channel",
+            "href": "https://www.youtube.com/@DrBrianLambert"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "book",
+          "title": "Get the Book!",
+          "description": "Navigate the complexities of digital transformation with actionable insights and proven strategies. Equip yourself with the tools to lead in the AI-driven economy.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Get the book",
+            "href": "https://www.drbrianlambert.com/ai-lead"
+          }
+        }
+      ]
+    }
+  ]
+}

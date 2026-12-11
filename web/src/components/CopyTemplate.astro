@@ -1,0 +1,41 @@
+---
+interface Props { heading: string; introduction?: string | null; template: string; buttonLabel?: string | null; sectionId?: string }
+const { heading, introduction, template, buttonLabel = 'Copy text', sectionId } = Astro.props
+if (!template?.trim()) throw new Error('Copyable text requires a nonempty template.')
+---
+<section id={sectionId} class="copy-section">
+  <div class="copy-inner">
+    <h2>{heading}</h2>
+    {introduction && <p>{introduction}</p>}
+    <div class="copy-template" tabindex="0" aria-label={heading}>{template}</div>
+    <button type="button" class="copy-action">{buttonLabel || 'Copy text'}</button>
+    <p class="copy-status" role="status" aria-live="polite"></p>
+  </div>
+</section>
+<script>
+  document.querySelectorAll<HTMLElement>('.copy-section').forEach(section => {
+    const button = section.querySelector<HTMLButtonElement>('.copy-action')
+    const text = section.querySelector<HTMLElement>('.copy-template')
+    const status = section.querySelector<HTMLElement>('.copy-status')
+    button?.addEventListener('click', async () => {
+      if (!text || !status) return
+      try {
+        if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable')
+        await navigator.clipboard.writeText(text.textContent?.trim() || '')
+        status.textContent = 'Text copied.'
+      } catch {
+        status.textContent = 'Copy unavailable. Select and copy the text above.'
+      }
+    })
+  })
+</script>
+<style>
+  .copy-section { padding: clamp(3rem, 7vw, 6rem) 1.25rem; background: #f4eff8; color: #160040; }
+  .copy-inner { max-width: 72rem; margin-inline: auto; }
+  h2 { margin: 0 0 1.25rem; font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.12; }
+  .copy-inner > p { white-space: pre-line; }
+  .copy-template { max-width: 54rem; margin: 1.5rem 0; padding: 1.5rem; background: #fff; border-left: 4px solid #79018c; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .copy-action { padding: .85rem 1.35rem; color: #fff; background: #79018c; border: 0; border-radius: .25rem; font-weight: 700; cursor: pointer; }
+  .copy-action:focus-visible, .copy-template:focus-visible { outline: 3px solid #79018c; outline-offset: 3px; }
+  .copy-status:empty { display: none; }
+</style>

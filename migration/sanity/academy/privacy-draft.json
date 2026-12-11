@@ -1,0 +1,1166 @@
+{
+  "_id": "drafts.academy.privacy",
+  "_type": "marketingPage",
+  "title": "Privacy policy",
+  "path": "/academy/privacy",
+  "sourceUrl": "https://learn.digitalcommand.co/privacy",
+  "seo": {
+    "_type": "seo",
+    "description": "Read the Digital Command Academy privacy policy.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Privacy policy",
+      "tone": "light",
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "policy",
+      "heading": "Privacy policy",
+      "body": [
+        {
+          "_key": "189d805b9be5",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "This Policy applies as between you, the User of this Web Site and ",
+              "_key": "8a5c8c62b0b6"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "fad58944842f"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " the owner and provider of this Web Site. This Policy applies to our use of any and all Data collected by us in relation to your use of the Web Site and any Services or Systems therein.",
+              "_key": "e794fd9294cc"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "fbbef642dc51",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "1. Definitions and Interpretation",
+              "_key": "30c20feaa480"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "7e608e22d4f9",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "In this Policy the following terms shall have the following meanings: \"Account\": means collectively the personal information, Payment Information and credentials used by Users to access Material and / or any communications System on the Web Site; \"Content\": means any text, graphics, images, audio, video, software, data compilations and any other form of information capable of being stored in a computer that appears on or forms part of this Web Site; \"Cookie\": means a small text file placed on your computer by ",
+              "_key": "f9b59c24c62b"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "dfd1c51784b4"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Ltd when you visit certain parts of this Web Site. This allows us to identify recurring visitors and to analyse their browsing habits within the Web Site. \"Data\": means collectively all information that you submit to the Web Site. This includes, but is not limited to, Account details and information submitted using any of our Services or Systems; \"",
+              "_key": "98e382ec3838"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "2b9efbf18899"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "\": means ",
+              "_key": "59327fc01bfb"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "3889a29fae1b"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ", ADDRESS; \"Service\": means collectively any online facilities, tools, services or information that ",
+              "_key": "5bcd22de736a"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "33d5ea6c380f"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " makes available through the Web Site either now or in the future; \"System\": means any online communications infrastructure that ",
+              "_key": "905d2bb65eeb"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "136334568b12"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " makes available through the Web Site either now or in the future. This includes, but is not limited to, web-based email, message boards, live chat facilities and email links; \"User\" / \"Users\": means any third party that accesses the Web Site and is not employed by ",
+              "_key": "e43631e87a20"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "455b3535ca7e"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " and acting in the course of their employment; and \"Website\": means the website that you are currently using (",
+              "_key": "dcca5d48c025"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "learn.digitalcommand.co",
+              "_key": "541e28fa9d14"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ") and any sub-domains of this site (e.g. ",
+              "_key": "4c4479d4ad61"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "subdomain.yourschool.com",
+              "_key": "39bb894e5122"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ") unless expressly excluded by their own terms and conditions.",
+              "_key": "11c0c2870213"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "006c582ad8b6",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "2. Data Collected",
+              "_key": "b8d051ab69a5"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "2002239431d2",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Without limitation, any of the following Data may be collected:",
+              "_key": "df9bf3d0971e"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "a4df71fec1a4",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "2.1",
+              "_key": "c5e8b663d179"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " name;",
+              "_key": "154b8e7dd0d4"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "970053014f25",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "2.2",
+              "_key": "519d97e5a610"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " date of birth;",
+              "_key": "9501e0a4e270"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "cb50ae620d18",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "2.3",
+              "_key": "75542297005e"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " job title & profession;",
+              "_key": "512ac5ff0780"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "0ec90c30f02d",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "2.4",
+              "_key": "5cda9baa9854"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " contact information such as email addresses and telephone numbers;",
+              "_key": "e7653ea60df8"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "7341dec0d411",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "2.5",
+              "_key": "c51b0d42855f"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " demographic information such as post code, preferences and interests;",
+              "_key": "ab9b0e4867df"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "fbfea0c000bc",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "2.6",
+              "_key": "7962c12949b3"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " financial information such as credit / debit card numbers;",
+              "_key": "58e9ad7f78e3"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "7453129238a4",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "2.7",
+              "_key": "950d9da8b3f5"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " IP address (automatically collected);",
+              "_key": "1cd94f01e5de"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "1bb106f068a1",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "2.8",
+              "_key": "69f14450585a"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " web browser type and version (automatically collected);",
+              "_key": "6e7ba5ae298f"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "ca447481b8a3",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "2.9",
+              "_key": "502d1110da87"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " operating system (automatically collected);",
+              "_key": "0f2f6ac0eb7c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "6018e5bf81f3",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "2.10",
+              "_key": "719d44d934ea"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " a list of URLS starting with a referring site, your activity on this Web Site, and the site you exit to (automatically collected); and",
+              "_key": "d675b214b11d"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "e919d5bd5f8d",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "2.11",
+              "_key": "8ab60a1b2064"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Cookie information (see Clause 10 below).",
+              "_key": "3e82142fa751"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "22bce77f1cfe",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "3. Our Use of Data",
+              "_key": "8fda7ea6d607"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "4fab64173eb9",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.1",
+              "_key": "2bf64436244b"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Any personal Data you submit will be retained by ",
+              "_key": "19ed020e102a"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "17a6aa39eef1"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " for as long as you use the Services and Systems provided on the Web Site. Data that you may submit through any communications System that we may provide may be retained for a longer period of up to one year.",
+              "_key": "a8780136bbed"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "b526f3156d01",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.2",
+              "_key": "a6b11c4c0af7"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Unless we are obliged or permitted by law to do so, and subject to Clause 4, your Data will not be disclosed to third parties. This includes our affiliates and / or other companies within our group.",
+              "_key": "6497b854f48a"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "4c590463f0d3",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.3",
+              "_key": "569901847e08"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " All personal Data is stored securely in accordance with the principles of the Data Protection Act 1998. For more details on security, see Clause 9 below.",
+              "_key": "7101fc9b633c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "86a29156acab",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.4",
+              "_key": "8f61b548b23a"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Any or all of the above Data may be required by us from time to time in order to provide you with the best possible service and experience when using our Web Site. Specifically, Data may be used by us for the following reasons:",
+              "_key": "9c316f9cad35"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "44253132c90f",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.4.1",
+              "_key": "59d3fb4895cc"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " internal record keeping;",
+              "_key": "ec2d570edc66"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "e25b23a97922",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.4.2",
+              "_key": "7c17081cec58"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " improvement of our products / services;",
+              "_key": "275b32784e1e"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "4dc5e986d38d",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.4.3",
+              "_key": "9915c10b7f34"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " transmission by email of promotional materials that may be of interest to you;",
+              "_key": "d6f7a75fb8d1"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "662bed3c4d71",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.4.4",
+              "_key": "a984b996fd59"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " contact for market research purposes which may be done using email, telephone, fax or mail. Such information may be used to customise or update the Web Site.",
+              "_key": "0e2afc6f5a13"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "1ba20ed091da",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "4. Third Party Web Sites and Services",
+              "_key": "a9b33337149c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "62051aed652c",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "b1a8f9db68e9"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " may, from time to time, employ the services of other parties for dealing with matters that may include, but are not limited to, payment handling, delivery of purchased items, search engine facilities, advertising and marketing. The providers of such services do not have access to certain personal Data provided by Users of this Web Site. Any Data used by such parties is used only to the extent required by them to perform the services that ",
+              "_key": "d445f222032e"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "a2e0e2902d24"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " requests. Any use for other purposes is strictly prohibited. Furthermore, any Data that is processed by third parties must be processed within the terms of this Policy and in accordance with the Data Protection Act 1998.",
+              "_key": "e67f8a838eca"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "efb41b125aec",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "5. Changes of Business Ownership and Control",
+              "_key": "6df348182c61"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "52fcbe610ef1",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "5.1",
+              "_key": "33c645cb48bc"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " ",
+              "_key": "dced4ea5161a"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "e619e6a3c645"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " may, from time to time, expand or reduce its business and this may involve the sale of certain divisions or the transfer of control of certain divisions to other parties. Data provided by Users will, where it is relevant to any division so transferred, be transferred along with that division and the new owner or newly controlling party will, under the terms of this Policy, be permitted to use the Data for the purposes for which it was supplied by you.",
+              "_key": "9676de5d5cac"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "6af8818c8b6e",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "5.2",
+              "_key": "ccae5d02b1ff"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " In the event that any Data submitted by Users will be transferred in such a manner, you will be contacted in advance and informed of the changes. When contacted you will be given the choice to have your Data deleted or withheld from the new owner or controller.",
+              "_key": "68b2f961b45c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "32352146cd99",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "6. Controlling Access to your Data",
+              "_key": "829f018cfa69"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "ef335c9e6875",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "6.1",
+              "_key": "188b6c966100"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Wherever you are required to submit Data, you will be given options to restrict our use of that Data. This may include the following:",
+              "_key": "2c7bc87f6f25"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "31c3a0b1f6de",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "6.1.1",
+              "_key": "c446f0372fc6"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " use of Data for direct marketing purposes; and",
+              "_key": "f995c142a8f3"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "c575792b4af8",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "6.1.2",
+              "_key": "cc18a52853c8"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " sharing Data with third parties.",
+              "_key": "7d020573a130"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "1cfc8f0d3f4a",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "7. Your Right to Withhold Information",
+              "_key": "fd50a5ff1a1d"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "91445693b9f5",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "7.1",
+              "_key": "aee00600943f"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " You may access certain areas of the Web Site without providing any Data at all. However, to use all Services and Systems available on the Web Site you may be required to submit Account information or other Data.",
+              "_key": "d98f5679489f"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "34cacb40ba54",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "7.2",
+              "_key": "1c4d9ba78e01"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " You may restrict your internet browser’s use of Cookies. For more information see Clause 10 below.",
+              "_key": "3919456775f0"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "109c79b0ede8",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "8. Accessing your own Data",
+              "_key": "614fb725f4b9"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "1c5dafd4d916",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "8.1",
+              "_key": "60b3866d28c4"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " You may access your Account at any time to view or amend the Data. You may need to modify or update your Data if your circumstances change. Additional Data as to your marketing preferences may also be stored and you may change this at any time.",
+              "_key": "5536eb185742"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "a0bebd0e3448",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "8.2",
+              "_key": "925f5b96bdc9"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " You have the right to ask for a copy of your personal Data on payment of a small fee.",
+              "_key": "923be9f0189d"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "046ecd1dbdc4",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "9. Security",
+              "_key": "fe49ba13cbf4"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "b1980fbf2c9e",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Data security is of great importance to ",
+              "_key": "e95736c3fe6e"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "577e5c7aab94"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " and to protect your Data we have put in place suitable physical, electronic and managerial procedures to safeguard and secure Data collected online.",
+              "_key": "facda2f4a5a6"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "ebeb04f74164",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "10. Changes to this Policy",
+              "_key": "cda5bda11b92"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "420577648701",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Digital Command",
+              "_key": "c0e6336a4bc3"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " reserves the right to change this Privacy Policy as we may deem necessary from time to time or as may be required by law. Any changes will be immediately posted on the Web Site and you are deemed to have accepted the terms of the Policy on your first use of the Web Site following the alterations.",
+              "_key": "e58192e95c58"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "3c53a65b5bd9",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "11. Contacting Us",
+              "_key": "ab528d60763e"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "cf45bc530c26",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "If there are any questions regarding this privacy policy you may contact us at ",
+              "_key": "eadb7d739990"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "86c77102980f",
+                "strong"
+              ],
+              "text": "info@digitalcommand.co",
+              "_key": "3bc76fc4e2d6"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "86c77102980f",
+              "_type": "link",
+              "href": "mailto:info@digitalcommand.co"
+            }
+          ],
+          "_type": "block",
+          "style": "normal"
+        }
+      ],
+      "tone": "light"
+    }
+  ]
+}

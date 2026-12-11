@@ -9,6 +9,9 @@ export function contentLink(value: string | null | undefined): string | null {
     const url = new URL(href.startsWith('//') ? `https:${href}` : href)
     if (!['http:', 'https:'].includes(url.protocol)) return null
     const hostname = url.hostname.toLowerCase().replace(/^www\./, '')
+    // These imported destinations have working HTTPS endpoints. Keep the
+    // original path, query, and fragment while avoiding insecure navigation.
+    if (url.protocol === 'http:' && ['pinterest.com', 'drbrianlambert.com', 'openai.com', 'developers.google.com', 'elastic.co'].includes(hostname)) url.protocol = 'https:'
     if (hostname === 'whitehouse.gov' && url.pathname === '/wp-content/uploads/2024/03/ERP-2024-CHAPTER-7.pdf') return `https://bidenwhitehouse.archives.gov${url.pathname}${url.search}${url.hash}`
     if (hostname === 'drbrianlambert.com' && url.pathname.replace(/\/$/, '') === '/business-elasticity-through-data-driven-strategies-and-ai') return 'https://www.linkedin.com/pulse/business-elasticity-through-data-driven-strategies-ai-brian-lambert-oos9e'
     if (hostname === 'drbrianlambert.com' && url.pathname.replace(/\/$/, '') === '/ai-age-shifting-minds-work-and-strategy') return null

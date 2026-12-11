@@ -11,24 +11,29 @@
   },
   "sections": [
     {
+      "_type": "heroSection",
+      "_key": "guide-hero",
+      "eyebrow": "Free guide",
+      "heading": "The Beginner’s Guide to AI Tools",
+      "introduction": "Unlock the potential of Artificial Intelligence and become future-ready with essential insights into AI tools and strategies.",
+      "tone": "light",
+      "size": "large",
+      "illustration": {
+        "_type": "figure",
+        "sourceUrl": "https://lwfiles.mycourse.app/66231412e57161e45bb2d66a-public/c7241b489548d704e8c48ebfb4b71d30.png",
+        "alt": "Cover of The Beginner’s Guide to AI Tools"
+      },
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get your free guide",
+        "href": "https://learn.digitalcommand.co/beginner-ai"
+      }
+    },
+    {
       "_type": "contentSection",
       "_key": "intro",
       "heading": "Why this guide matters",
       "body": [
-        {
-          "_type": "block",
-          "_key": "intro-0",
-          "style": "normal",
-          "markDefs": [],
-          "children": [
-            {
-              "_type": "span",
-              "_key": "intro-0-text",
-              "text": "Unlock the potential of Artificial Intelligence and become future-ready with essential insights into AI tools and strategies.",
-              "marks": []
-            }
-          ]
-        },
         {
           "_type": "block",
           "_key": "intro-1",
@@ -44,18 +49,7 @@
           ]
         }
       ],
-      "tone": "light",
-      "image": {
-        "_type": "figure",
-        "sourceUrl": "https://lwfiles.mycourse.app/66231412e57161e45bb2d66a-public/c7241b489548d704e8c48ebfb4b71d30.png",
-        "alt": "Cover of The Beginner’s Guide to AI Tools"
-      },
-      "imageSide": "right",
-      "link": {
-        "_type": "sectionLink",
-        "label": "Get your free guide",
-        "href": "https://learn.digitalcommand.co/beginner-ai"
-      }
+      "tone": "light"
     },
     {
       "_type": "featureSection",
@@ -92,7 +86,7 @@
     {
       "_type": "contentSection",
       "_key": "cta",
-      "heading": "Get your free guide",
+      "heading": "Don't miss out on this comprehensive guide - download your copy today!",
       "body": [
         {
           "_type": "block",

@@ -20,6 +20,7 @@ function linkAttrs(item: NavItem): { target?: '_blank'; rel?: 'noopener noreferr
 }
 ---
 
+<a class="dc-skip-link" href="#dc-main-content">Skip to main content</a>
 <header class:list={['site-header', { 'site-header--overlay': overlay }]}>
   <div class="site-header-bar">
     <a class="site-logo" href="/">
@@ -83,6 +84,7 @@ function linkAttrs(item: NavItem): { target?: '_blank'; rel?: 'noopener noreferr
   const navToggle = header?.querySelector<HTMLButtonElement>('.nav-toggle')
   const navigation = header?.querySelector<HTMLElement>('#primary-navigation')
   const desktop = window.matchMedia('(min-width: 1025px)')
+  const hover = window.matchMedia('(hover: hover)')
 
   const setOpen = (parent: HTMLElement, open: boolean) => {
     parent.classList.toggle('is-open', open)
@@ -98,6 +100,7 @@ function linkAttrs(item: NavItem): { target?: '_blank'; rel?: 'noopener noreferr
     navToggle?.setAttribute('aria-expanded', 'false')
     navigation?.classList.remove('is-open')
     closeSubmenus()
+    header?.querySelectorAll<HTMLElement>('.nav-parent.is-dismissed').forEach(parent => parent.classList.remove('is-dismissed'))
   }
 
   navToggle?.addEventListener('click', () => {
@@ -128,6 +131,18 @@ function linkAttrs(item: NavItem): { target?: '_blank'; rel?: 'noopener noreferr
     if (event.target instanceof Node && !header?.contains(event.target)) closeNavigation()
   })
 
+  header?.addEventListener('focusout', (event) => {
+    header.querySelectorAll<HTMLElement>('.nav-parent.is-dismissed').forEach(parent => {
+      if (!(event.relatedTarget instanceof Node) || !parent.contains(event.relatedTarget)) parent.classList.remove('is-dismissed')
+    })
+  })
+
+  header?.addEventListener('pointerover', (event) => {
+    if (event.pointerType !== 'mouse' || !(event.target instanceof Element)) return
+    const parent = event.target.closest<HTMLElement>('.nav-parent')
+    if (parent && (!(event.relatedTarget instanceof Node) || !parent.contains(event.relatedTarget))) parent.classList.remove('is-dismissed')
+  })
+
   document.addEventListener('keydown', (event) => {
     if (event.key !== 'Escape' || !header?.contains(document.activeElement)) return
     const parent = (document.activeElement as HTMLElement | null)?.closest<HTMLElement>('.nav-parent.is-open')
@@ -137,6 +152,17 @@ function linkAttrs(item: NavItem): { target?: '_blank'; rel?: 'noopener noreferr
       toggle.focus()
       return
     }
+    if (desktop.matches && hover.matches) {
+      let focusedParent = (document.activeElement as HTMLElement | null)?.closest<HTMLElement>('.nav-parent')
+      while (focusedParent?.classList.contains('is-dismissed')) focusedParent = focusedParent.parentElement?.closest<HTMLElement>('.nav-parent') || null
+      const link = focusedParent?.querySelector<HTMLAnchorElement>(':scope > .nav-row > a')
+      if (focusedParent && link) {
+        focusedParent.classList.add('is-dismissed')
+        link.focus()
+        event.preventDefault()
+        return
+      }
+    }
     if (navToggle?.getAttribute('aria-expanded') === 'true') {
       closeNavigation()
       navToggle.focus()
@@ -144,4 +170,5 @@ function linkAttrs(item: NavItem): { target?: '_blank'; rel?: 'noopener noreferr
   })
 
   desktop.addEventListener('change', closeNavigation)
+  hover.addEventListener('change', closeNavigation)
 </script>

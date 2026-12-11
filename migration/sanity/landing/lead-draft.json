@@ -1,0 +1,149 @@
+{
+  "_id": "drafts.wordpress.page.8781",
+  "_type": "marketingPage",
+  "title": "Lead the Change",
+  "path": "/lead",
+  "sourceUrl": "https://digitalcommand.co/lead/",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore steps and resources for leading digital transformation.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Empower Your Teams and Transform Your Organization.",
+      "eyebrow": "Lead the Change",
+      "introduction": "Become a champion of digital transformation with the skills and confidence to guide others.",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/bg3-1024x584.jpg",
+        "alt": ""
+      },
+      "size": "large"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "journey",
+      "heading": "Your Lead Journey",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "journey-copy",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "journey-text",
+              "marks": [],
+              "text": "Welcome to your Lead Journey. This is your central hub for mastering leadership in the digital age."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "steps",
+      "heading": "Your Steps to Leading Digital Transformation",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "step-1",
+          "title": "Step 1",
+          "description": "Build foundational knowledge in AI and digital tools."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "step-2",
+          "title": "Step 2",
+          "description": "Enroll in leadership-focused pathways."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "step-3",
+          "title": "Step 3",
+          "description": "Develop a digital transformation strategy."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "article",
+      "heading": "7 Best Career Opportunities for Purple Collar Workers: Master Digital Skills",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/grady.jpg",
+        "alt": "grady"
+      },
+      "link": {
+        "_type": "sectionLink",
+        "label": "Learn more",
+        "href": "/7-best-opportunities-workers-digital-skills/"
+      }
+    },
+    {
+      "_type": "imageGallerySection",
+      "_key": "resources",
+      "heading": "Digital leadership in practice",
+      "images": [
+        {
+          "_type": "figure",
+          "_key": "resource-1",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/ld-1.jpg",
+          "alt": ""
+        },
+        {
+          "_type": "figure",
+          "_key": "resource-2",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/Driving-digital-first-initiatives.jpg",
+          "alt": ""
+        },
+        {
+          "_type": "figure",
+          "_key": "resource-3",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/Building-team-digital-fluency.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "book",
+      "heading": "The Ai Lead",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/54bd46f1-12a5-4eaa-bad6-48d01357a5c7.jpg",
+        "alt": ""
+      },
+      "link": {
+        "_type": "sectionLink",
+        "label": "The AI Lead",
+        "href": "https://drbrianlambert.com/ai-lead/"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "next",
+      "heading": "Lead the Change Starting Today.",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "next-copy",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "next-copy-text",
+              "marks": [],
+              "text": "Enroll Today to Become a Champion of Digital Transformation!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

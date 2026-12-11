@@ -1,0 +1,1299 @@
+{
+  "_id": "drafts.preview.fellowship",
+  "_type": "marketingPage",
+  "title": "AI Leadership Program",
+  "path": "/fellowship",
+  "sourceUrl": "https://digitalcommand.co/fellowship",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore the Digital First World Fellowship and its cohort-based AI and digital leadership program.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "source-hero",
+      "heading": "AI Leadership Program",
+      "introduction": "Building digital command — especially in a world where technology and digital workflows dominate—requires a holistic approach that encompasses mental, emotional, professional, and social dimensions.",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/AI-Treveller-e1715908245698.webp",
+        "alt": ""
+      },
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "intro",
+      "heading": "The Digital First World Fellowship",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "intro-1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "intro-1-text",
+              "text": "Are you ready to master the skills and strategies that are accelerating AI, Data, and Digital transformation? The Digital First World Fellowship is our AI Leadership program for ambitious professionals from around the globe to join our cohort-based, immersive learning experience.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "intro-2",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "intro-2-text",
+              "text": "We’re seeking motivated individuals who aspire to elevate their expertise in digital strategy, leadership, and innovation, preparing for impactful roles in the evolving digital economy. Whether you’re preparing for your next leadership role or seeking to reimagine your current one, this fellowship offers tools, insights, and connections for a digitally driven world.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "intro-3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "intro-3-text",
+              "text": "Audience: Aspiring and current leaders, high-potential employees, and purple-collar innovators. Focus: Advanced leadership skills in AI, data strategy, and digital transformation frameworks. Outcomes: Participants emerge as Digital Orchestrators, capable of guiding teams and organizations through complex digital transformations.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "View fellowship course",
+        "href": "https://learn.digitalcommand.co/course/digital-world-fellowship"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "audience",
+      "heading": "Who the fellowship welcomes",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "business",
+          "title": "Business strategy and operations",
+          "description": "Drive organizational transformation."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "product",
+          "title": "Product and project management",
+          "description": "Lead digital innovation and execution."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "marketing",
+          "title": "Marketing and communications",
+          "description": "Harness technology to connect and engage."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "technology",
+          "title": "Technology and IT",
+          "description": "Build and scale cutting-edge solutions."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "finance",
+          "title": "Finance",
+          "description": "Optimize processes through data and digital insights."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "operations",
+          "title": "Operations",
+          "description": "Streamline systems for a tech-powered future."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "video",
+      "heading": "The AI Divide: Shaping the Future Together",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "video-embed",
+          "title": "The AI Divide: Shaping the Future Together",
+          "url": "https://www.youtube.com/watch?v=EqO9tM6ygm4"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "teams",
+      "heading": "Empower your teams for digital success",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "teams-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "teams-0-text",
+              "text": "Organizations embarking on or advancing significant digital transformation efforts need skilled, adaptable teams to lead the charge. The One Digital World Fellowship equips professionals with the expertise to drive innovation, streamline operations, and thrive in a tech-first world.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "teams-1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "teams-1-text",
+              "text": "Previous fellows represent a broad range of industries, including financial services, information technology, media and entertainment, consumer goods and retail, healthcare and pharmaceuticals, food and agriculture, and energy and utilities.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "teams-join-source",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "teams-join-source-text",
+              "marks": [],
+              "text": "Join the growing network of organizations transforming their workforces for the Digital and AI Economy with the One Digital World Fellowship."
+            }
+          ]
+        }
+      ],
+      "tone": "light"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "industries",
+      "heading": "Industries represented by previous fellows",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "finance",
+          "title": "Financial services",
+          "description": "Harnessing data and AI to enhance customer experiences."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "technology",
+          "title": "Information technology",
+          "description": "Building scalable, future-ready digital solutions."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "media",
+          "title": "Media and entertainment",
+          "description": "Innovating content delivery and audience engagement."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "retail",
+          "title": "Consumer goods and retail",
+          "description": "Optimizing supply chains and personalization at scale."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "healthcare",
+          "title": "Healthcare and pharmaceuticals",
+          "description": "Leveraging technology to improve patient outcomes and research."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "agriculture",
+          "title": "Food and agriculture",
+          "description": "Driving sustainable, tech-enabled practices."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "energy",
+          "title": "Energy and utilities",
+          "description": "Innovating for efficiency and renewable energy initiatives."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "schedule",
+      "heading": "Scheduling and what to expect",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "schedule-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "schedule-0-text",
+              "text": "The source describes a 3–4 hour weekly commitment. A typical week includes e-learning curriculum modules, live cohort sessions, recorded expert talks, community collaboration, and Ask Me Anything office hours. All sessions are recorded for flexibility.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "schedule-1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "schedule-1-text",
+              "text": "The published source listed Cohort 1 from January 20 through April 7, 2025, including a February 24–28 break, with virtual graduation on April 11. It listed Cohort 2 as starting May 5, 2025. Visit the fellowship course page for current scheduling and enrollment information.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft",
+      "link": {
+        "_type": "sectionLink",
+        "label": "View fellowship course",
+        "href": "https://learn.digitalcommand.co/course/digital-world-fellowship"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "weekly",
+      "heading": "A typical week",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "self",
+          "title": "E-learning curriculum modules",
+          "description": "Self-paced learning to build foundational and advanced digital skills."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "cohort",
+          "title": "Live cohort sessions",
+          "description": "Collaborative sessions to discuss insights, solve challenges, and share experiences."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "talks",
+          "title": "Recorded expert talks",
+          "description": "Access to thought leadership and industry expertise at your convenience."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "community",
+          "title": "Community collaboration",
+          "description": "Engage with peers in forums, group projects, and shared learning activities."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "ama",
+          "title": "Ask Me Anything office hours",
+          "description": "Direct access to experts and mentors for personalized guidance."
+        }
+      ],
+      "introduction": "A typical week for our Digital Fellows includes diverse interactions such as e-learning curriculum modules, live cohort sessions, recorded expert talks, community collaboration, and Ask Me Anything (AMA) office hours."
+    },
+    {
+      "_type": "faqSection",
+      "_key": "curriculum",
+      "heading": "Cohort curriculum by week",
+      "questions": [
+        {
+          "_type": "faqItem",
+          "_key": "week-1",
+          "question": "1. Digital Leadership Foundations",
+          "answer": [
+            {
+              "_key": "b6ad1ddb82d9",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Assess DroneCo’s digital maturity and identify gaps to drive transformation.",
+                  "_key": "99bff989cb24"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "016ecd40b8d7",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Activities:",
+                  "_key": "62d83fe24a39"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "3a5fd053b005",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Analyze inefficiencies for AI assistant integration.",
+                  "_key": "0d8061efe469"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            },
+            {
+              "_key": "aefe713cf737",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Create a maturity advancement strategy.",
+                  "_key": "48b881928f04"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "week-2",
+          "question": "2. AI Foundations and Platform Selection",
+          "answer": [
+            {
+              "_key": "ba6d9e9e9370",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Assess DroneCo’s digital maturity and identify gaps to drive transformation.",
+                  "_key": "b6383af1f44c"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "aed08fb84eae",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Activities:",
+                  "_key": "4c03460cf53a"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "b7826a84d11d",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Analyze inefficiencies for AI assistant integration.",
+                  "_key": "3b64d390fd55"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            },
+            {
+              "_key": "e659a3d96f5e",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Create a maturity advancement strategy.",
+                  "_key": "ae4ec6d240a6"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "week-3",
+          "question": "3: Mastering Data-Driven Decision-Making",
+          "answer": [
+            {
+              "_key": "d3c1535fce74",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Strengthen AI literacy and evaluate tools to design DroneCo’s AI assistant.",
+                  "_key": "2110b7ce83be"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "9a19f5a6ac41",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Activities:",
+                  "_key": "3fdb49b31a51"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "0598b00c7edc",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Identify AI platforms and tools.",
+                  "_key": "3d3c98ed657b"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            },
+            {
+              "_key": "67672a7bdb22",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Begin designing the assistant’s core functionality.",
+                  "_key": "bff45dffe1fb"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "week-4",
+          "question": "4: Digital Transformation Frameworks",
+          "answer": [
+            {
+              "_key": "a2aa5efe1df2",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Create a vision and roadmap for integrating AI across DroneCo’s operations.",
+                  "_key": "023690cc8c88"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "ba2d34bef1e9",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Activities:",
+                  "_key": "0b6fabfddc24"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "ef85e5e74868",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Identify high-value AI assistant use cases.",
+                  "_key": "c16e2118cbca"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            },
+            {
+              "_key": "1a871fd0e8c9",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Align development with DroneCo’s goals.",
+                  "_key": "aaf5786ac9e3"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "week-5",
+          "question": "5: AI Leadership and Integration",
+          "answer": [
+            {
+              "_key": "c7b1394a41e6",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Prepare high-quality datasets and establish governance for the AI assistant.",
+                  "_key": "2f88caa93481"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "abaa978024bd",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Activities:",
+                  "_key": "16825ff19427"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "0f8c1939abe8",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Refine datasets for AI integration.",
+                  "_key": "5945721ba037"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            },
+            {
+              "_key": "760a1544601f",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Develop ethical and security protocols.",
+                  "_key": "0ceaaddbf920"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "week-6",
+          "question": "6: Innovation and Strategic Thinking",
+          "answer": [
+            {
+              "_key": "35dc31f47d0b",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Learn from industry leaders and design a pilot program to deploy DroneCo’s AI assistant.",
+                  "_key": "6093f5cb21c9"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "842ea3772c08",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Activities:",
+                  "_key": "69257a1940a7"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "99e07f1e5dba",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Guest speaker presentations and live Q&A.",
+                  "_key": "ba16bd44cd31"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            },
+            {
+              "_key": "5c5930dffcd3",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "How do we test the AI assistant and gather feedback?",
+                  "_key": "56d8535e2ba3"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            },
+            {
+              "_key": "7c0b95708bda",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "How do we define success metrics and mitigate risks?",
+                  "_key": "96d44a282ccb"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            },
+            {
+              "_key": "7178d8ed5feb",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Reflect on key insights and strategies.",
+                  "_key": "798744316a3a"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "week-7",
+          "question": "7: Driving Digital Culture and Collaboration",
+          "answer": [
+            {
+              "_key": "4f8e47f67ab0",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Develop a structured plan for integrating the AI assistant into DroneCo’s team dynamics, including strategies for breaking silos, enhancing communication, and fostering long-term collaboration.",
+                  "_key": "f18baec2e900"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "099a03063be6",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Activities:",
+                  "_key": "2e9dc92b7659"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "2e8d593df733",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Simulate cross-departmental collaboration with your AI assistant",
+                  "_key": "415060f7082c"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            },
+            {
+              "_key": "02035c2ef940",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Develop a plan to integrate the assistant into team dynamics.",
+                  "_key": "8a68f741c8f2"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "week-8",
+          "question": "8: Measuring Impact and Continuous Improvement",
+          "answer": [
+            {
+              "_key": "f6a52f317e29",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Incorporate the AI assistant to create tailored learning plans, promote continuous upskilling, and align team development with DroneCo’s goals.",
+                  "_key": "e9c21093ceae"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "d74f7969fbba",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Activities:",
+                  "_key": "6eaebe238065"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "dd4d3448f133",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Create tailored learning plans with the AI assistant.",
+                  "_key": "b480b9d6441a"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            },
+            {
+              "_key": "fe4fdaa6c9e7",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Develop a talent roadmap for skill growth.",
+                  "_key": "02af75d56005"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            }
+          ]
+        },
+        {
+          "_type": "faqItem",
+          "_key": "week-9",
+          "question": "9: Capstone and Leadership Showcase",
+          "answer": [
+            {
+              "_key": "8047961c3ab1",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Develop a tracking dashboard and a comprehensive scalability plan for DroneCo’s AI assistant, detailing how it will drive long-term value and success across the organization.",
+                  "_key": "a255feb6c4f9"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "1ab8b4dc4568",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Activities:",
+                  "_key": "3a64fa58047b"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal"
+            },
+            {
+              "_key": "18885795fd0d",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Build dashboards to track AI performance.",
+                  "_key": "fbd3832d60ca"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            },
+            {
+              "_key": "fd0ee69a9dbb",
+              "children": [
+                {
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Create a plan to scale the assistant organization-wide.",
+                  "_key": "067624fcb6bf"
+                }
+              ],
+              "markDefs": [],
+              "_type": "block",
+              "style": "normal",
+              "level": 1,
+              "listItem": "number"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "book",
+      "heading": "The AI Lead",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "book-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "book-0-text",
+              "text": "At the core of the Digital Fellowship Program lies The AI Lead, a transformative guide designed to empower leaders in the AI age. This book serves as the foundational framework for the program, offering participants the strategic insights and actionable tools they need to navigate the complexities of digital transformation.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "book-1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "book-1-text",
+              "text": "The AI Lead bridges the gap between strategy and execution, equipping leaders with the knowledge to harness AI and data for measurable impact. It emphasizes mastering the four forces of transformation—Lift, Thrust, Weight, and Drag—while addressing common barriers like data drag and organizational silos.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "book-inspiration",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "book-inspiration-text",
+              "text": "Inspiration: Discover how to transform challenges into opportunities through data-driven decision-making.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "book-application",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "book-application-text",
+              "text": "Application: Learn practical strategies to integrate AI and digital tools into your leadership approach.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "book-execution",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "book-execution-text",
+              "text": "Execution: Build the confidence to lead organizational change with clarity and measurable results.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "book-2",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "book-2-text",
+              "text": "The Digital Fellowship Program aligns its curriculum with the principles outlined in The AI Lead. From foundational AI concepts to advanced leadership strategies, participants will gain the skills to inspire transformation and drive sustainable success in their organizations.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/12/mockup-of-a-hard-cover-book-on-a-table-with-gadgets-3407-el1-768x513.png",
+        "alt": "The AI Lead book by Dr. Brian Lambert"
+      },
+      "imageSide": "right",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Explore the book",
+        "href": "https://www.drbrianlambert.com/ai-lead"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "benefits",
+      "heading": "Become a fellow",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "skillset",
+          "title": "Gain a strategic and tech-driven skillset",
+          "description": "You’ll develop the foundational skills of a Purple Collar Worker—being strategic-minded, data-ready, customer-focused, and an effective problem-solver—equipping you to thrive in today’s fast-paced, tech-powered workplace."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "practice",
+          "title": "Practical experience and real-world insights",
+          "description": "Through hands-on activities, case studies, and an expert panel discussion, you’ll gain actionable knowledge about the Digital Economy, AI-driven innovation, and business strategy, ready to apply immediately to your career."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "assistant",
+          "title": "Create your personalized AI assistant",
+          "description": "Develop your own AI assistant tailored to solve real-world challenges, with guidance to design, test, and refine its capabilities. Your assistant will be aligned with organizational needs, providing predictive insights, automating tasks, and enhancing collaboration to drive meaningful impact."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "coach",
+          "title": "Access to KAI, the Digital Command AI Coach",
+          "description": "Throughout the program, you’ll receive guidance from KAI, your AI-powered coach, who will provide personalized feedback, strategic insights, and actionable recommendations to help you stay on track and achieve your learning and career goals."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "network",
+          "title": "Exclusive networking",
+          "description": "Connect with a vibrant community of fellow learners, industry experts, and program mentors in a private Slack channel, where you’ll collaborate, share insights, and build valuable relationships that extend far beyond the program."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "career",
+          "title": "A personalized career development plan",
+          "description": "By the end of the fellowship, you’ll have selected a Command Path (Climb, Lead, or Switch), crafted an actionable Mission Plan, and submitted a capstone project to showcase your readiness for career advancement in the digital age."
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "testimonials",
+      "heading": "Testimonials",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "mia",
+          "title": "Mia T., Operations Analyst",
+          "description": "The structured cohort-based approach and focus on leadership helped me drive digital culture in our organization. The emphasis on customer-centric strategies was particularly transformative."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "nina",
+          "title": "Nina K., Digital Transformation Consultant",
+          "description": "Joining the Digital Command Fellowship program was one of the best professional decisions I've made. The lessons on change management and digital ethics have not only shaped my approach to projects but also elevated my consultancy practice."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "carlos",
+          "title": "Carlos D., Business Development",
+          "description": "Every session in the Fellowship program was a fantastic experience that made me confident and taught me how to navigate. The skills I gained in digital security and ethical practices have been crucial."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "reimbursement",
+      "heading": "Need help with reimbursement?",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "reimbursement-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "reimbursement-body-text",
+              "text": "Explore the reimbursement template for the fellowship.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "View reimbursement template",
+        "href": "/expense"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "guides",
+      "heading": "Meet your digital guides",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "brian",
+          "title": "Brian Lambert",
+          "description": "Digital fellow",
+          "link": {
+            "_type": "sectionLink",
+            "label": "LinkedIn profile",
+            "href": "https://www.linkedin.com/in/brianlambert"
+          },
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/09/Brian-Lambert-087-sm.png",
+            "alt": "Brian Lambert"
+          },
+          "imageStyle": "portrait"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "erich",
+          "title": "Erich Starrett",
+          "description": "Digital guide",
+          "link": {
+            "_type": "sectionLink",
+            "label": "LinkedIn profile",
+            "href": "https://www.linkedin.com/in/erichstarrett/"
+          },
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/10/Erich-Starrett.png",
+            "alt": "Erich Starrett"
+          },
+          "imageStyle": "portrait"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "barry",
+          "title": "Barry Shields",
+          "description": "Digital guide",
+          "link": {
+            "_type": "sectionLink",
+            "label": "LinkedIn profile",
+            "href": "https://www.linkedin.com/in/barryshields/"
+          },
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/10/Barry-Shields.jpeg",
+            "alt": "Barry Shields"
+          },
+          "imageStyle": "portrait"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "allan",
+          "title": "Allan Mills",
+          "description": "Digital guide",
+          "link": {
+            "_type": "sectionLink",
+            "label": "LinkedIn profile",
+            "href": "https://www.linkedin.com/in/allan-mills-ims/"
+          },
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/10/Allan-Mills2.png",
+            "alt": "Allan Mills"
+          },
+          "imageStyle": "portrait"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "brad",
+          "title": "Brad Southwell",
+          "description": "Digital guide",
+          "link": {
+            "_type": "sectionLink",
+            "label": "LinkedIn profile",
+            "href": "https://www.linkedin.com/in/bradsouthwell/"
+          },
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/11/Brad-Southwell-843x1024.jpeg",
+            "alt": "Brad Southwell"
+          },
+          "imageStyle": "portrait"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "questions",
+      "heading": "Have questions?",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "questions-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "questions-body-text",
+              "text": "Call +1 980.202.2906 or visit our contact page.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Contact us",
+        "href": "/contact"
+      }
+    }
+  ]
+}

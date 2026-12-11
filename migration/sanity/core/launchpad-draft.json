@@ -1,0 +1,759 @@
+{
+  "_id": "drafts.preview.launchpad",
+  "_type": "marketingPage",
+  "title": "AI LaunchPad",
+  "path": "/launchpad",
+  "sourceUrl": "https://digitalcommand.co/launchpad",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore the Digital Command AI LaunchPad framework, from AI prototyping through secure enterprise adoption.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "eyebrow": "AI LaunchPad",
+      "heading": "The Proven Pathway to AI Success",
+      "introduction": "Discover. Prototype. Secure. Scale. Build a structured AI strategy that accelerates business transformation and delivers measurable impact.",
+      "tone": "light",
+      "size": "large",
+      "illustration": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/ai-image-2-1024x614.jpg",
+        "alt": "AI LaunchPad illustration"
+      },
+      "link": {
+        "_type": "sectionLink",
+        "label": "Explore LaunchPad options",
+        "href": "#section-options"
+      },
+      "secondaryLink": {
+        "_type": "sectionLink",
+        "label": "Download the LaunchPad guide",
+        "href": "/wp-content/uploads/2025/02/EBOOK-getting_started_with_Enterprise_AI.pdf"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "future",
+      "heading": "The future of AI in your enterprise starts here",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "future-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "future-text",
+              "text": "From building a custom AI assistant to enterprise-wide deployment, AI LaunchPad equips you with a step-by-step framework to implement AI securely, efficiently, and at scale.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "options",
+      "heading": "Explore LaunchPad options",
+      "introduction": "Explore the five essential steps to AI success, from proof-of-concept to enterprise-wide AI adoption.",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "personal",
+          "title": "Personalized AI development",
+          "description": "Build an AI assistant tailored to your business needs."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "prototype",
+          "title": "Rapid AI prototyping",
+          "description": "Test AI workflows with real-time data before committing to full-scale deployment."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "knowledge",
+          "title": "Intelligent knowledge systems",
+          "description": "Leverage AI to deliver real-time, role-specific insights."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "security",
+          "title": "AI security and governance",
+          "description": "Identify and mitigate AI risks before integration."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "integration",
+          "title": "Enterprise-wide AI integration",
+          "description": "Scale AI across teams for maximum business value."
+        }
+      ],
+      "link": {
+        "_type": "sectionLink",
+        "label": "Download the full AI LaunchPad guide",
+        "href": "/wp-content/uploads/2025/02/EBOOK-getting_started_with_Enterprise_AI.pdf"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "bot",
+      "heading": "1. Your Right-Hand Bot",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "bot-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "bot-0-text",
+              "text": "Personalized AI, built for your business. Objective: Develop a secure, customized AI assistant that enhances team workflows.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "bot-1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "bot-1-text",
+              "text": "AI is tailored to your industry, tone, and processes.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "bot-2",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "bot-2-text",
+              "text": "Experiment with AI-driven automation in real-world use cases.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "bot-3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "bot-3-text",
+              "text": "Equip teams with hands-on AI experience.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "bot-4",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "bot-4-text",
+              "text": "Outcome: A secure, customized AI assistant designed for immediate impact.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Download step guide",
+        "href": "/wp-content/uploads/2025/02/LP1-Build-Your-Right-Hand-Bot.pdf"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "prototype",
+      "heading": "2. Create a Rapid AI Prototype",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "prototype-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "prototype-0-text",
+              "text": "Proof of concept. Objective: Develop an AI prototype that shows the value of important knowledge within a key workflow (HR, marketing, customer service, etc.).",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "prototype-1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "prototype-1-text",
+              "text": "Build an AI chatbot you can use quickly.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "prototype-2",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "prototype-2-text",
+              "text": "Tailor it on company-specific knowledge and processes.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "prototype-3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "prototype-3-text",
+              "text": "Deploy in real-world environments (Slack, Teams, internal portals).",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "prototype-4",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "prototype-4-text",
+              "text": "Outcome: A validated AI prototype demonstrating immediate value to the team.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Download step guide",
+        "href": "/wp-content/uploads/2025/02/LP2-Prove-your-Rapid-AI-Prototype.pdf"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "engine",
+      "heading": "3. Deploy an Adaptive Intelligence Engine",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "engine-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "engine-0-text",
+              "text": "Turn information into actionable intelligence. Objective: Build an AI-powered knowledge system that provides real-time, context-aware insights.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "engine-1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "engine-1-text",
+              "text": "Implement a secure AI-driven information retrieval engine.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "engine-2",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "engine-2-text",
+              "text": "Automate knowledge access for smarter decision-making.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "engine-3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "engine-3-text",
+              "text": "Enhance AI with adaptive learning capabilities tailored to user roles.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "engine-4",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "engine-4-text",
+              "text": "Outcome: AI becomes an active decision-support system.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Download step guide",
+        "href": "/wp-content/uploads/2025/02/LP3-Protoype-an-Adaptive-Intelligence-Engine.pdf"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "security",
+      "heading": "4. AI Security & Red Team Validation",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "security-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "security-0-text",
+              "text": "Test, harden, and secure AI before full deployment. Objective: Ensure AI models are bias-resistant, ethical, and secure before scaling.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "security-1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "security-1-text",
+              "text": "Conduct adversarial testing to uncover vulnerabilities.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "security-2",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "security-2-text",
+              "text": "Perform bias and fairness audits to ensure compliance.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "security-3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "security-3-text",
+              "text": "Validate AI security, governance, and privacy standards.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "security-4",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "security-4-text",
+              "text": "Outcome: A fully tested, secure AI model ready for enterprise integration.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Download step guide",
+        "href": "/wp-content/uploads/2025/02/LP4-AI-Security-and-Red-Team-Validation.pdf"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "scale",
+      "heading": "5. Scale Safe, Secure, and Functional AI",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "scale-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "scale-0-text",
+              "text": "AI where it matters most. Objective: Deploy AI across HR, marketing, sales, and operations for enterprise-wide transformation.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "scale-1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "scale-1-text",
+              "text": "AI is seamlessly integrated into multiple workflows.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "scale-2",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "scale-2-text",
+              "text": "Processes are automated to enhance efficiency and reduce costs.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "scale-3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "scale-3-text",
+              "text": "Teams are fully trained to maximize AI-driven decision-making.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "scale-4",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "scale-4-text",
+              "text": "Outcome: AI is enterprise-ready, delivering measurable business impact.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Download step guide",
+        "href": "/wp-content/uploads/2025/02/LP5-Scale-Safe-and-Secure-Functional-AI.pdf"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "beyond",
+      "heading": "Scaling beyond step 5",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "beyond-heading",
+          "style": "h3",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "beyond-heading-text",
+              "text": "AI as a Competitive Edge",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "beyond-intro",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "beyond-intro-text",
+              "text": "Once AI has proven its value, organizations can:",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "beyond-expand",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "beyond-expand-text",
+              "text": "Expand AI into new business areas.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "beyond-automate",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "beyond-automate-text",
+              "text": "Automate complex processes for greater efficiency.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "beyond-analytics",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "beyond-analytics-text",
+              "text": "Leverage AI-powered analytics for ongoing business intelligence.",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "level": 1
+        },
+        {
+          "_type": "block",
+          "_key": "beyond-outcome",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "beyond-outcome-text",
+              "text": "This structured approach moves organizations from AI curiosity to AI-enabled action and success.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "audience",
+      "heading": "Who we work with",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "executives",
+          "title": "Executives and business leaders",
+          "description": "Understand how AI can drive measurable impact."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "it",
+          "title": "IT and innovation leaders",
+          "description": "Learn how to deploy AI securely and efficiently."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "hr",
+          "title": "HR and operations teams",
+          "description": "Discover AI-powered solutions for workforce transformation."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "download",
+      "heading": "Take the first step toward AI adoption",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "download-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "download-0-text",
+              "text": "AI isn’t the future—it’s the now. The organizations that master AI today will lead tomorrow. Ready to accelerate AI adoption? Download our full guide to AI LaunchPad and start your transformation today.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Download the guide",
+        "href": "/wp-content/uploads/2025/02/EBOOK-getting_started_with_Enterprise_AI.pdf"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "contact",
+      "heading": "Get started",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "contact-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "contact-0-text",
+              "text": "Talk with Digital Command about your AI strategy.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Contact us",
+        "href": "/contact"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "book",
+      "heading": "Exclusive: Get the AI Lead Blueprint",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "book-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "book-0-text",
+              "text": "Explore The AI Lead by Dr. Brian Lambert.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Learn more",
+        "href": "https://drbrianlambert.com/ai-lead"
+      },
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/54bd46f1-12a5-4eaa-bad6-48d01357a5c7-1-738x1024.jpg",
+        "alt": "The AI Lead by Brian Lambert book cover"
+      },
+      "imageSide": "right",
+      "imageIsLink": true
+    }
+  ]
+}

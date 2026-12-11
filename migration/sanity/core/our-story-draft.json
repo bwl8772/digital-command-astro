@@ -1,0 +1,292 @@
+{
+  "_id": "drafts.preview.our-story",
+  "_type": "marketingPage",
+  "title": "Digital Command: Our Story",
+  "path": "/our-story",
+  "sourceUrl": "https://digitalcommand.co/our-story",
+  "seo": {
+    "_type": "seo",
+    "description": "Discover the Digital Command story and our approach to building resilience and leading digital change.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "source-hero",
+      "heading": "Digital Command: Our Story",
+      "introduction": "Our journey mirrors that of many leaders today—transitioning from resistance to resilience.",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/taking-decisions-for-the-future.jpg",
+        "alt": ""
+      },
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "overview",
+      "heading": "Overview",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "overview-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "overview-body-text",
+              "text": "At Digital Command, we understand firsthand the challenges and opportunities of embracing digital transformation. Founded to bridge the gap between traditional leadership skills and the demands of a digital-first world, our journey mirrors that of many leaders today—transitioning from resistance to resilience.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "beginning",
+      "heading": "Our journey",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "unleash",
+          "title": "Unleash",
+          "description": "We needed to unleash our full digital potential to not just participate but lead in the evolving business landscape. We had to learn to genuinely embrace change rather than fearing it."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "empower",
+          "title": "Empower",
+          "description": "Empowerment came from within. We armed ourselves with cutting-edge skills and strategies, essential for navigating the complexities of a digital economy."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "quote",
+      "heading": "Our story",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "quote-body",
+          "style": "blockquote",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "quote-body-text",
+              "text": "“Our story is not just about overcoming obstacles; it’s about transforming them into stepping stones for success.” — Dr. Brian Lambert",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "principles",
+      "heading": "What we learned",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "adaptation",
+          "title": "Adaptation: Standing still wasn't an option",
+          "description": "We needed to foster a culture of continuous learning and adaptability, ensuring that every team member could evolve with technological advances and industry shifts."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "emotional",
+          "title": "Emotional intelligence: We had to elevate",
+          "description": "We needed to understand and manage our emotions, especially in times of stress, and empathize with our teams, so we could navigate the challenges of digital transformation."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "literacy",
+          "title": "Digital literacy: We had to understand ecosystems",
+          "description": "We had to learn digital literacy and safety, which are crucial for protecting our operations and making strategic decisions that consider cybersecurity and data privacy as well as what's good for the organization and the planet."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "connectivity",
+          "title": "Connectivity: We had to move beyond silos",
+          "description": "We had to enable and orchestrate teams to thrive, not just individually but together, creating a collaborative culture that leveraged digital tools to achieve common goals."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "curiosity",
+          "title": "Cultivate curiosity: We had to get a lot more curious",
+          "description": "We understood that to remain competitive and relevant, we had to foster a culture of insatiable curiosity. Getting more curious involved actively seeking to understand the ‘why’ and ‘how’ behind processes and technologies rather than just the ‘what’."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "humility",
+          "title": "Embrace humility: We had to humble up",
+          "description": "In the digital realm, where new technologies and methodologies emerge at a dizzying pace, we realized that maintaining a stance of humility was essential. Humbling up meant acknowledging that we don’t have all the answers and that there is always more to learn."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "resilience",
+      "heading": "Resilience as a Service",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "resilience-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "resilience-body-text",
+              "text": "Drawing from our early experiences, we understood the importance of not just reacting to change but anticipating it. Our proactive approach is now a fundamental component of our Resilience as a Service, helping organizations to anticipate and mitigate disruptions before they impact business continuity.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Find out more",
+        "href": "/change-management"
+      },
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/artificial-intelligence-concept.jpg",
+        "alt": "Artificial intelligence concept"
+      },
+      "imageSide": "right"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "services",
+      "heading": "How we help",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "mindset",
+          "title": "Mindset, toolset, skillset",
+          "description": ""
+        },
+        {
+          "_type": "featureItem",
+          "_key": "training",
+          "title": "Virtual training",
+          "description": ""
+        },
+        {
+          "_type": "featureItem",
+          "_key": "academy",
+          "title": "Digital Command Academy",
+          "description": ""
+        },
+        {
+          "_type": "featureItem",
+          "_key": "labs",
+          "title": "Innovation labs",
+          "description": ""
+        },
+        {
+          "_type": "featureItem",
+          "_key": "packages",
+          "title": "Flexible packages",
+          "description": ""
+        },
+        {
+          "_type": "featureItem",
+          "_key": "customer",
+          "title": "Customer centric strategy",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "thrive",
+      "heading": "Learn to thrive",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "thrive-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "thrive-body-text",
+              "text": "We don't just prepare organizations to survive; we equip them with the tools and mindsets needed to thrive and evolve in an era of perpetual change. Empower your future by unleashing innovation. Command your digital destiny - with us.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "thrive-callout",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "thrive-callout-text",
+              "text": "Empower your future by unleashing innovation. Command your digital destiny - with us.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "thrive-video",
+      "heading": "Production Evolution: CEO's Transformation",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "thrive-video-video",
+          "title": "Production Evolution: CEO's Transformation",
+          "url": "https://www.youtube.com/watch?v=qDnqMf1ULLU"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "guide",
+      "heading": "Mastering the Digital Shift",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "guide-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "guide-text",
+              "text": "Explore the Digital Command guide to the digital shift.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/11/Ebook-Mastering-the-Digital-Shift-Landing-Page-1024x576.png",
+        "alt": "Mastering the Digital Shift guide"
+      },
+      "imageSide": "right",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get the guide",
+        "href": "https://mailchi.mp/digitalcommand/master-the-digital-shift"
+      },
+      "imageIsLink": true
+    }
+  ]
+}

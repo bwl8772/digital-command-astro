@@ -1,26 +1,47 @@
 ---
 import { urlFor } from '../lib/image'
 import { localizeWordPressAssets } from '../lib/wordpress-assets'
+import { contentLink } from '../lib/content-link'
+import academyAssetPaths from '../content/academy-asset-paths.json'
+import generatedAssetPaths from '../content/generated-asset-paths.json'
+import responsiveImages from '../content/academy-responsive-images.json'
+import imageDimensions from '../content/academy-image-dimensions.json'
+import generatedDimensions from '../content/generated-image-dimensions.json'
+import ResponsiveImage from './ResponsiveImage.astro'
 import type { SanityImageSource } from '@sanity/image-url'
 
 interface Props {
+  eager?: boolean
+  sizes?: string
   node: {
     alt?: string | null
     caption?: string | null
     asset?: unknown
     sourceUrl?: string | null
+    linkHref?: string | null
+    linkLabel?: string | null
+    openInNewTab?: boolean | null
   }
 }
 
-const { node } = Astro.props
+const { node, eager = false, sizes } = Astro.props
 const src = node.asset
   ? urlFor(node as SanityImageSource).width(1400).url()
-  : node.sourceUrl ? localizeWordPressAssets(node.sourceUrl) : null
+  : node.sourceUrl ? (academyAssetPaths as Record<string, string>)[node.sourceUrl] || (generatedAssetPaths as Record<string, string>)[node.sourceUrl] || localizeWordPressAssets(node.sourceUrl) : null
+if (!src) throw new Error('Image content needs an uploaded asset or a source URL.')
+const href = contentLink(node.linkHref)
+const candidates = src ? (responsiveImages as Record<string, Array<{ src: string; width: number }>>)[src] : undefined
+const srcset = candidates?.map(candidate => `${candidate.src} ${candidate.width}w`).join(', ')
+const dimensions = src ? (imageDimensions as Record<string, { width: number; height: number }>)[src] || (generatedDimensions as Record<string, { width: number; height: number }>)[src] : undefined
 ---
 
 {src && (
   <figure>
-    <img src={src} alt={node.alt || ''} />
+    {href ? <a href={href} aria-label={node.linkLabel ? `${node.linkLabel}${node.openInNewTab ? ' (opens in a new tab)' : ''}` : undefined} target={node.openInNewTab ? '_blank' : undefined} rel={node.openInNewTab ? 'noopener noreferrer' : undefined}><ResponsiveImage {src} alt={node.alt || ''} {eager} {srcset} {sizes} width={dimensions?.width} height={dimensions?.height} />{node.openInNewTab && !node.linkLabel && <span class="visually-hidden"> (opens in a new tab)</span>}</a> : <ResponsiveImage {src} alt={node.alt || ''} {eager} {srcset} {sizes} width={dimensions?.width} height={dimensions?.height} />}
     {node.caption && <figcaption>{node.caption}</figcaption>}
   </figure>
 )}
+
+<style>
+  .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+</style>

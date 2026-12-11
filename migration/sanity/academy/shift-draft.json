@@ -11,24 +11,29 @@
   },
   "sections": [
     {
+      "_type": "heroSection",
+      "_key": "guide-hero",
+      "eyebrow": "Free guide",
+      "heading": "Unlock Your Potential: Mastering the Digital Shift",
+      "introduction": "Turn resistance into resilience and navigate the digital-first world with confidence.",
+      "tone": "light",
+      "size": "large",
+      "illustration": {
+        "_type": "figure",
+        "sourceUrl": "https://lwfiles.mycourse.app/66231412e57161e45bb2d66a-public/68f0af87322b9b92c9aef1bd85c03847.png",
+        "alt": "Cover of Mastering the Digital Shift: Turning Challenges into Career Opportunities and Growth"
+      },
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get your free download",
+        "href": "https://mailchi.mp/digitalcommand/master-the-digital-shift"
+      }
+    },
+    {
       "_type": "contentSection",
       "_key": "intro",
       "heading": "Why you need this guide",
       "body": [
-        {
-          "_type": "block",
-          "_key": "intro-0",
-          "style": "normal",
-          "markDefs": [],
-          "children": [
-            {
-              "_type": "span",
-              "_key": "intro-0-text",
-              "text": "Turn resistance into resilience and navigate the digital-first world with confidence.",
-              "marks": []
-            }
-          ]
-        },
         {
           "_type": "block",
           "_key": "intro-1",
@@ -72,18 +77,7 @@
           ]
         }
       ],
-      "tone": "light",
-      "image": {
-        "_type": "figure",
-        "sourceUrl": "https://lwfiles.mycourse.app/66231412e57161e45bb2d66a-public/68f0af87322b9b92c9aef1bd85c03847.png",
-        "alt": "Cover of Mastering the Digital Shift: Turning Challenges into Career Opportunities and Growth"
-      },
-      "imageSide": "right",
-      "link": {
-        "_type": "sectionLink",
-        "label": "Get your free download",
-        "href": "https://learn.digitalcommand.co/shift-2"
-      }
+      "tone": "light"
     },
     {
       "_type": "featureSection",
@@ -238,7 +232,7 @@
       "link": {
         "_type": "sectionLink",
         "label": "Get your free download",
-        "href": "https://learn.digitalcommand.co/shift-2"
+        "href": "https://mailchi.mp/digitalcommand/master-the-digital-shift"
       }
     }
   ]

@@ -1,0 +1,35 @@
+---
+import WordPressSnapshot from './WordPressSnapshot.astro'
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import PageSections from '../PageSections.astro'
+import { getCorePages } from '../../lib/core-pages'
+
+interface Snapshot {
+  source: string
+  path: string
+  lang: string
+  title: string
+  description: string
+  canonical: string
+  bodyClass: string
+  head: string
+  body: string
+}
+interface Props { page: Snapshot }
+const { page } = Astro.props
+const replacement = (await getCorePages()).find(item => item.path === page.path)
+---
+{replacement ? (
+  <BaseLayout title={replacement.title} description={replacement.seo?.description || page.description} seo={replacement.seo}>
+    <main>
+    <article class="content-page marketing-page">
+      {replacement.sections?.[0]?._type !== 'heroSection' && <header class="page-hero core-page-hero"><h1>{replacement.title}</h1></header>}
+      <PageSections sections={replacement.sections || []} />
+    </article>
+    </main>
+  </BaseLayout>
+) : <WordPressSnapshot page={page} />}
+
+<style>
+  .core-page-hero { min-height: clamp(14rem, 24vw, 19rem); padding-block: 3.5rem; }
+</style>

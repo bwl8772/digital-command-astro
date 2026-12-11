@@ -1,6 +1,7 @@
 ---
 import type { BlogCategory, } from '../lib/sanity'
 import type { BlogPostSummary } from '../lib/blog'
+import ArchiveImage from './ArchiveImage.astro'
 
 interface Props {
   posts: BlogPostSummary[]
@@ -33,7 +34,7 @@ const pageUrl = (number: number) => number === 1 ? basePath : `${basePath}/page/
         <li class="post-card">
           {post.imageUrl && (
             <a href={post.path} class="post-card-image" tabindex="-1" aria-hidden="true">
-              <img src={post.imageUrl} alt="" loading="lazy" />
+              <ArchiveImage src={post.imageUrl} sizes="(max-width: 600px) calc(100vw - 3rem), (max-width: 900px) calc((100vw - 5rem) / 2), 380px" />
             </a>
           )}
           <div class="post-card-body">

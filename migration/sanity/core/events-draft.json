@@ -1,0 +1,77 @@
+{
+  "_id": "drafts.preview.events",
+  "_type": "marketingPage",
+  "title": "Events",
+  "path": "/events",
+  "sourceUrl": "https://digitalcommand.co/events",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore Digital Command webinars, live shows, and expert discussions about leading digital change.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Events",
+      "introduction": "Discover actionable strategies, expert insights, and practical tools to thrive in the digital economy.",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/12/portrait-of-young-successful-businesswoman-giving-presentation-online-attending-webinar-on-laptop.jpg",
+        "alt": ""
+      },
+      "size": "compact"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "events",
+      "heading": "Upcoming events",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "webinars",
+          "title": "Attend upcoming webinars",
+          "description": "Master Change, Lead with Command: Your Path to Digital Fluency Starts Here.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "View webinars",
+            "href": "/webinars"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "show",
+          "title": "Watch the Brian Lambert Show",
+          "description": "Uncover insights from industry leaders and game-changers. Watch episodes on how to overcome digital hurdles and accelerate transformation.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Watch the show",
+            "href": "https://www.brianlambert.live/"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "youtube",
+          "title": "Follow the YouTube channel",
+          "description": "Explore a library of expert-led discussions, thought leadership, and real-world case studies designed to empower your digital journey.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Visit the channel",
+            "href": "https://www.youtube.com/@DrBrianLambert"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "book",
+          "title": "Get the book",
+          "description": "Navigate the complexities of digital transformation with actionable insights and proven strategies. Equip yourself with the tools to lead in the AI-driven economy.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Explore the book",
+            "href": "https://www.drbrianlambert.com/ai-lead"
+          }
+        }
+      ]
+    }
+  ]
+}

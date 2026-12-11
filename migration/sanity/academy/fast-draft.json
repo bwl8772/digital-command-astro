@@ -11,24 +11,29 @@
   },
   "sections": [
     {
+      "_type": "heroSection",
+      "_key": "guide-hero",
+      "eyebrow": "Free guide",
+      "heading": "Fast-Track Your Skills: Mastering How to Learn in the Digital Age",
+      "introduction": "Discover the tools and strategies you need to stay ahead in a fast-changing world.",
+      "tone": "light",
+      "size": "large",
+      "illustration": {
+        "_type": "figure",
+        "sourceUrl": "https://lwfiles.mycourse.app/66231412e57161e45bb2d66a-public/835cee0375dbab9345c5ad19cc5ba001.png",
+        "alt": "Cover of Fast-Track Your Skills: Mastering How to Learn in the Digital Age"
+      },
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get your free guide",
+        "href": "https://learn.digitalcommand.co/fast"
+      }
+    },
+    {
       "_type": "contentSection",
       "_key": "intro",
       "heading": "Why this guide matters",
       "body": [
-        {
-          "_type": "block",
-          "_key": "intro-0",
-          "style": "normal",
-          "markDefs": [],
-          "children": [
-            {
-              "_type": "span",
-              "_key": "intro-0-text",
-              "text": "Discover the tools and strategies you need to stay ahead in a fast-changing world.",
-              "marks": []
-            }
-          ]
-        },
         {
           "_type": "block",
           "_key": "intro-1",
@@ -44,18 +49,7 @@
           ]
         }
       ],
-      "tone": "light",
-      "image": {
-        "_type": "figure",
-        "sourceUrl": "https://lwfiles.mycourse.app/66231412e57161e45bb2d66a-public/835cee0375dbab9345c5ad19cc5ba001.png",
-        "alt": "Cover of Fast-Track Your Skills: Mastering How to Learn in the Digital Age"
-      },
-      "imageSide": "right",
-      "link": {
-        "_type": "sectionLink",
-        "label": "Get your free guide",
-        "href": "https://learn.digitalcommand.co/fast"
-      }
+      "tone": "light"
     },
     {
       "_type": "featureSection",
@@ -92,7 +86,7 @@
     {
       "_type": "contentSection",
       "_key": "cta",
-      "heading": "Get your free guide",
+      "heading": "Don't miss out on this comprehensive guide - download your copy today!",
       "body": [
         {
           "_type": "block",

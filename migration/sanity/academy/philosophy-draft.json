@@ -1,0 +1,112 @@
+{
+  "_id": "drafts.academy.philosophy",
+  "_type": "marketingPage",
+  "title": "Digital Command Training",
+  "path": "/academy/philosophy",
+  "sourceUrl": "https://learn.digitalcommand.co/philosophy",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore Digital Command Academy’s flexible digital skills training and learning approach.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "eyebrow": "Digital Command Academy",
+      "heading": "Digital Command Training",
+      "introduction": "Master the skills to thrive in the digital age with programs designed for all experience levels, from beginners to advanced professionals.",
+      "tone": "light",
+      "size": "compact",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Explore courses",
+        "href": "https://learn.digitalcommand.co/courses"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "approach",
+      "heading": "Our approach",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "bite",
+          "title": "Bite-sized learning",
+          "description": "Learn in manageable steps."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "anywhere",
+          "title": "Study anywhere, anytime",
+          "description": "Build skills around your schedule."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "resilience",
+          "title": "Resilience and agility",
+          "description": "Develop the ability to adapt as digital work changes."
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "learning",
+      "heading": "Learn through hybrid distance learning",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "paths",
+          "title": "Tailored learning paths",
+          "description": "Blend offline learning with cutting-edge online instruction. Enjoy seamless, intuitive features and flexible usability for an optimal digital education experience."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "live",
+          "title": "Live interaction",
+          "description": "Engage in high-quality live sessions and discussions to sharpen your digital command and decision-making abilities."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "community",
+          "title": "Community of problem-solvers",
+          "description": "Collaborate with peers and industry experts while managing your learning seamlessly from your personalized dashboard."
+        }
+      ],
+      "introduction": "For those passionate about success, start your learning journey today."
+    },
+    {
+      "_type": "contentSection",
+      "_key": "cta",
+      "heading": "Join our community",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "cta-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "cta-body-text",
+              "text": "Master key digital skills through flexible, engaging distance learning designed to fit your life.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Explore courses",
+        "href": "https://learn.digitalcommand.co/courses"
+      },
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://lwfiles.mycourse.app/66231412e57161e45bb2d66a-public/dd522cd1ca56a6a34b3cc7e266a4ce7d.jpg",
+        "alt": "People working on laptops together at a table"
+      },
+      "imageSide": "right"
+    }
+  ]
+}

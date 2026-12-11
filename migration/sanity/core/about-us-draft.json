@@ -1,0 +1,359 @@
+{
+  "_id": "drafts.preview.about-us",
+  "_type": "marketingPage",
+  "title": "About Us",
+  "path": "/about-us",
+  "sourceUrl": "https://digitalcommand.co/about-us",
+  "seo": {
+    "_type": "seo",
+    "description": "Meet the Digital Command team and learn how we help people and organizations lead digital change.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "About Us",
+      "introduction": "Master Change, Lead with Command: Your Partners in Digital Mastery",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/video-call-virtual-business-meeting-and-wave-hand-2023-11-27-05-21-21-utc-scaled.jpg",
+        "alt": ""
+      },
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "team-intro",
+      "heading": "Digital mastery makers",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "team-intro-text",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "team-intro-text-text",
+              "text": "Digital Command is fueled by a passion to manage change and lead with command, building an ecosystem of partners driven by innovative, interdisciplinary expertise. By sourcing cutting-edge insights and combining diverse experiences, we create intentional, transformative digital solutions that address the most pressing organizational challenges.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "intro-video",
+      "heading": "Production Evolution: CEO's Transformation",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "intro-video-video",
+          "title": "Production Evolution: CEO's Transformation",
+          "url": "https://www.youtube.com/watch?v=qDnqMf1ULLU"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "founder",
+      "heading": "Founder: Dr. Brian Lambert",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "founder-text",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "founder-text-text",
+              "text": "Brian is assembling a team of partners, agencies, institutions, and thought leaders to drive transformative AI leadership and accelerate digital innovation across industries.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/10/Brian-Lambert-092-sm-e1727808470272.png",
+        "alt": "Dr. Brian Lambert"
+      },
+      "imageSide": "right",
+      "link": {
+        "_type": "sectionLink",
+        "label": "More about Brian",
+        "href": "https://www.drbrianlambert.com/"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "team",
+      "heading": "Our team",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "jacqui",
+          "title": "Dr. Jacqui Elliott",
+          "description": "Digital guide",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/10/Jacqui-Elliott2.jpeg",
+            "alt": "Dr. Jacqui Elliott"
+          },
+          "imageStyle": "portrait",
+          "link": {
+            "_type": "sectionLink",
+            "label": "LinkedIn profile",
+            "href": "https://www.linkedin.com/in/dr-jacquelyn-d-elliott/"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "erich",
+          "title": "Erich Starrett",
+          "description": "Digital guide",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/10/Erich-Starrett-1024x1024.png",
+            "alt": "Erich Starrett"
+          },
+          "imageStyle": "portrait",
+          "link": {
+            "_type": "sectionLink",
+            "label": "LinkedIn profile",
+            "href": "https://www.linkedin.com/in/erichstarrett/"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "barry",
+          "title": "Barry Shields",
+          "description": "Digital guide",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/10/Barry-Shields.jpeg",
+            "alt": "Barry Shields"
+          },
+          "imageStyle": "portrait",
+          "link": {
+            "_type": "sectionLink",
+            "label": "LinkedIn profile",
+            "href": "https://www.linkedin.com/in/barryshields/"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "mark",
+          "title": "Mark Ondash, CPTD",
+          "description": "Digital guide",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/10/Mark_Ondash-e1728062246521.jpeg",
+            "alt": "Mark Ondash, CPTD"
+          },
+          "imageStyle": "portrait",
+          "link": {
+            "_type": "sectionLink",
+            "label": "LinkedIn profile",
+            "href": "https://www.linkedin.com/in/mondash/"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "allan",
+          "title": "Allan Mills, PMP",
+          "description": "Digital guide",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/10/Allan-Mills2.png",
+            "alt": "Allan Mills, PMP"
+          },
+          "imageStyle": "portrait",
+          "link": {
+            "_type": "sectionLink",
+            "label": "LinkedIn profile",
+            "href": "https://www.linkedin.com/in/allan-mills-ims/"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "brad",
+          "title": "Brad Southwell",
+          "description": "Digital guide",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/11/Brad-Southwell-e1734731740169.jpeg",
+            "alt": "Brad Southwell"
+          },
+          "imageStyle": "portrait",
+          "link": {
+            "_type": "sectionLink",
+            "label": "LinkedIn profile",
+            "href": "https://www.linkedin.com/in/bradsouthwell/"
+          }
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "book",
+      "heading": "Get the book",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "book-text",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "book-text-text",
+              "text": "By Dr. Brian Lambert. Your essential guide to mastering digital transformation, leveraging AI for strategic growth, and positioning yourself as a leader in the tech-driven future.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/10/AI-Lead-Cover-671x1024.jpg",
+        "alt": "The AI Lead book cover"
+      },
+      "imageSide": "right",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Explore the book",
+        "href": "https://www.drbrianlambert.com/ai-lead"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "skills",
+      "heading": "Master digital skills. Lead the way.",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "skills-text",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "skills-text-text",
+              "text": "Mastering digital skills is not optional—it’s essential. At Digital Command, we focus on equipping you with the knowledge and tools you need to thrive in an AI-driven economy. Whether you’re a business leader, a mid-career professional, or just starting your journey, our programs are designed to help you take command of your digital future.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "skills-video",
+      "heading": "From Air Force to Fortune 500 The Digital Mastery Journey",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "skills-video-video",
+          "title": "From Air Force to Fortune 500 The Digital Mastery Journey",
+          "url": "https://www.youtube.com/watch?v=SAlANwpe80M"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "partner",
+      "heading": "Digital Command: Your partner in digital transformation",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "partner-text",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "partner-text-text",
+              "text": "At Digital Command, we live by our motto: Digital First, Job Second. We help you prioritize digital skills so that you can thrive in the AI age. Our programs aren’t just about keeping up—they’re about taking command of your future, leading change, and ensuring you are equipped to make impactful decisions. Whether you’re an executive aiming to drive digital transformation in your company or an individual ready to boost your career, Digital Command is your trusted partner in this journey.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Explore Digital First, Job Second",
+        "href": "/rise-of-the-purple-collar-worker/"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "support",
+      "heading": "We provide",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "customized",
+          "title": "Customized digital training solutions",
+          "description": "Programs designed to meet the unique needs of executives, teams, and individuals."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "ongoing",
+          "title": "Ongoing support and resources",
+          "description": "Continuous learning opportunities to keep you updated on the latest trends and technologies."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "experts",
+          "title": "Expert-led insights",
+          "description": "Learn from industry leaders who have hands-on experience in transforming businesses with AI and digital tools."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "guide",
+      "heading": "Mastering the Digital Shift",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "guide-text",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "guide-text-text",
+              "text": "Explore the Digital Command guide to the digital shift.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/11/Ebook-Mastering-the-Digital-Shift-Landing-Page-1024x576.png",
+        "alt": "Mastering the Digital Shift guide"
+      },
+      "imageSide": "right",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get the guide",
+        "href": "https://learn.digitalcommand.co/shift"
+      },
+      "imageIsLink": true
+    }
+  ]
+}

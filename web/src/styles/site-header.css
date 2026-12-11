@@ -1,4 +1,24 @@
 /* Loaded on every page. These rules beat imported Elementor and global img/button styles. */
+.dc-skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 10000;
+  padding: 12px 16px;
+  color: #160040 !important;
+  background: #fed647;
+  font-weight: 700;
+  transform: translateY(-200%);
+}
+
+.dc-skip-link:focus {
+  transform: translateY(0);
+  outline: 3px solid #160040;
+  outline-offset: 2px;
+}
+
+.dc-skip-target { display: block; height: 0; }
+
 .site-header {
   --header-height: 72px;
   --logo-height: 40px;
@@ -163,6 +183,13 @@
     box-shadow: 0 18px 50px rgb(15 0 40 / 24%);
   }
 
+  /* The navigation sits at the right edge of the header. Keep dropdowns and
+     the nested Academy menu within the available desktop viewport. */
+  .primary-nav > ul > .nav-parent > .submenu {
+    right: 0;
+    left: auto;
+  }
+
   .nav-parent:hover > .submenu,
   .nav-parent:focus-within > .submenu,
   .nav-parent.is-open > .submenu {
@@ -175,7 +202,8 @@
 
   .nav-parent .nav-parent > .submenu {
     top: 0;
-    left: 100%;
+    right: 100%;
+    left: auto;
   }
 
   .submenu a {
@@ -190,6 +218,39 @@
   .submenu a:hover,
   .submenu a:focus-visible {
     background: #160040;
+  }
+}
+
+@media (min-width: 1025px) and (hover: hover) {
+  .nav-parent.is-dismissed > .submenu {
+    display: none;
+  }
+}
+
+/* Large touchscreens can use the desktop layout without a hover pointer.
+   Keep disclosure buttons available there, including for keyboard users. */
+@media (min-width: 1025px) and (hover: none) {
+  .site-header .nav-row {
+    display: flex;
+    align-items: center;
+  }
+
+  .site-header .nav-row > a {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .site-header .submenu-toggle {
+    display: inline-flex;
+  }
+
+  .nav-parent:hover > .submenu,
+  .nav-parent:focus-within > .submenu {
+    display: none;
+  }
+
+  .nav-parent.is-open > .submenu {
+    display: block;
   }
 }
 
