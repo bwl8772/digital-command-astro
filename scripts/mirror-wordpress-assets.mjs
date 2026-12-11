@@ -111,6 +111,8 @@ for (const item of results.filter((record) => !record.error && extname(record.pa
   item.bytes = Buffer.byteLength(updated)
 }
 await writeFile(join(root, 'migration/inventory/wordpress-assets.json'), `${JSON.stringify(results, null, 2)}\n`)
+// Railway builds from web/ and needs the refreshed path index bundled there.
+await import('./build-web-migration-indexes.mjs')
 const failed = results.filter((item) => item.error)
 console.log(`Mirrored ${results.length - failed.length} assets; ${failed.length} unavailable.`)
 for (const item of failed) console.error(`${item.path}: ${item.error}`)

@@ -120,6 +120,19 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
 
       body.dc-lightbox-open { overflow: hidden; }
 
+      /* The Resources snapshot ends with an empty spacer before the footer. */
+      body[data-page-path='/resources'] [data-id='c3e44b4'] { display: none; }
+
+      @media (max-width: 767px) {
+        /* Captured spacer-only sections leave large blank blocks on small screens. */
+        body[data-page-path='/solutions'] [data-id='c3e44b4'],
+        body[data-page-path='/events'] [data-id='b036a73'],
+        body[data-page-path='/webinars'] [data-id='b036a73'],
+        body[data-page-path='/digital-academy'] [data-id='05c3866'],
+        body[data-page-path='/fellowship'] [data-id='173213a'],
+        body[data-page-path='/contact'] [data-id='650aae1'] { display: none; }
+      }
+
       .dc-video-lightbox {
         position: fixed;
         inset: 0;
@@ -192,6 +205,10 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
         will-change: transform;
       }
 
+      @media (prefers-reduced-motion: reduce) {
+        .dc-carousel-ready > .swiper-wrapper { transition: none; }
+      }
+
       .dc-carousel-ready > .swiper-wrapper > .swiper-slide {
         flex: 0 0 auto;
         height: auto;
@@ -221,7 +238,7 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
       }
     </style>
   </head>
-  <body class={page.bodyClass} data-snapshot-source={page.source}>
+  <body class={page.bodyClass} data-snapshot-source={page.source} data-page-path={page.path}>
     {page.path === '/faq' && <h1 class="dc-visually-hidden">Frequently Asked Questions</h1>}
     <Fragment set:html={body} />
     <script is:inline>
@@ -533,7 +550,7 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
           move(event.key === 'ArrowLeft' ? -1 : 1)
         })
 
-        if (settings.autoplay === 'yes') {
+        if (settings.autoplay === 'yes' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
           const delay = numberSetting(settings.autoplay_speed, 5000)
           const startAutoplay = () => {
             if (autoplayTimer !== null) window.clearInterval(autoplayTimer)
@@ -555,6 +572,7 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
       })
 
       let lastLightboxTrigger = null
+      let backgroundInertStates = []
 
       const lightbox = document.createElement('div')
       lightbox.className = 'dc-video-lightbox'
@@ -610,6 +628,12 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
       function openVideoLightbox(videoUrl, trigger) {
         if (!(lightboxFrame instanceof HTMLIFrameElement)) return
         lastLightboxTrigger = trigger instanceof HTMLElement ? trigger : null
+        if (lightbox.hidden) {
+          backgroundInertStates = [...document.body.children]
+            .filter((element) => element !== lightbox && element instanceof HTMLElement)
+            .map((element) => ({ element, inert: element.inert }))
+          backgroundInertStates.forEach(({ element }) => { element.inert = true })
+        }
         lightboxFrame.src = videoUrl
         lightbox.hidden = false
         document.body.classList.add('dc-lightbox-open')
@@ -620,6 +644,8 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
         if (lightboxFrame instanceof HTMLIFrameElement) lightboxFrame.src = 'about:blank'
         lightbox.hidden = true
         document.body.classList.remove('dc-lightbox-open')
+        backgroundInertStates.forEach(({ element, inert }) => { element.inert = inert })
+        backgroundInertStates = []
         if (lastLightboxTrigger instanceof HTMLElement) lastLightboxTrigger.focus()
         lastLightboxTrigger = null
 

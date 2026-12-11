@@ -30,7 +30,7 @@ export default defineConfig({
     '/webinars/ai-for-everyone': '/webinars',
     '/webinars/ai-unlocked': '/webinars',
     '/webinars/drive-impact-with-ai': '/webinars',
-    '/webinars/ai-lead-brian-lambert': '/live',
+    '/webinars/ai-lead-brian-lambert': 'https://www.youtube.com/watch?v=fuXNeolA974',
     '/rise-of-the-purple-collar-worker-the-best-of-both-worlds-in-a-digital-first-job-second-era':
       '/rise-of-the-purple-collar-worker',
     '/digital-command-pathways': '/digital-academy',
