@@ -1,5 +1,5 @@
 ---
-import { labelSnapshotVideoLinks, repairLegacyEmbeds, uniqueSnapshotFormFields } from '../../lib/legacy-html'
+import { labelSnapshotVideoLinks, markDisconnectedSnapshotForms, repairLegacyEmbeds, uniqueSnapshotFormFields } from '../../lib/legacy-html'
 import { isCorePagePath } from '../../lib/paths'
 import { absoluteSocialImage, robotsDirective, snapshotSocialImage } from '../../lib/seo'
 import { localizeWordPressAssets } from '../../lib/wordpress-assets'
@@ -30,7 +30,7 @@ const description = descriptionOverrides[page.path] || page.description
 const canonical = page.canonical || new URL(page.path, Astro.site).toString()
 const socialImage = absoluteSocialImage(snapshotSocialImage(page.body), Astro.site)
 const head = localizeWordPressAssets(page.head).replace(/<link\b[^>]*\bid=["']astra-addon-css-css["'][^>]*>/gi, '')
-const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds(localizeWordPressAssets(page.body.replaceAll(
+const renderedBody = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds(localizeWordPressAssets(page.body.replaceAll(
   '/wp-content/uploads/2024/11/elementor/thumbs/Brad-Southwell-e1734731740169-150x150.jpeg',
   '/wp-content/uploads/2024/11/Brad-Southwell-e1734731740169.jpeg',
 ).replaceAll(
@@ -51,6 +51,10 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
       : original
   },
 ))))
+const bodyWithContactFallback = page.path === '/contact'
+  ? renderedBody.replace(/(<form\b(?=[^>]*\bid=["']contact_us["'])[^>]*>)/i, '$1<p class="dc-contact-fallback">This form is temporarily unavailable. You can <a href="https://drbrianlambert.com/contact/">contact Brian Lambert</a> instead.</p>')
+  : renderedBody
+const body = markDisconnectedSnapshotForms(bodyWithContactFallback)
 ---
 
 <!doctype html>
@@ -119,6 +123,11 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
 
       [data-static-form] button[type='submit'] { cursor: not-allowed; }
       .dc-form-status { margin-top: 0.75rem; font: 600 0.95rem/1.5 system-ui, sans-serif; }
+      .dc-contact-fallback { width: 100%; margin: 0 0 1rem; color: #fff; font: 500 1rem/1.5 system-ui, sans-serif; }
+      .dc-contact-fallback a { color: #fff; text-decoration: underline; }
+      .dc-form-unavailable { width: 100%; margin: 0 0 1rem; color: #fff; font: 500 1rem/1.5 system-ui, sans-serif; }
+      .dc-form-unavailable a { color: #fff; text-decoration: underline; }
+      [data-static-form] :is(input, textarea, select, button):disabled { opacity: .6; cursor: not-allowed; }
 
       body.dc-lightbox-open { overflow: hidden; }
 
@@ -259,7 +268,7 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
             status.setAttribute('role', 'status')
             form.append(status)
           }
-          status.textContent = 'This preview form is not connected yet. No information was sent.'
+          status.textContent = 'This form is temporarily unavailable. No information was sent.'
         })
       })
 

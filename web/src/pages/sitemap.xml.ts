@@ -11,7 +11,10 @@ export const GET: APIRoute = async ({ site }) => {
   const documents = import.meta.env.CONTENT_SOURCE === 'export'
     ? getExportedDocuments()
     : await getSitemapContentPaths()
-  for (const document of documents) paths.add(normalizeSitePath(document.path))
+  for (const document of documents) {
+    if (document.path === '/landing-page' && 'legacyHtml' in document && !document.legacyHtml.trim()) continue
+    paths.add(normalizeSitePath(document.path))
+  }
 
   const { posts, categories } = await getBlogData()
   for (let page = 2; page <= Math.ceil(posts.length / POSTS_PER_PAGE); page++) paths.add(`/blog/page/${page}`)

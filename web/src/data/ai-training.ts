@@ -7,6 +7,11 @@ export const courses = {
     outline: ['Start with a real business task and give Claude useful context', 'Build and improve prompts through conversation', 'Work with documents, research, and first drafts', 'Review outputs and apply your organization’s data guidance'],
     outcomes: ['Frame a task clearly and ask better follow-up questions', 'Turn information into a useful first draft', 'Review AI output before it reaches your team or customers'],
     audience: 'Business owners, managers, individual contributors, and people starting to use AI at work.',
+    perspectives: [
+      { role: "COO / Director of Operations", quote: "We keep losing time between sales and delivery. I built a handoff checklist we can try on the next deal, and it tells us who owns the follow-up when something is missing." },
+      { role: "VP of Sales / Sales Manager", quote: "The most valuable thing I left with was two questions to ask the customer before we scope the work. Those would have been easy to miss if we’d gone straight to writing the proposal." },
+      { role: "Public Agency Program Manager / Department Administrator", quote: "I drafted answers to questions our front desk hears every week. I can show program staff where each answer came from and which ones need their review before we publish." },
+    ],
     logo: '/images/training/claude.svg', tone: 'claude',
   },
   gemini: {
@@ -17,6 +22,11 @@ export const courses = {
     outline: ['Identify everyday work where Gemini can help', 'Give clear instructions and refine a response', 'Explore business examples across writing, research, and collaboration', 'Check results and work within your organization’s data policies'],
     outcomes: ['Write clearer requests with context and purpose', 'Use Gemini to develop and organize business content', 'Review answers and choose what to use'],
     audience: 'Business professionals, team leaders, owners, and people who want a practical introduction to Gemini.',
+    perspectives: [
+      { role: "General Manager / Multi-Site Operator", quote: "I could see which locations needed my attention and what decision they were waiting for. That’s more useful to me than another packet of updates." },
+      { role: "Customer Success Director / Service Manager", quote: "I walked in with a pile of comments. I’m leaving with one onboarding issue to look at first and the customer examples I need to bring to the team." },
+      { role: "Marketing Director / Communications Manager", quote: "I left with a customer version and a partner version. They tell the same story in different language, and I know where to check every claim before either one goes out." },
+    ],
     logo: '/images/training/googlegemini.svg', tone: 'gemini',
   },
   'microsoft-copilot': {
@@ -27,6 +37,11 @@ export const courses = {
     outline: ['Find opportunities in meetings, writing, and day-to-day work', 'Structure prompts around a goal, context, and desired result', 'Explore relevant Microsoft 365 examples where available', 'Review results and understand the role of access and licensing'],
     outcomes: ['Write prompts that describe the result you need', 'Recognize useful Copilot opportunities in your work', 'Review drafts and understand that features depend on your setup'],
     audience: 'Microsoft 365 users, managers, business owners, and teams beginning their Copilot journey.',
+    perspectives: [
+      { role: "Chief of Staff / Executive Assistant", quote: "I walked out with a recap I’d actually send. It spells out what we decided, who owes what, and the one item the executive team still has to settle." },
+      { role: "HR Director / People Operations Manager", quote: "I can show a manager what they need to do before day one and what HR owns. That was the part our old checklist always left fuzzy." },
+      { role: "Legal Operations Manager / Paralegal", quote: "I tried this on a messy intake request. I left with a draft record, three questions to send back to the requester, and a format the team can use again." },
+    ],
     tone: 'copilot',
   },
   'ai-coding-for-business': {
@@ -37,6 +52,11 @@ export const courses = {
     outline: ['Choose a business problem and describe the intended user', 'Explore Claude Code, Grok Build, and Lovable', 'Turn an idea into a small prototype and iterate', 'Review, test, and identify what needs technical or security review'],
     outcomes: ['Write a clear brief for an AI-assisted build', 'Understand how the tools support different parts of building', 'Identify next steps for testing and responsible use'],
     audience: 'Business owners, operators, career switchers, and curious professionals; prior coding experience is not required.',
+    perspectives: [
+      { role: "Small Business Owner / Founder", quote: "I walked in with an idea for an online quote request. I’m leaving with something I can show three customers and ask where they get stuck." },
+      { role: "Product Manager / Business Analyst", quote: "I watched someone use the prototype and stop at a screen I thought was obvious. I changed it right there. I know what I want to test with users next." },
+      { role: "Agency Owner / Independent Consultant", quote: "I can put the workflow in front of a client early. I can also explain what’s ready to try in the demo and what we’d still need to build before it touches live customer data." },
+    ],
     tone: 'coding',
   },
 } as const

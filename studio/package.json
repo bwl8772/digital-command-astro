@@ -11,7 +11,8 @@
     "typecheck": "tsc --noEmit",
     "preview:posts": "node scripts/preview-post-conversion.mjs",
     "preview:live-posts": "node --env-file=.env scripts/preview-post-conversion.mjs --live",
-    "audit:post-preview": "node scripts/audit-post-preview.mjs"
+    "audit:post-preview": "node scripts/audit-post-preview.mjs",
+    "test:imported-post-input": "node scripts/test-imported-post-input.mjs"
   },
   "engines": {
     "node": ">=24.22.1 <25"
@@ -20,6 +21,7 @@
     "extends": "../package.json"
   },
   "dependencies": {
+    "@portabletext/html": "2.0.2",
     "@sanity/vision": "^6.22.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -27,11 +29,11 @@
     "styled-components": "^6.6.0"
   },
   "devDependencies": {
-    "@portabletext/html": "2.0.2",
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "jsdom": "29.1.1",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "vite": "8.3.7"
   }
 }

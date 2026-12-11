@@ -26,6 +26,14 @@ The command reads the saved export, writes a new review file without overwriting
 
 To preview the current published Sanity articles instead, use `npm run preview:live-posts --prefix studio -- /tmp/digital-command-live-post-preview.json`. This uses the existing Studio read token and records each source revision and HTML hash; it does not write to Sanity. Articles that already have structured content or a draft visible to the robot are excluded. The robot may not have permission to see every draft, so an editor must also check drafts and recheck the revision and content immediately before any eventual migration.
 
+Studio's imported post Article field also offers an editor-triggered check and, when that check has no warnings, a button to copy the converted content into the current draft. The control never publishes. An editor needs write access and must compare the draft's formatting, images, links and content with the current article before publishing. Flagged conversions require manual review, and the imported HTML remains available as a read-only reference.
+
+Run `npm run test:imported-post-input --prefix studio` to exercise the control with simulated Studio form state. This does not replace a signed-in end-to-end Studio test.
+
+Converted images use an `Imported image` block containing the original URL, alt text and caption. The Astro renderer resolves mirrored WordPress media to local files; the build rejects missing mirrors. Editors can replace an imported block with a Sanity-uploaded Image when they want to manage that asset in Sanity.
+
+The converter may add `List separation` blocks between adjacent source lists. They have no visible output; keep them when the lists should remain separate.
+
 To render those candidates locally through the Astro template, set both preview-only variables when starting or building the web app:
 
 ```sh
