@@ -28,8 +28,8 @@ export default defineConfig({
     '/one-digital-world': '/fellowship',
     '/webinars/charting-a-path-to-digital-dominance': '/webinars',
     '/webinars/ai-for-everyone': '/webinars',
-    '/webinars/ai-unlocked': '/webinars',
-    '/webinars/drive-impact-with-ai': '/webinars',
+    '/webinars/ai-unlocked': 'https://www.youtube.com/watch?v=xBpQQ_CWV8M',
+    '/webinars/drive-impact-with-ai': 'https://www.youtube.com/watch?v=P8wb4tezysM',
     '/webinars/ai-lead-brian-lambert': 'https://www.youtube.com/watch?v=fuXNeolA974',
     '/rise-of-the-purple-collar-worker-the-best-of-both-worlds-in-a-digital-first-job-second-era':
       '/rise-of-the-purple-collar-worker',
