@@ -39,23 +39,23 @@ const about = [
   <nav id="primary-navigation" class="primary-nav" aria-label="Primary navigation">
     <ul>
       <li class="nav-parent">
-        <a href="/solutions">Solutions</a>
-        <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="solutions-menu"><span class="sr-only">Toggle Solutions submenu</span>▾</button>
+        <a href="/solutions" aria-expanded="false" aria-controls="solutions-menu">Solutions <span class="caret" aria-hidden="true">▾</span></a>
         <ul class="submenu" id="solutions-menu">
+          <li><a href="/solutions">Solutions</a></li>
           {solutions.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
         </ul>
       </li>
       <li class="nav-parent">
-        <a href="/resources">Resources</a>
-        <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="resources-menu"><span class="sr-only">Toggle Resources submenu</span>▾</button>
+        <a href="/resources" aria-expanded="false" aria-controls="resources-menu">Resources <span class="caret" aria-hidden="true">▾</span></a>
         <ul class="submenu" id="resources-menu">
+          <li><a href="/resources">Resources</a></li>
           {resources.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
         </ul>
       </li>
       <li class="nav-parent">
-        <a href="/about-us">About</a>
-        <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="about-menu"><span class="sr-only">Toggle About submenu</span>▾</button>
+        <a href="/about-us" aria-expanded="false" aria-controls="about-menu">About <span class="caret" aria-hidden="true">▾</span></a>
         <ul class="submenu" id="about-menu">
+          <li><a href="/about-us">About</a></li>
           {about.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
         </ul>
       </li>
@@ -65,13 +65,13 @@ const about = [
 </header>
 
 <script>
-  const navToggle = document.querySelector<HTMLButtonElement>('.nav-toggle')
-  const navigation = document.querySelector<HTMLElement>('#primary-navigation')
   const header = document.querySelector<HTMLElement>('.site-header')
-  const submenuToggles = [...document.querySelectorAll<HTMLButtonElement>('.submenu-toggle')]
-  const closeSubmenus = () => submenuToggles.forEach((toggle) => {
-    toggle.setAttribute('aria-expanded', 'false')
-    toggle.closest('.nav-parent')?.classList.remove('is-open')
+  const navToggle = header?.querySelector<HTMLButtonElement>('.nav-toggle')
+  const navigation = header?.querySelector<HTMLElement>('#primary-navigation')
+  const parentLinks = [...(header?.querySelectorAll<HTMLAnchorElement>('.nav-parent > a') ?? [])]
+  const closeSubmenus = () => parentLinks.forEach((link) => {
+    link.setAttribute('aria-expanded', 'false')
+    link.closest('.nav-parent')?.classList.remove('is-open')
   })
   const closeNavigation = () => {
     navToggle?.setAttribute('aria-expanded', 'false')
@@ -85,23 +85,30 @@ const about = [
     if (open) closeSubmenus()
   })
 
-  submenuToggles.forEach((toggle) => {
-    toggle.addEventListener('click', () => {
-      const open = toggle.getAttribute('aria-expanded') === 'true'
+  parentLinks.forEach((link) => {
+    link.addEventListener('click', (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return
+      event.preventDefault()
+      event.stopPropagation()
+      const parent = link.closest('.nav-parent')
+      const willOpen = !parent?.classList.contains('is-open')
       closeSubmenus()
-      toggle.setAttribute('aria-expanded', String(!open))
-      toggle.closest('.nav-parent')?.classList.toggle('is-open', !open)
+      if (willOpen && parent) {
+        parent.classList.add('is-open')
+        link.setAttribute('aria-expanded', 'true')
+      }
     })
   })
 
   navigation?.addEventListener('click', (event) => {
-    if (event.target instanceof Element && event.target.closest('a')) closeNavigation()
+    const link = event.target instanceof Element ? event.target.closest('a') : null
+    if (link && !link.matches('.nav-parent > a')) closeNavigation()
   })
 
   document.addEventListener('keydown', (event) => {
     if (event.key !== 'Escape' || !header?.contains(document.activeElement)) return
     const parent = (document.activeElement as HTMLElement | null)?.closest('.nav-parent')
-    const toggle = parent?.querySelector<HTMLButtonElement>('.submenu-toggle[aria-expanded="true"]')
+    const toggle = parent?.querySelector<HTMLAnchorElement>(':scope > a[aria-expanded="true"]')
     if (toggle) {
       closeSubmenus()
       toggle.focus()
@@ -117,38 +124,62 @@ const about = [
 </script>
 
 <style>
-  .site-header { position: relative; z-index: 100; display: flex; align-items: center; justify-content: space-between; min-height: 100px; padding: 0 50px; color: #fff; background: #160040; border-bottom: 1px solid rgb(255 255 255 / 18%); box-sizing: border-box; }
-  .site-header--overlay { position: absolute; inset: 0 0 auto; background: transparent; }
-  .site-logo { display: block; flex: 0 1 20%; max-width: 20%; }
-  .site-logo img { display: block; width: 15vw; max-width: 100%; height: auto; }
+  :global(body) .site-header {
+    position: relative;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100px;
+    min-height: 100px;
+    padding: 0 50px;
+    overflow: visible;
+    color: #fff;
+    font-family: "Encode Sans", "Helvetica Neue", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 16px;
+    letter-spacing: 0;
+    background: #160040;
+    border-bottom: 1px solid rgb(255 255 255 / 18%);
+    box-sizing: border-box;
+  }
+  :global(body) .site-header--overlay { position: absolute; inset: 0 0 auto; background: transparent; }
+  :global(body) .site-header :is(a, button) {
+    font-family: "Encode Sans", "Helvetica Neue", Arial, sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    line-height: 16px !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase !important;
+  }
+  .site-logo { display: block; flex: 0 0 auto; }
+  .site-logo img { display: block; width: auto; height: 48px; max-width: 220px; }
   .primary-nav > ul, .submenu { padding: 0; margin: 0; list-style: none; }
-  .primary-nav > ul { display: flex; align-items: center; gap: 2.75rem; }
+  .primary-nav > ul { display: flex; align-items: center; gap: 36px; }
   .primary-nav li { position: relative; }
-  .primary-nav a, .submenu-toggle { color: #fff; font-family: "Encode Sans", "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 1px; text-decoration: none; text-transform: uppercase; }
-  .primary-nav > ul > li > a { display: inline-block; padding: 40px 0; }
-  .primary-nav > ul > li > a:hover, .primary-nav > ul > li > a:focus-visible { color: #fed647; }
-  :global(body) .site-header .submenu-toggle { display: inline-block; min-width: 0; width: auto; padding: .5rem .35rem; color: #fff; background: transparent; border: 0; box-shadow: none; line-height: 1; cursor: pointer; }
-  .submenu { position: absolute; top: 100%; left: -1rem; display: none; width: 260px; max-width: calc(100vw - 2rem); padding: .65rem 0; background: #79018c; box-shadow: 0 18px 50px rgb(15 0 40 / 24%); z-index: 101; }
-  .submenu a { display: block; padding: .7rem 1rem; color: #fff; font-size: .75rem; }
+  .primary-nav a { color: #fff; text-decoration: none; }
+  .primary-nav > ul > li > a { display: inline-flex; align-items: center; gap: 6px; height: 100px; padding: 0; }
+  .caret { font-size: 11px; line-height: 16px; }
+  .primary-nav > ul > li > a:hover, .primary-nav > ul > li > a:focus-visible, .nav-parent.is-open > a { color: #fed647; }
+  .submenu { position: absolute; top: 100%; left: 0; display: none; width: 260px; max-width: calc(100vw - 32px); padding: 8px 0; background: #79018c; box-shadow: 0 18px 50px rgb(15 0 40 / 24%); z-index: 1; }
+  :global(body) .site-header .submenu a { display: block; padding: 11px 16px; color: #fff !important; font-size: 12px !important; line-height: 16px !important; letter-spacing: 0.4px !important; text-transform: none !important; }
   .submenu a:hover, .submenu a:focus-visible { color: #fff; background: #160040; }
-  .nav-parent:hover .submenu, .nav-parent.is-open .submenu { display: block; }
-  .nav-toggle { display: none; width: 44px; padding: .55rem; background: transparent; border: 1px solid rgb(255 255 255 / 45%); cursor: pointer; }
+  .nav-parent:hover > .submenu, .nav-parent:focus-within > .submenu, .nav-parent.is-open > .submenu { display: block; }
+  :global(body) .site-header .nav-toggle { display: none; width: 44px; height: 44px; padding: 10px; color: #fff; background: transparent; border: 1px solid rgb(255 255 255 / 45%); box-shadow: none; cursor: pointer; }
   .nav-toggle > span:not(.sr-only) { display: block; height: 2px; margin: 5px 0; background: #fff; }
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
   .site-header :is(a,button):focus-visible { outline: 3px solid #fed647; outline-offset: 3px; }
   @media (max-width: 1024px) {
-    .site-header { min-height: 84px; padding: 0 24px; }
-    .site-logo { flex-basis: 70%; max-width: 70%; }
-    .site-logo img { width: min(100%, 220px); }
-    :global(body) .site-header .nav-toggle { display: block; flex: none; min-width: 44px; min-height: 44px; color: white; background: transparent; box-shadow: none; }
-    .primary-nav { position: absolute; top: 100%; right: 0; left: 0; display: none; padding: 1rem 1.5rem max(2rem,env(safe-area-inset-bottom)); max-height: calc(100vh - 84px); max-height: calc(100dvh - 84px); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; background: #79018c; }
+    :global(body) .site-header { height: 84px; min-height: 84px; padding: 0 24px; }
+    .site-logo img { height: 40px; }
+    :global(body) .site-header .nav-toggle { display: block; flex: none; }
+    .primary-nav { position: absolute; top: 100%; right: 0; left: 0; display: none; padding: 8px 24px max(24px, env(safe-area-inset-bottom)); max-height: calc(100dvh - 84px); overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; background: #79018c; }
     .primary-nav.is-open { display: block; }
     .primary-nav > ul { display: block; }
-    .primary-nav > ul > li { padding: .3rem 0; }
-    .primary-nav > ul > li > a { padding: .7rem 0; }
-    :global(body) .site-header .submenu-toggle { min-width: 44px; min-height: 44px; }
-    .submenu { position: static; width: auto; max-width: none; margin-top: .2rem; box-shadow: none; background: #160040; }
-    .nav-parent:hover .submenu { display: none; }
-    .nav-parent.is-open .submenu { display: block; }
+    .primary-nav > ul > li > a { height: auto; padding: 14px 0; }
+    .submenu { position: static; width: auto; max-width: none; margin: 0 0 8px; box-shadow: none; background: #160040; }
+    .nav-parent:hover > .submenu, .nav-parent:focus-within > .submenu { display: none; }
+    .nav-parent.is-open > .submenu { display: block; }
   }
 </style>
