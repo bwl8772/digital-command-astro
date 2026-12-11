@@ -3,6 +3,7 @@ import { set, useFormValue, type ArrayOfObjectsInputProps } from 'sanity'
 import type { convertLegacyPost } from '../lib/convert-legacy-post.mjs'
 
 type Preview = ReturnType<typeof convertLegacyPost> & { source: string }
+const manualReviewWarnings = new Set(['Historical jobs forecast requires editorial review', 'Inline text styling requires manual review'])
 
 /** Editor-triggered draft preparation. Nothing is published by this control. */
 export function ImportedPostInput(props: ArrayOfObjectsInputProps) {
@@ -11,13 +12,16 @@ export function ImportedPostInput(props: ArrayOfObjectsInputProps) {
   const sections = useFormValue(['sections'])
   const [preview, setPreview] = useState<Preview | null>(null)
   const [error, setError] = useState('')
+  const [acceptedReview, setAcceptedReview] = useState(false)
   const hasBody = Array.isArray(props.value) && props.value.length > 0
   const hasSections = Array.isArray(sections) && sections.length > 0
   const canPrepare = typeof legacyHtml === 'string' && legacyHtml.trim() && !hasBody && !hasSections && !props.readOnly
+  const canCopyForManualReview = !isMarketingPage && Boolean(preview?.warnings.length) && preview!.warnings.every(warning => manualReviewWarnings.has(warning))
 
   async function prepare() {
     if (!canPrepare || typeof legacyHtml !== 'string') return
     setError('')
+    setAcceptedReview(false)
     try {
       const { convertLegacyPost: convert } = await import('../lib/convert-legacy-post.mjs')
       // Astro already supplies the page h1. Keep imported page headings as h2.
@@ -30,7 +34,7 @@ export function ImportedPostInput(props: ArrayOfObjectsInputProps) {
   }
 
   function copyToDraft() {
-    if (!preview || preview.warnings.length || preview.source !== legacyHtml || hasBody || hasSections || props.readOnly) return
+    if (!preview || (preview.warnings.length > 0 && (!canCopyForManualReview || !acceptedReview)) || preview.source !== legacyHtml || hasBody || hasSections || props.readOnly) return
     props.onChange(set(preview.body))
     setPreview(null)
   }
@@ -43,8 +47,13 @@ export function ImportedPostInput(props: ArrayOfObjectsInputProps) {
       {preview && (preview.source !== legacyHtml ? <p role="status">The source changed. Check the article again.</p> : preview.warnings.length ? <div role="status">
         <p>Automatic conversion needs manual review:</p>
         <ul>{preview.warnings.map(warning => <li key={warning}>{warning}</li>)}</ul>
+        {canCopyForManualReview && <>
+          <p>{preview.warnings.includes('Inline text styling requires manual review') && 'Inline text styling will not be retained. '}{preview.warnings.includes('Historical jobs forecast requires editorial review') && 'Correct the historical forecast in the draft. '}The original HTML remains saved. Nothing is published by this action.</p>
+          <label><input type="checkbox" checked={acceptedReview} onChange={event => setAcceptedReview(event.currentTarget.checked)} /> I will correct and review these issues before publishing.</label>
+          <p><button type="button" disabled={!acceptedReview} onClick={copyToDraft}>Copy into draft for manual review</button></p>
+        </>}
       </div> : <div role="status">
-        <p>Text, link destinations and image sources passed the automated check. Visual and editorial review is still required.</p>
+        <p>Automated content checks passed. Review the formatting, images, links, and page layout before publishing.</p>
         <button type="button" onClick={copyToDraft}>Copy into draft for review</button>
       </div>)}
     </div>}

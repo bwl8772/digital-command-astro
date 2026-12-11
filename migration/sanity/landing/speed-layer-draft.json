@@ -1,0 +1,420 @@
+{
+  "_id": "drafts.wordpress.page.9386",
+  "_type": "marketingPage",
+  "title": "Speed Layer",
+  "path": "/speed-layer",
+  "sourceUrl": "https://digitalcommand.co/speed-layer/",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore the Speed Layer strategy for data flow, AI execution, and digital transformation.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Speed Up Your AI Strategy",
+      "introduction": "Overcome Data Drag. Move at the Speed of Digital. Drive AI Adoption.",
+      "size": "large",
+      "illustration": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/images/generated/speed-layer-v1.png",
+        "alt": ""
+      },
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get Started",
+        "href": "/consulting/"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "move",
+      "heading": "Move from Data Drag to Digital Dominance",
+      "body": [
+        {
+          "_key": "b644f9965608",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "The ",
+              "_key": "6f9935e55c8c"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Speed Layer",
+              "_key": "98493a403ac8"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " is a ",
+              "_key": "e666f315f7a2"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "strategic blend of technology, process, and data acumen",
+              "_key": "425bc0a8aef6"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " that removes delays, streamlines decisions, and enables AI-powered execution.",
+              "_key": "700d65ae41f6"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "6538e841f5ed",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "✅ Eliminates Latency in Decision-Making\n",
+              "_key": "f739b8de7771"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "578699c73131",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "✅ Unifies Data Across Teams for AI and Analytics\n",
+              "_key": "29edef17531e"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "cbcb5c49e206",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "✅ Transforms Digital Strategy into Execution\n",
+              "_key": "4c3f303fa6c5"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "535aa236a9a0",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "✅ Improves Agility in a Fast-Moving Market",
+              "_key": "216eb4095e90"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "workflow",
+      "heading": "From Data Bottlenecks to AI-Driven Execution",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "step-1",
+          "title": "Assess",
+          "description": "Your Current Data and Workflow Bottlenecks"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "step-2",
+          "title": "Design",
+          "description": "A Speed Layer Aligned with Your Business Goals"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "step-3",
+          "title": "Deploy",
+          "description": "AI, Automation, and Real-Time Analytics",
+          "link": {
+            "_type": "sectionLink",
+            "label": "See more",
+            "href": "/launchpad"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "step-4",
+          "title": "Train",
+          "description": "Your Teams to Leverage Data at the Right Speed"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "step-5",
+          "title": "Optimize",
+          "description": "And Scale for Future Growth"
+        }
+      ],
+      "link": {
+        "_type": "sectionLink",
+        "label": "Schedule a Consultation",
+        "href": "/contact/"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "audience",
+      "heading": "Who Needs to Move Faster?",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "audience-1",
+          "title": "🏢 Enterprise Leaders",
+          "description": "Struggling with slow decision-making"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "audience-2",
+          "title": "📊Data & AI Teams",
+          "description": "Seeking real-time insights for AI integration"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "audience-3",
+          "title": "🚀 Digital Transformation Executives",
+          "description": "Turning strategy into action"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "audience-4",
+          "title": "⚙️ Operations & IT Leaders",
+          "description": "Reducing inefficiencies & improving workflows"
+        }
+      ],
+      "link": {
+        "_type": "sectionLink",
+        "label": "Let's Start the Conversation",
+        "href": "/contact/"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "book",
+      "heading": "Master the Speed Layer & Digital Execution",
+      "body": [
+        {
+          "_key": "3d7c34f17c02",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Get ",
+              "_key": "09baabe71c97"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Dr. Brian Lambert’s",
+              "_key": "e2c2eb1c7fee"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " book, ",
+              "_key": "43aaed42f846"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "AI Lead",
+              "_key": "7a73faaa3881"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ", and learn how to ",
+              "_key": "b0790622de61"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "design, deploy, and lead AI-driven transformation",
+              "_key": "adb246846e24"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ".",
+              "_key": "0fde89ade960"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "b7c710f09644",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "✅ ",
+              "_key": "98c93625a7f8"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Eliminate data drag",
+              "_key": "70912488c3ac"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " and unlock real-time insights\n",
+              "_key": "d6d6fdbc0d8f"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "a0d5177d4260",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "✅ ",
+              "_key": "fd231899bc36"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Deploy a Speed Layer",
+              "_key": "c74d4e8d1fb6"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " to remove bottlenecks\n",
+              "_key": "51deae91383a"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "e5112c7d3486",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "✅ ",
+              "_key": "77c946a40891"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Integrate AI",
+              "_key": "5ae4e85085aa"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " into your decision-making\n",
+              "_key": "de90ebcc1ad7"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "fe78edf3e195",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "✅ ",
+              "_key": "bccffaff83fa"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Lead digital transformation",
+              "_key": "69bf4da24f5e"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " with confidence",
+              "_key": "5a9173dac25a"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ],
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/54bd46f1-12a5-4eaa-bad6-48d01357a5c7-1-738x1024.jpg",
+        "alt": ""
+      },
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get The Best Selling Book!",
+        "href": "https://drbrianlambert.com/ai-lead/"
+      }
+    }
+  ]
+}

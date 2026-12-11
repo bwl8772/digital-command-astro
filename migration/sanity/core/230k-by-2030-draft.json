@@ -1,0 +1,355 @@
+{
+  "_id": "drafts.preview.230k",
+  "_type": "marketingPage",
+  "title": "230k by 2030",
+  "path": "/230k-by-2030",
+  "sourceUrl": "https://digitalcommand.co/230k-by-2030",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore Digital Command’s goal of preparing 230,000 digital-ready workers by 2030.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "source-hero",
+      "heading": "Digital Command: 230k by 2030",
+      "introduction": "Digital Command is committed to training and activating 230,000 purple-collar (digital-ready workers) by 2030, unlocking a better digital future for all.",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/people-in-a-world-connection-technology-meeting.jpg",
+        "alt": ""
+      },
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "mission",
+      "heading": "To the future, and beyond",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "mission-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "mission-body-text",
+              "text": "The digital and AI age will be mastered by deploying human ingenuity for the greatest good and fullest potential.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/vr-3d-and-business-woman-with-earth-cyber-planet-or-holographic-world-or-overlay-in-office-virtu-1024x683.jpg",
+        "alt": "Person using virtual reality technology"
+      },
+      "imageSide": "right"
+    },
+    {
+      "_type": "imageGallerySection",
+      "_key": "digital-future",
+      "heading": "Digital future imagery",
+      "hideHeading": true,
+      "layout": "carousel",
+      "images": [
+        {
+          "_type": "figure",
+          "_key": "image-1",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/blonde-in-cyberpunk-glasses-plays-computer-games-fascinated-by-technology-and-the-virtual-world-.jpg",
+          "alt": ""
+        },
+        {
+          "_type": "figure",
+          "_key": "image-2",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/addicted-to-new-technologies.jpg",
+          "alt": ""
+        },
+        {
+          "_type": "figure",
+          "_key": "image-3",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/black-woman-manager-having-virtual-meeting-with-diverse-business-people-.jpg",
+          "alt": ""
+        },
+        {
+          "_type": "figure",
+          "_key": "image-4",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/sunrise-through-a-crystal-lensball-looking-to-a-brighter-future.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "mission-video",
+      "heading": "Multiplicative Collaboration: The Power of Teamwork in the AI Age",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "mission-video-video",
+          "title": "Multiplicative Collaboration: The Power of Teamwork in the AI Age",
+          "url": "https://www.youtube.com/watch?v=mhAyzWC_7bU"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "underserved",
+      "heading": "Empowering underserved populations",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "underserved-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "underserved-body-text",
+              "text": "Our initiative is dedicated to reaching individuals with barriers to employment, such as those with low digital literacy or low-income backgrounds. We tailor our programs to meet their specific needs, ensuring everyone has the opportunity to thrive in the digital economy.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "resilience",
+      "heading": "Promoting digital resilience",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "resilience-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "resilience-body-text",
+              "text": "We aim to equip participants with the skills necessary to adapt to technological changes and succeed in the digital age. Our programs foster digital resilience, empowering individuals to navigate and excel in a rapidly evolving digital landscape.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "equity",
+      "heading": "Digital equity and resilience",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "inclusive",
+          "title": "Inclusive programs",
+          "description": "Designed to meet the needs of underserved communities."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "accessibility",
+          "title": "Accessibility",
+          "description": "Focus on individuals with low digital literacy and low-income backgrounds."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "community",
+          "title": "Community support",
+          "description": "Building a supportive learning environment for all."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "adaptive",
+          "title": "Adaptive skills",
+          "description": "Training to handle technological changes effectively."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "career",
+          "title": "Career advancement",
+          "description": "Preparing individuals for future job markets."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "growth",
+          "title": "Sustainable growth",
+          "description": "Ensuring long-term success in the digital economy."
+        }
+      ],
+      "closing": "By focusing on these critical areas, we are committed to fostering a digitally inclusive and resilient workforce. Join us in bridging the digital divide and empowering tomorrow’s workforce."
+    },
+    {
+      "_type": "contentSection",
+      "_key": "future",
+      "heading": "A better 2030 for all",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "future-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "future-body-text",
+              "text": "Digital Command is building a once-in-a-generation community to equip and empower digital knowledge workers by unlocking their best selves and the best future for the global economy. This is only the beginning. Get involved—there’s much more to come! Our goal is to prepare 230,000 digital knowledge workers to navigate and shape a more efficient, innovative, and successful digital future.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Explore the Academy",
+        "href": "/digital-academy"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "future-video",
+      "heading": "The Cyberfused Organization: The Future of Workplaces",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "future-video-video",
+          "title": "The Cyberfused Organization: The Future of Workplaces",
+          "url": "https://www.youtube.com/watch?v=qnT6j3IoVsk"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "legislation",
+      "heading": "Digital Skills for Today’s Workforce Act",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "legislation-0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "legislation-0-text",
+              "text": "At Digital Command, we support the goals of the Digital Skills for Today’s Workforce Act and similar initiatives. Our mission aligns with efforts to enhance digital skills, promote digital equity, and foster resilience in the workforce.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "legislation-1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "legislation-1-text",
+              "text": "H.R. 8056 was introduced in the 118th Congress on April 17, 2024, and referred to the House Committee on Education and the Workforce. The proposal would have amended the Workforce Innovation and Opportunity Act to establish a digital skills at work grant program.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "legislation-2",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "legislation-2-text",
+              "text": "Its objectives included building digital skills among current and incoming workers, promoting digital equity, and fostering digitally resilient individuals and workforce development systems. The program areas below reflect Digital Command’s related approach.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "link": {
+        "_type": "sectionLink",
+        "label": "View the bill record",
+        "href": "https://www.congress.gov/bill/118th-congress/house-bill/8056"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "approach",
+      "heading": "Our approach",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "technologies",
+          "title": "Advanced learning technologies",
+          "description": "Utilizing AI-driven personalized learning platforms, virtual reality simulations, and online collaboration tools to enhance learning experiences."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "models",
+          "title": "Accelerated learning models",
+          "description": "Implementing evidence-based strategies like integrated education and training, bridge programs, and work-based learning programs."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "collaboration",
+          "title": "Industry collaboration",
+          "description": "Collaboration with educational institutions, non-profits, and businesses to create a comprehensive support network."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "resilience",
+          "title": "Digital resilience programs",
+          "description": "Helping participants become digitally resilient, equipping them with skills to adapt to technological changes and excel in the digital economy. Training includes problem-solving, critical thinking, and responsible digital citizenship."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "equity",
+          "title": "Digital equity initiatives",
+          "description": "Efforts are centered on reaching individuals with barriers to employment, such as low digital literacy or low-income backgrounds."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "educators",
+          "title": "Empowering educators",
+          "description": "Offering continuous professional development for instructors, focusing on new technologies and teaching methodologies."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "join",
+      "heading": "Ready to join us?",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "join-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "join-body-text",
+              "text": "Help build a better, more connected, brighter digital future.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Explore the Academy",
+        "href": "/digital-academy"
+      }
+    }
+  ]
+}

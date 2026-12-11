@@ -3,17 +3,30 @@ import { getBlogData, getTaxonomyPaths, POSTS_PER_PAGE } from '../lib/blog'
 import { getExportedDocuments } from '../lib/exported-content'
 import { CORE_PAGE_PATHS, normalizeSitePath } from '../lib/paths'
 import { getSitemapContentPaths } from '../lib/sanity'
+import { getCorePages } from '../lib/core-pages'
+import { loadLandingPagePreviews } from '../lib/landing-page-previews'
+import { readFileSync } from 'node:fs'
 
 export const GET: APIRoute = async ({ site }) => {
   if (!site) throw new Error('Set the Astro site URL before generating the sitemap.')
-  const systemPaths = new Set(['/404', '/500', '/3xx', '/digital-training'])
+  const systemPaths = new Set(['/404', '/500', '/3xx', '/digital-training', '/vector'])
   const paths = new Set<string>(CORE_PAGE_PATHS.filter((path) => !systemPaths.has(path)))
+  for (const page of await getCorePages()) {
+    if (page.seo?.noIndex || page.seo?.canonicalUrl) paths.delete(page.path)
+  }
   const documents = import.meta.env.CONTENT_SOURCE === 'export'
     ? getExportedDocuments()
     : await getSitemapContentPaths()
   for (const document of documents) {
     if (document.path === '/landing-page' && 'legacyHtml' in document && !document.legacyHtml.trim()) continue
     paths.add(normalizeSitePath(document.path))
+  }
+  if (import.meta.env.CONTENT_SOURCE === 'export') {
+    for (const preview of loadLandingPagePreviews(import.meta.env.LANDING_PAGE_PREVIEW_FILE, import.meta.env.LANDING_PAGE_PREVIEW_DIR)) paths.delete(preview.path)
+    if (import.meta.env.CONVERSION_PREVIEW_FILE) {
+      const preview = JSON.parse(readFileSync(import.meta.env.CONVERSION_PREVIEW_FILE, 'utf8')) as { posts?: Array<{ path?: string }> }
+      for (const post of preview.posts || []) if (post.path) paths.delete(normalizeSitePath(post.path))
+    }
   }
 
   const { posts, categories } = await getBlogData()

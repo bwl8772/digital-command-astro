@@ -4,6 +4,10 @@ export function videoEmbedUrl(value: string | null | undefined): string | null {
     if (url.protocol !== 'https:' && url.protocol !== 'http:') return null
     const host = url.hostname.toLowerCase().replace(/^www\./, '')
     const parts = url.pathname.split('/').filter(Boolean)
+    if (host === 'player.restream.io' && url.protocol === 'https:' && parts.length === 0) {
+      const token = url.searchParams.get('token')
+      return token && /^[a-f0-9]{32}$/i.test(token) ? `https://player.restream.io/?token=${token}` : null
+    }
     if (host === 'youtube.com' || host === 'm.youtube.com' || host === 'youtube-nocookie.com' || host === 'youtu.be') {
       const id = host === 'youtu.be' ? parts[0] : ['embed', 'shorts', 'live'].includes(parts[0]) ? parts[1] : url.searchParams.get('v')
       return id && /^[A-Za-z0-9_-]{11}$/.test(id) ? `https://www.youtube.com/embed/${id}` : null

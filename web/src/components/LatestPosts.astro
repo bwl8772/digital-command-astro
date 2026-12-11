@@ -1,0 +1,36 @@
+---
+import { getBlogData } from '../lib/blog'
+import { contentLink } from '../lib/content-link'
+import ArchiveImage from './ArchiveImage.astro'
+
+interface Props { heading?: string | null; limit?: number | null }
+const { heading = 'Latest posts', limit = 3 } = Astro.props
+const count = Math.min(6, Math.max(1, Number.isInteger(limit) ? Number(limit) : 3))
+const { posts } = await getBlogData()
+const latest = [...posts].sort((a, b) => (b.publishedAt || '').localeCompare(a.publishedAt || '')).slice(0, count)
+---
+<section class="latest-posts">
+  <div class="latest-inner">
+    <h2>{heading || 'Latest posts'}</h2>
+    {latest.length ? <ul class="latest-grid">
+      {latest.map(post => <li>
+        {post.imageUrl && <a href={contentLink(post.path)} tabindex="-1" aria-hidden="true"><ArchiveImage src={post.imageUrl} sizes="(max-width: 600px) calc(100vw - 2.5rem), (max-width: 900px) 50vw, 380px" /></a>}
+        <h3><a href={contentLink(post.path)}>{post.title}</a></h3>
+        {post.publishedAt && <time datetime={post.publishedAt}>{new Date(post.publishedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}</time>}
+      </li>)}
+    </ul> : <p>Explore articles on the Digital Command blog.</p>}
+    <a class="view-blog" href="/blog">View all posts</a>
+  </div>
+</section>
+<style>
+  .latest-posts { padding: clamp(3rem, 7vw, 6rem) 1.25rem; color: #160040; background: #f4eff8; }
+  .latest-inner { max-width: 72rem; margin-inline: auto; }
+  h2 { margin: 0 0 2rem; font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.12; }
+  .latest-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 2rem; margin: 0; padding: 0; list-style: none; }
+  li { min-width: 0; }
+  img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: .35rem; }
+  h3 { margin: 1rem 0 .5rem; font-size: 1.25rem; line-height: 1.3; }
+  h3 a, .view-blog { color: #79018c; }
+  time { font-size: .875rem; color: #57505d; }
+  .view-blog { display: inline-block; margin-top: 2rem; font-weight: 700; }
+</style>

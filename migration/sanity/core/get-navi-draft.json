@@ -1,0 +1,233 @@
+{
+  "_id": "drafts.preview.get-navi",
+  "_type": "marketingPage",
+  "title": "Prove One Workflow in 21 Days",
+  "path": "/get-navi",
+  "sourceUrl": "https://digitalcommand.co/get-navi",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore NAVI by GrowthIQ and Digital Command’s approach to proving AI value in a governed workflow.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Prove One Workflow in 21 Days — Then Scale with Confidence",
+      "introduction": "Digital Command helps companies apply NAVI by GrowthIQ to real workflows using approved production data inside a private, governed deployment — starting with a tightly scoped 21 Day Challenge.",
+      "size": "large",
+      "alignment": "center",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Ask about an AI readiness assessment",
+        "href": "/contact"
+      },
+      "secondaryLink": {
+        "_type": "sectionLink",
+        "label": "See how the 21 Day Challenge works",
+        "href": "#section-steps"
+      },
+      "brandImage": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2026/05/2500468_GrowthIQLogo_300DPI_121624.png",
+        "alt": "NAVI by GrowthIQ"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "execution",
+      "heading": "From curiosity to execution",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "execution-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "execution-body-text",
+              "text": "Most companies are not struggling because they lack access to AI. They’re struggling because they lack a practical path from curiosity to execution. Knowledge is fragmented across documents, calls, spreadsheets, and systems. Teams are experimenting with tools, but they still need a way to apply AI to real workflows using their own business context. Digital Command helps companies use NAVI by GrowthIQ to prove value quickly in a private, governed environment—then turn that proof into a repeatable rollout.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2026/05/Navi-Orchestrator-Visual-Final.jpg",
+        "alt": "NAVI workflow diagram"
+      },
+      "imageSide": "right"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "why",
+      "heading": "Why NAVI",
+      "introduction": "Five principles that separate real AI value from AI theater.",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "orchestration",
+          "title": "Orchestration over point AI",
+          "description": "NAVI is not just another chatbot. It connects company knowledge, workflows, legacy systems, AI tools, and business roles.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2026/04/navi-icon-orchestration.svg",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "private",
+          "title": "Private, company-specific AI",
+          "description": "The value is not generic internet AI. It’s grounded in the customer’s own business context, content, processes, and approved data.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2026/04/navi-icon-02-private.svg",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "proof",
+          "title": "Fast proof, low-risk entry",
+          "description": "The first step is not a broad transformation project. It’s a tightly scoped 21 Day Challenge.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2026/04/navi-icon-03-fastproof.svg",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "execution",
+          "title": "White-glove execution",
+          "description": "Buyers are not just purchasing access to technology. Digital Command provides planning, workflow selection, implementation, enablement, and adoption support.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2026/04/navi-icon-04-whiteglove.svg",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "outcomes",
+          "title": "Business outcomes, not AI theater",
+          "description": "We lead with specific use cases and measurable workflow value—not abstract AI transformation language.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2026/04/navi-icon-05-outcomes.svg",
+            "alt": ""
+          },
+          "imageStyle": "icon"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "platform",
+      "heading": "Powered by NAVI",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "platform-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "platform-body-text",
+              "text": "NAVI is a private, governed AI orchestration platform that helps companies apply AI to real business workflows using their own data—with Digital Command leading implementation and adoption.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2026/05/2500468_GrowthIQLogo_300DPI_121624.png",
+        "alt": "GrowthIQ logo"
+      },
+      "imageSide": "right"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "roles",
+      "heading": "What Digital Command delivers",
+      "introduction": "Digital Command works with GrowthIQ to help companies deploy AI in a way that is practical, controlled, and tied to real business outcomes.",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "growthiq",
+          "title": "GrowthIQ provides",
+          "description": "The NAVI platform, deployment model, and product expertise."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "digital-command",
+          "title": "Digital Command leads",
+          "description": "Implementation, workflow design, enablement, and adoption."
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "steps",
+      "heading": "How the 21 Day Challenge works",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "one",
+          "title": "1. Identify the right workflow",
+          "description": "We help you choose the first workflow where AI can create practical value quickly."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "two",
+          "title": "2. Prove value in a private environment",
+          "description": "We use approved production data in a governed deployment so the work is real, not theoretical."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "three",
+          "title": "3. Scale from pilot to production",
+          "description": "Once value is proven, we help turn the pilot into a broader rollout with implementation and enablement support."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "cta",
+      "heading": "Start with the first workflow worth proving",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "cta-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "cta-body-text",
+              "text": "If AI is on your radar but the right first move is still unclear, start with a focused conversation. Digital Command will help identify one workflow that can be evaluated in a private, governed environment using approved production data—and determine whether it is worth proving in 21 days.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "dark",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Ask about an AI readiness assessment",
+        "href": "/contact"
+      }
+    }
+  ]
+}

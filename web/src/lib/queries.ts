@@ -51,7 +51,10 @@ export const POSTS_QUERY = defineQuery(/* groq */ `
     "tagRefs": tags[]._ref,
     useSanityTags,
     heroImage { ${figureFields} },
-    legacyFeaturedImageUrl
+    legacyFeaturedImageUrl,
+    "hasStructuredBody": coalesce(count(body), 0) > 0,
+    "firstBodyImage": body[_type in ["figure", "importedFigure"]][0] { ${figureFields} },
+    "fallbackHtml": select(!defined(heroImage.asset) && coalesce(heroImage.sourceUrl, "") == "" && coalesce(legacyFeaturedImageUrl, "") == "" && coalesce(count(body), 0) == 0 => legacyHtml)
   }
 `)
 

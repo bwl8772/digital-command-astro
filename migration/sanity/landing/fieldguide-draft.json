@@ -1,0 +1,141 @@
+{
+  "_id": "drafts.wordpress.page.8584",
+  "_type": "marketingPage",
+  "title": "AI Lead Field Guide",
+  "path": "/fieldguide",
+  "sourceUrl": "https://digitalcommand.co/fieldguide/",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore the AI Lead Field Guide, a companion to Dr. Brian Lambert’s book with frameworks for AI and digital leadership.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "get the AI Lead Field Guide",
+      "eyebrow": "Master AI, Accelerate Transformation, Lead with Precision.",
+      "introduction": "Your roadmap to mastering AI, overcoming data challenges, and driving digital transformation.",
+      "size": "large",
+      "illustration": {
+        "_type": "figure",
+        "_key": "image-5",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/01/AI-Lead-Field-Guide-Cover_Page_001-791x1024.png",
+        "alt": "The AI Lead Field Guide cover"
+      },
+      "link": {
+        "_type": "sectionLink",
+        "label": "Download the Field Guide PDF",
+        "href": "/wp-content/uploads/2025/01/AI-Lead-playbook.pdf"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "overview",
+      "heading": "Overview",
+      "body": [
+        {
+          "_key": "b99e03613cd9",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "The ",
+              "_key": "0dbd7bd49161"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "AI Lead Field Guide",
+              "_key": "e57973e04e09"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " is your essential tool for navigating the complexities of modern digital leadership. Whether you're driving organizational change, optimizing infrastructure, or enhancing decision-making processes, this guide equips you with actionable insights and structured frameworks to succeed in today’s fast-paced AI-driven world.",
+              "_key": "933959ebb189"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "ac18a76f61cc",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "This field guide is the companion to the ",
+              "_key": "409f7c63a230"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "b6f28e94aa40"
+              ],
+              "text": "award winning book by Dr. Brian Lambert",
+              "_key": "9fb0c9832301"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "b6f28e94aa40",
+              "_type": "link",
+              "href": "https://drbrianlambert.com/ai-lead/",
+              "openInNewTab": true
+            }
+          ],
+          "_type": "block",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "_type": "imageGallerySection",
+      "_key": "gallery",
+      "heading": "Digital leadership in practice",
+      "images": [
+        {
+          "_type": "figure",
+          "_key": "image-0",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/01/entrepreneurs-working-with-digital-tablet-while-discussing-together-in-conference-room.jpg",
+          "alt": "Entrepreneurs working with digital tablet while discussing together in conference room"
+        },
+        {
+          "_type": "figure",
+          "_key": "image-1",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/01/checking-news-on-digital-tablet.jpg",
+          "alt": "Checking news on digital tablet"
+        },
+        {
+          "_type": "figure",
+          "_key": "image-2",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/12/shot-of-a-group-of-businesspeople-using-a-digital-tablets-during-a-conference.jpg",
+          "alt": "Shot of a group of businesspeople using a digital tablets during a conference"
+        },
+        {
+          "_type": "figure",
+          "_key": "image-3",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/01/speaker-talking-with-audience-on-stage-at-ai-conference.jpg",
+          "alt": "Speaker talking with audience on stage at AI conference"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "video",
+      "heading": "The AI Lead book launch",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "video-player",
+          "title": "The AI Lead: Master Data-Driven Success and Book Launch!",
+          "url": "https://www.youtube.com/live/fuXNeolA974?si=ibY-O_aP80BFKAOT"
+        }
+      ]
+    }
+  ]
+}

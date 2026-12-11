@@ -98,6 +98,9 @@ export type RichText = Array<
     } & VideoEmbed)
   | ({
       _key: string;
+    } & CalendarEmbed)
+  | ({
+      _key: string;
     } & ContentTable)
   | ({
       _key: string;
@@ -176,13 +179,29 @@ export type MarketingPage = {
   wordpressId?: number;
   sourceUrl?: string;
   seo?: Seo;
+  renderAsCorePage?: boolean;
   sections?: Array<
+    | ({
+        _key: string;
+      } & HeroSection)
     | ({
         _key: string;
       } & ContentSection)
     | ({
         _key: string;
       } & FeatureSection)
+    | ({
+        _key: string;
+      } & FaqSection)
+    | ({
+        _key: string;
+      } & LatestPostsSection)
+    | ({
+        _key: string;
+      } & ImageGallerySection)
+    | ({
+        _key: string;
+      } & CopyTemplateSection)
   >;
   body?: RichText;
   legacyHtml?: string;
@@ -204,13 +223,56 @@ export type Seo = {
   noIndex?: boolean;
 };
 
+export type CopyTemplateSection = {
+  _type: "copyTemplateSection";
+  heading: string;
+  introduction?: string;
+  template: string;
+  buttonLabel: string;
+};
+
+export type ImageGallerySection = {
+  _type: "imageGallerySection";
+  heading: string;
+  layout?: "grid" | "carousel";
+  hideHeading?: boolean;
+  images: Array<
+    {
+      _key: string;
+    } & Figure
+  >;
+};
+
+export type LatestPostsSection = {
+  _type: "latestPostsSection";
+  heading: string;
+  limit: number;
+};
+
+export type FaqSection = {
+  _type: "faqSection";
+  heading: string;
+  introduction?: string;
+  questions: Array<{
+    question: string;
+    answer: RichText;
+    _type: "faqItem";
+    _key: string;
+  }>;
+};
+
 export type FeatureSection = {
   _type: "featureSection";
   heading: string;
   introduction?: string;
+  closing?: string;
+  link?: SectionLink;
   items: Array<{
+    eyebrow?: string;
     title: string;
     description?: string;
+    image?: Figure;
+    imageStyle?: "icon" | "photo" | "portrait";
     link?: SectionLink;
     _type: "featureItem";
     _key: string;
@@ -228,9 +290,25 @@ export type ContentSection = {
   heading: string;
   body?: RichText;
   image?: Figure;
+  imageIsLink?: boolean;
   imageSide?: "right" | "left";
   tone?: "light" | "soft" | "dark";
   link?: SectionLink;
+};
+
+export type HeroSection = {
+  _type: "heroSection";
+  heading: string;
+  eyebrow?: string;
+  introduction?: string;
+  image?: Figure;
+  illustration?: Figure;
+  tone?: "dark" | "light";
+  size?: "compact" | "large";
+  alignment?: "left" | "center";
+  link?: SectionLink;
+  secondaryLink?: SectionLink;
+  brandImage?: Figure;
 };
 
 export type ListBoundary = {
@@ -255,6 +333,12 @@ export type ContentTable = {
   }>;
 };
 
+export type CalendarEmbed = {
+  _type: "calendarEmbed";
+  title: string;
+  calendarId: string;
+};
+
 export type VideoEmbed = {
   _type: "videoEmbed";
   title: string;
@@ -268,6 +352,9 @@ export type ImportedFigure = {
   sourceUrl: string;
   alt?: string;
   caption?: string;
+  linkHref?: string;
+  linkLabel?: string;
+  openInNewTab?: boolean;
 };
 
 export type SanityImageCrop = {
@@ -397,12 +484,18 @@ export type AllSanitySchemaTypes =
   | Author
   | MarketingPage
   | Seo
+  | CopyTemplateSection
+  | ImageGallerySection
+  | LatestPostsSection
+  | FaqSection
   | FeatureSection
   | SectionLink
   | ContentSection
+  | HeroSection
   | ListBoundary
   | ContentDivider
   | ContentTable
+  | CalendarEmbed
   | VideoEmbed
   | ImportedFigure
   | SanityImageCrop
@@ -451,7 +544,22 @@ export type ROUTABLE_CONTENT_BY_PATH_QUERY_RESULT =
           } & ContentSection)
         | ({
             _key: string;
+          } & CopyTemplateSection)
+        | ({
+            _key: string;
+          } & FaqSection)
+        | ({
+            _key: string;
           } & FeatureSection)
+        | ({
+            _key: string;
+          } & HeroSection)
+        | ({
+            _key: string;
+          } & ImageGallerySection)
+        | ({
+            _key: string;
+          } & LatestPostsSection)
       > | null;
     }
   | {
@@ -497,7 +605,7 @@ export type ROUTABLE_CONTENT_BY_PATH_QUERY_RESULT =
 
 // Source: ../web/src/lib/queries.ts
 // Variable: POSTS_QUERY
-// Query: *[_type == "post" && defined(path)] | order(publishedAt desc) {    _id,    wordpressId,    title,    path,    excerpt,    publishedAt,    "authorName": author->name,    "authorRef": author._ref,    "tagRefs": tags[]._ref,    useSanityTags,    heroImage {   alt,  caption,  sourceUrl,  asset->{ _id, url, metadata { lqip, dimensions } } },    legacyFeaturedImageUrl  }
+// Query: *[_type == "post" && defined(path)] | order(publishedAt desc) {    _id,    wordpressId,    title,    path,    excerpt,    publishedAt,    "authorName": author->name,    "authorRef": author._ref,    "tagRefs": tags[]._ref,    useSanityTags,    heroImage {   alt,  caption,  sourceUrl,  asset->{ _id, url, metadata { lqip, dimensions } } },    legacyFeaturedImageUrl,    "hasStructuredBody": coalesce(count(body), 0) > 0,    "firstBodyImage": body[_type in ["figure", "importedFigure"]][0] {   alt,  caption,  sourceUrl,  asset->{ _id, url, metadata { lqip, dimensions } } },    "fallbackHtml": select(!defined(heroImage.asset) && coalesce(heroImage.sourceUrl, "") == "" && coalesce(legacyFeaturedImageUrl, "") == "" && coalesce(count(body), 0) == 0 => legacyHtml)  }
 export type POSTS_QUERY_RESULT = Array<{
   _id: string;
   wordpressId: number | null;
@@ -523,6 +631,29 @@ export type POSTS_QUERY_RESULT = Array<{
     } | null;
   } | null;
   legacyFeaturedImageUrl: string | null;
+  hasStructuredBody: boolean | false;
+  firstBodyImage:
+    | {
+        alt: string | null;
+        caption: string | null;
+        sourceUrl: string;
+        asset: null;
+      }
+    | {
+        alt: string | null;
+        caption: string | null;
+        sourceUrl: string | null;
+        asset: {
+          _id: string;
+          url: string;
+          metadata: {
+            lqip: string | null;
+            dimensions: SanityImageDimensions | null;
+          } | null;
+        } | null;
+      }
+    | null;
+  fallbackHtml: string | null;
 }>;
 
 // Source: ../web/src/lib/queries.ts
@@ -545,7 +676,7 @@ export type ROUTABLE_CONTENT_PATHS_QUERY_RESULT = Array<
 declare global {
   interface SanityQueries {
     '\n  *[(_type == "marketingPage" || _type == "post") && path == $path && !(path in $corePaths)][0]{\n    _id,\n    _type,\n    title,\n    path,\n    excerpt,\n    publishedAt,\n    "authorName": author->name,\n    heroImage { \n  alt,\n  caption,\n  sourceUrl,\n  asset->{ _id, url, metadata { lqip, dimensions } }\n },\n    \n  seo {\n    title,\n    description,\n    canonicalUrl,\n    noIndex,\n    socialImage {\n      alt,\n      asset->{ _id, url }\n    }\n  }\n,\n    legacyHtml,\n    legacyFeaturedImageUrl,\n    body,\n    sections\n  }\n': ROUTABLE_CONTENT_BY_PATH_QUERY_RESULT;
-    '\n  *[_type == "post" && defined(path)] | order(publishedAt desc) {\n    _id,\n    wordpressId,\n    title,\n    path,\n    excerpt,\n    publishedAt,\n    "authorName": author->name,\n    "authorRef": author._ref,\n    "tagRefs": tags[]._ref,\n    useSanityTags,\n    heroImage { \n  alt,\n  caption,\n  sourceUrl,\n  asset->{ _id, url, metadata { lqip, dimensions } }\n },\n    legacyFeaturedImageUrl\n  }\n': POSTS_QUERY_RESULT;
+    '\n  *[_type == "post" && defined(path)] | order(publishedAt desc) {\n    _id,\n    wordpressId,\n    title,\n    path,\n    excerpt,\n    publishedAt,\n    "authorName": author->name,\n    "authorRef": author._ref,\n    "tagRefs": tags[]._ref,\n    useSanityTags,\n    heroImage { \n  alt,\n  caption,\n  sourceUrl,\n  asset->{ _id, url, metadata { lqip, dimensions } }\n },\n    legacyFeaturedImageUrl,\n    "hasStructuredBody": coalesce(count(body), 0) > 0,\n    "firstBodyImage": body[_type in ["figure", "importedFigure"]][0] { \n  alt,\n  caption,\n  sourceUrl,\n  asset->{ _id, url, metadata { lqip, dimensions } }\n },\n    "fallbackHtml": select(!defined(heroImage.asset) && coalesce(heroImage.sourceUrl, "") == "" && coalesce(legacyFeaturedImageUrl, "") == "" && coalesce(count(body), 0) == 0 => legacyHtml)\n  }\n': POSTS_QUERY_RESULT;
     '\n  *[(_type == "marketingPage" || _type == "post") && defined(path) && !(path in $corePaths)]{\n    _id,\n    _type,\n    path\n  }\n': ROUTABLE_CONTENT_PATHS_QUERY_RESULT;
   }
 }

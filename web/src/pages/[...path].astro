@@ -6,42 +6,63 @@ import PageSections from '../components/PageSections.astro'
 import HumanSitemap from '../components/HumanSitemap.astro'
 import { getExportedDocuments } from '../lib/exported-content'
 import { getHumanSitemapContent, getRoutableContentByPath, getRoutableContentPaths } from '../lib/sanity'
-import { isCorePagePath, normalizeSitePath, paramFromSitePath } from '../lib/paths'
+import { isCorePagePath, isReservedGeneratedPath, normalizeSitePath, paramFromSitePath } from '../lib/paths'
 import { normalizeLegacyHtml, removeSwitchDemoTestimonials } from '../lib/legacy-html'
 import { contentDescription } from '../lib/seo'
+import { contextualizeHistoricalForecast } from '../lib/historical-forecast'
 import { localizeWordPressAssets } from '../lib/wordpress-assets'
 import { readFileSync } from 'node:fs'
+import { previewFiles } from '../lib/preview-files'
+import { loadLandingPagePreviews } from '../lib/landing-page-previews'
 import type { MarketingPage } from '../sanity.types'
+import redirects from '../../vercel.json'
 
 export async function getStaticPaths() {
+  const redirectPaths = new Set(redirects.redirects.map(redirect => normalizeSitePath(redirect.source)))
   if (import.meta.env.CONTENT_SOURCE === 'export') {
     // Opt-in, local review only. Production Sanity builds never use this file.
     const previewFile = import.meta.env.CONVERSION_PREVIEW_FILE
     const preview = previewFile ? JSON.parse(readFileSync(previewFile, 'utf8')) as { posts: Array<{ id: string; path: string; body: unknown[] }> } : null
     const candidates = new Map(preview?.posts.map(post => [post.id, post]) || [])
+    const landingPages = loadLandingPagePreviews(import.meta.env.LANDING_PAGE_PREVIEW_FILE, import.meta.env.LANDING_PAGE_PREVIEW_DIR)
+    const landingByPath = new Map(landingPages.map(page => [page.path, page]))
+    const matchedLandings = new Set<string>()
     const documents = getExportedDocuments().map((doc) => {
       const candidate = doc._type === 'post' && doc.wordpressId != null ? candidates.get(`wordpress.post.${doc.wordpressId}`) : null
       if (candidate && candidate.path !== doc.path) throw new Error(`Conversion preview path mismatch for ${candidate.id}`)
-      return { params: { path: paramFromSitePath(doc.path) }, props: { doc: candidate ? { ...doc, body: candidate.body } : doc } }
+      const landing = landingByPath.get(doc.path)
+      if (landing) {
+        if (doc._type !== 'marketingPage') throw new Error(`Landing-page preview conflicts with a post: ${doc.path}`)
+        if (doc.wordpressId == null || landing._id !== `drafts.wordpress.page.${doc.wordpressId}`) throw new Error(`Landing-page preview document ID does not match the exported page: ${doc.path}`)
+        matchedLandings.add(doc.path)
+        return { params: { path: paramFromSitePath(doc.path) }, props: { doc: { ...doc, title: landing.title, sections: landing.sections, seo: { ...landing.seo, noIndex: true } } } }
+      }
+      return { params: { path: paramFromSitePath(doc.path) }, props: { doc: candidate ? { ...doc, body: candidate.body, seo: { noIndex: true } } : doc } }
     })
-    const academyPreviewFile = import.meta.env.ACADEMY_PREVIEW_FILE
-    if (!academyPreviewFile) return documents
-    const draft = JSON.parse(readFileSync(academyPreviewFile, 'utf8')) as MarketingPage
-    if (draft._type !== 'marketingPage' || !draft._id?.startsWith('drafts.') || !draft.path || draft.path !== normalizeSitePath(draft.path) || isCorePagePath(draft.path) || !draft.title || !Array.isArray(draft.sections) || !draft.sections.length) {
-      throw new Error('Academy preview must be a draft marketing page with a non-core canonical path, title, and sections.')
-    }
-    if (documents.some(({ props }) => props.doc.path === draft.path)) throw new Error(`Academy preview route collides with exported content: ${draft.path}`)
-    return [...documents, { params: { path: paramFromSitePath(draft.path) }, props: { doc: {
-      _type: 'marketingPage' as const, title: draft.title, path: draft.path,
-      wordpressId: null, excerpt: '', publishedAt: null, legacyHtml: '', imageUrl: null,
-      sections: draft.sections, seo: { title: draft.seo?.title, description: draft.seo?.description, noIndex: true },
-    } } }]
+    for (const landing of landingPages) if (!matchedLandings.has(landing.path)) throw new Error(`Landing-page preview has no matching exported page: ${landing.path}`)
+    const files = previewFiles(import.meta.env.ACADEMY_PREVIEW_FILE, import.meta.env.ACADEMY_PREVIEW_DIR)
+    const seen = new Set(documents.map(({ props }) => props.doc.path))
+    const academy = files.map(file => {
+      const draft = JSON.parse(readFileSync(file, 'utf8')) as MarketingPage
+      if (draft._type !== 'marketingPage' || !draft._id?.startsWith('drafts.') || !draft.path || draft.path !== normalizeSitePath(draft.path) || isCorePagePath(draft.path) || isReservedGeneratedPath(draft.path) || redirectPaths.has(draft.path) || !draft.title || !Array.isArray(draft.sections) || !draft.sections.length) {
+        throw new Error(`Academy preview ${file} must be a draft marketing page with a non-core canonical path, title, and sections.`)
+      }
+      if (seen.has(draft.path)) throw new Error(`Academy preview route collides with another page: ${draft.path}`)
+      seen.add(draft.path)
+      return { params: { path: paramFromSitePath(draft.path) }, props: { doc: {
+        _type: 'marketingPage' as const, title: draft.title, path: draft.path,
+        wordpressId: null, excerpt: '', publishedAt: null, legacyHtml: '', imageUrl: null,
+        sections: draft.sections, seo: { title: draft.seo?.title, description: draft.seo?.description, noIndex: true },
+      } } }
+    })
+    return [...documents, ...academy]
   }
   const routes = await getRoutableContentPaths()
   if (!routes.length) throw new Error('Sanity has no published landing pages or posts. Import and verify the WordPress content before building, or use CONTENT_SOURCE=export for an offline preview.')
   const seen = new Set<string>()
   return Promise.all(routes.map(async (route) => {
     const path = normalizeSitePath(route.path)
+    if (isReservedGeneratedPath(path) || redirectPaths.has(path)) throw new Error(`Sanity route conflicts with a generated page or redirect: ${path}`)
     if (seen.has(path)) throw new Error(`Duplicate Sanity route: ${path}`)
     seen.add(path)
     const content = await getRoutableContentByPath(path)
@@ -67,7 +88,7 @@ const hasSections = doc?._type === 'marketingPage' && sections.length > 0
 const useSitemapFallback = doc?.path === '/sitemap' && !hasSections && !hasBody && !legacyHtml.trim()
 const emptyLandingPage = doc?.path === '/landing-page' && !hasSections && !hasBody && !legacyHtml.trim()
 const sectionDescription = hasSections ? sections.flatMap(section => 'introduction' in section && section.introduction ? [section.introduction] : []).find(Boolean) : undefined
-const description = doc && (emptyLandingPage ? 'Explore Digital Command resources and training while this page is being prepared.' : descriptionOverrides[doc.path] || contentDescription(doc.title, sectionDescription || doc.excerpt, hasSections ? undefined : doc.legacyHtml, hasSections ? sections.flatMap(section => 'body' in section && Array.isArray(section.body) ? section.body : []) : 'body' in doc ? doc.body : undefined))
+const description = doc && (emptyLandingPage ? 'Explore Digital Command resources and training while this page is being prepared.' : descriptionOverrides[doc.path] || contentDescription(doc.title, sectionDescription || (doc.excerpt ? contextualizeHistoricalForecast(doc.excerpt) : doc.excerpt), hasSections ? undefined : doc.legacyHtml, hasSections ? sections.flatMap(section => 'body' in section && Array.isArray(section.body) ? section.body : []) : 'body' in doc ? doc.body : undefined))
 const editorialSeo = doc && 'seo' in doc ? doc.seo : null
 const pageSeo = emptyLandingPage ? { ...(editorialSeo || {}), noIndex: true } : editorialSeo
 const sitemapEntries = useSitemapFallback
@@ -83,14 +104,15 @@ const sitemapEntries = useSitemapFallback
   </BaseLayout>
 ) : (
   <BaseLayout title={doc.title} description={description} image={doc.imageUrl} seo={pageSeo} socialType={doc._type === 'post' ? 'article' : 'website'}>
+    <main>
     <article class:list={['content-page', doc._type === 'post' ? 'blog-post' : 'marketing-page']}>
-      <header class:list={['page-hero', doc.imageUrl && 'has-image']} style={doc.imageUrl ? `--hero-image: url('${doc.imageUrl}')` : undefined}>
+      {sections[0]?._type !== 'heroSection' && <header class:list={['page-hero', doc.imageUrl && 'has-image']} style={doc.imageUrl ? `--hero-image: url('${doc.imageUrl}')` : undefined}>
         <p class="eyebrow">{doc._type === 'post' ? 'Digital Command Blog' : 'Digital Command'}</p>
         <h1>{doc.title}</h1>
         {doc._type === 'post' && doc.publishedAt && (
           <p class="meta">{new Date(doc.publishedAt).toLocaleDateString('en-US')}</p>
         )}
-      </header>
+      </header>}
       {hasSections ? <PageSections sections={sections} /> : <div class="content-shell">
         {useSitemapFallback ? (
           <HumanSitemap entries={sitemapEntries} />
@@ -103,6 +125,7 @@ const sitemapEntries = useSitemapFallback
         )}
       </div>}
     </article>
+    </main>
   </BaseLayout>
 )}
 

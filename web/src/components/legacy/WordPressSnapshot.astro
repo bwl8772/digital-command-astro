@@ -1,5 +1,5 @@
 ---
-import { labelSnapshotVideoLinks, markDisconnectedSnapshotForms, normalizeKnownExternalLinks, primeElementorMotion, repairLegacyEmbeds, uniqueSnapshotFormFields } from '../../lib/legacy-html'
+import { labelSnapshotVideoLinks, markDisconnectedSnapshotForms, normalizeKnownExternalLinks, primeElementorMotion, repairLegacyEmbeds, replaceDefaultElementorVideoLinks, uniqueSnapshotFormFields } from '../../lib/legacy-html'
 import SiteHeader from '../SiteHeader.astro'
 import { scopeImportedThemeStyles } from '../../lib/scope-imported-styles'
 import { stripSnapshotHeader } from '../../lib/strip-snapshot-header'
@@ -7,6 +7,7 @@ import { usesOverlayHeader } from '../../data/navigation'
 import { isCorePagePath } from '../../lib/paths'
 import { absoluteSocialImage, robotsDirective, snapshotSocialImage } from '../../lib/seo'
 import { localizeWordPressAssets } from '../../lib/wordpress-assets'
+import { contextualizeHistoricalForecast } from '../../lib/historical-forecast'
 interface Snapshot {
   source: string
   path: string
@@ -42,7 +43,11 @@ const renderedBody = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLega
   '/wp-content/uploads/2024/10/Allan-Mills2.png',
 )).replace(
   /<a\b[^>]*\bhref=["']https?:\/\/(?:www\.)?wordpress-1565623-6085193\.cloudwaysapps\.com\/certifications\/?["'][^>]*>[\s\S]*?<\/a>/gi,
-  '',
+  (link) => link
+    .replace(/href=(["'])[^"']+\1/i, 'href="/contact"')
+    .replace(/\s+target=(["'])[^"']*\1/i, '')
+    .replace(/\s+rel=(["'])[^"']*\1/i, '')
+    .replace(/View Certifications/i, 'Ask about certifications'),
 ).replace(
   /href=(["'])https?:\/\/learn\.wordpress-1565623-6085193\.cloudwaysapps\.com([^"']*)\1/gi,
   (_original, quote, path) => `href=${quote}https://learn.digitalcommand.co${path}${quote}`,
@@ -55,16 +60,29 @@ const renderedBody = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLega
       : original
   },
 ))))
+const bodyWithVideoLinks = replaceDefaultElementorVideoLinks(renderedBody)
 const bodyWithContactFallback = page.path === '/contact'
-  ? renderedBody.replace(/(<form\b(?=[^>]*\bid=["']contact_us["'])[^>]*>)/i, '$1<p class="dc-contact-fallback">This form is temporarily unavailable. You can <a href="mailto:info@digitalcommand.co">email Digital Command</a> or <a href="https://drbrianlambert.com/contact/">contact Brian Lambert</a> instead.</p>')
-  : renderedBody
+  ? bodyWithVideoLinks.replace(/(<form\b(?=[^>]*\bid=["']contact_us["'])[^>]*>)/i, '$1<p class="dc-contact-fallback">This form is temporarily unavailable. You can <a href="mailto:info@digitalcommand.co">email Digital Command</a> or <a href="https://drbrianlambert.com/contact/">contact Brian Lambert</a> instead.</p>')
+  : bodyWithVideoLinks
 const bodyWithoutEmptyFaqParagraphs = page.path === '/faq'
   ? bodyWithContactFallback.replace(/<p>\s*(?:&nbsp;|&#160;|\u00a0)\s*<\/p>/gi, '')
   : bodyWithContactFallback
 const bodyWithCorrectedCopy = page.path === '/solutions'
   ? bodyWithoutEmptyFaqParagraphs.replaceAll('prioritizing effforts', 'prioritizing efforts')
   : bodyWithoutEmptyFaqParagraphs
-const body = primeElementorMotion(stripSnapshotHeader(markDisconnectedSnapshotForms(normalizeKnownExternalLinks(bodyWithCorrectedCopy))))
+// These two captured images are decorative chevron rules, not content images.
+const bodyWithDecorativeImages = page.path === '/launchpad'
+  ? bodyWithCorrectedCopy.replace(/<img\b(?=[^>]*\b(?:data-)?src=["'][^"']*\/Picture[47]\.png["'])[^>]*>/gi, (image) => image
+    .replace(/\balt=["'][^"']*["']/i, 'alt=""')
+    .replace(/\s+title=["'][^"']*["']/i, ''))
+  : bodyWithCorrectedCopy
+const bodyWithCurrentContext = page.path === '/' ? contextualizeHistoricalForecast(bodyWithDecorativeImages) : bodyWithDecorativeImages
+const snapshotBody = primeElementorMotion(stripSnapshotHeader(markDisconnectedSnapshotForms(normalizeKnownExternalLinks(bodyWithCurrentContext))))
+// The Launchpad snapshot already contains a <main>. Most snapshots instead use
+// #content; mark that container so the footer remains outside the landmark.
+const body = /<main(?:\s|>)/i.test(snapshotBody)
+  ? snapshotBody
+  : snapshotBody.replace(/<div\b(?=[^>]*\bid=["']content["'])/i, '<div role="main"')
 ---
 
 <!doctype html>
@@ -373,6 +391,7 @@ const body = primeElementorMotion(stripSnapshotHeader(markDisconnectedSnapshotFo
   </head>
   <body class={page.bodyClass} data-snapshot-source={page.source} data-page-path={page.path}>
     <SiteHeader overlay={usesOverlayHeader(page.path)} />
+    <span class="dc-skip-target" id="dc-main-content" tabindex="-1"></span>
     {page.path === '/faq' && <h1 class="dc-visually-hidden">Frequently Asked Questions</h1>}
     <Fragment set:html={body} />
     <script is:inline>
@@ -740,9 +759,13 @@ const body = primeElementorMotion(stripSnapshotHeader(markDisconnectedSnapshotFo
             slide.classList.toggle('swiper-slide-active', index === current)
             slide.classList.toggle('swiper-slide-next', index === current + 1)
             slide.classList.toggle('swiper-slide-prev', index === current - 1)
+            const visible = index >= current && index < current + perView
+            slide.toggleAttribute('inert', !visible)
+            slide.setAttribute('aria-hidden', String(!visible))
           }
 
           if (pagination) {
+            const restorePaginationFocus = pagination.contains(document.activeElement)
             pagination.innerHTML = ''
             for (let index = 0; index <= maximum; index += 1) {
               const bullet = document.createElement('button')
@@ -757,6 +780,7 @@ const body = primeElementorMotion(stripSnapshotHeader(markDisconnectedSnapshotFo
               })
               pagination.append(bullet)
             }
+            if (restorePaginationFocus) pagination.querySelector('button[aria-current="true"]')?.focus({ preventScroll: true })
           }
 
           previous?.classList.toggle('swiper-button-disabled', current === 0)
@@ -786,6 +810,7 @@ const body = primeElementorMotion(stripSnapshotHeader(markDisconnectedSnapshotFo
         if (settings.autoplay === 'yes' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
           const delay = numberSetting(settings.autoplay_speed, 5000)
           const startAutoplay = () => {
+            if (widget.matches(':hover') || widget.contains(document.activeElement)) return
             if (autoplayTimer !== null) window.clearInterval(autoplayTimer)
             autoplayTimer = window.setInterval(() => move(1), delay)
           }
@@ -793,10 +818,10 @@ const body = primeElementorMotion(stripSnapshotHeader(markDisconnectedSnapshotFo
             if (autoplayTimer !== null) window.clearInterval(autoplayTimer)
             autoplayTimer = null
           }
-          viewport.addEventListener('mouseenter', stopAutoplay)
-          viewport.addEventListener('mouseleave', startAutoplay)
-          viewport.addEventListener('focusin', stopAutoplay)
-          viewport.addEventListener('focusout', startAutoplay)
+          widget.addEventListener('mouseenter', stopAutoplay)
+          widget.addEventListener('mouseleave', startAutoplay)
+          widget.addEventListener('focusin', stopAutoplay)
+          widget.addEventListener('focusout', () => window.setTimeout(startAutoplay, 0))
           startAutoplay()
         }
 

@@ -1,0 +1,227 @@
+{
+  "_id": "drafts.preview.contact",
+  "_type": "marketingPage",
+  "title": "Contact Digital Command",
+  "path": "/contact",
+  "sourceUrl": "https://digitalcommand.co/contact",
+  "seo": {
+    "_type": "seo",
+    "description": "Contact Digital Command about digital skills, AI leadership, and transformation support.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Digital Command: Contact",
+      "introduction": "We value your feedback and questions. Contact us today, and let’s figure it out together!",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/man-working-late-remotely-at-home.jpg",
+        "alt": ""
+      },
+      "size": "compact"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "ways",
+      "heading": "Keep connected",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "email",
+          "title": "Email",
+          "description": "info@digitalcommand.co",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Email Digital Command",
+            "href": "mailto:info@digitalcommand.co"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "phone",
+          "title": "Phone",
+          "description": "+1 980.202.2906",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Call Digital Command",
+            "href": "tel:+19802022906"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "location",
+          "title": "Digitally distributed",
+          "description": "Charlotte, Atlanta, Tampa, United States, and around the globe."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "mission",
+      "heading": "Master change. Lead with command.",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "mission-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "mission-body-text",
+              "text": "Digital First, Job Second—that’s our belief at Digital Command. We’re here to empower you with the skills and insights to not just adapt but thrive in a world led by AI and digital transformation. Ready to take command of your digital future? We’re here to help.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "connect",
+      "heading": "Let’s get in touch",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "connect-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "connect-body-text",
+              "text": "At Digital Command, we believe that change is inevitable, but mastering it is optional. Our mission is to guide leaders, teams, and individuals through their digital transformation journey with confidence and clarity. Whether you’re curious about our courses, need guidance for your company’s digital strategy, or want to learn how to overcome barriers to transformation, our team is ready to connect with you.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "help",
+      "heading": "How can we help you?",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "courses",
+          "title": "Interested in our courses?",
+          "description": "Explore our tailored programs that put Digital First. Our courses are designed to help you master change and gain the confidence to lead in the AI-driven economy.",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Explore courses",
+            "href": "https://learn.digitalcommand.co/courses"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "transformation",
+          "title": "Ready for digital transformation?",
+          "description": "Whether you’re a business leader looking to equip your team or an individual eager to elevate your skills, we provide actionable insights and tools to empower your digital journey."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "barriers",
+          "title": "Facing barriers in digital adoption?",
+          "description": "Need help overcoming “tangles” that hold back your team? Our specialists are ready to help you break free from barriers that prevent innovation and progress."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "questions",
+      "heading": "Want to explore or figure it out together?",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "questions-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "questions-body-text",
+              "text": "We know that navigating digital transformation can feel overwhelming. Our experts are here to provide you with personalized advice on seamlessly integrating digital solutions into your business.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft",
+      "link": {
+        "_type": "sectionLink",
+        "label": "View FAQs",
+        "href": "/faq"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "why",
+      "heading": "Why choose Digital Command?",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "digital",
+          "title": "Digital First, Job Second",
+          "description": "We prioritize digital mastery to help future-proof careers and businesses, challenging outdated norms and putting technology at the forefront of growth."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "leaders",
+          "title": "Empowering leaders and individuals",
+          "description": "Whether you’re an executive or just starting your career, we help you lead with command—using AI, digital tools, and a mindset of growth to drive success."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "tangles",
+          "title": "Overcome the five tangles",
+          "description": "Don’t let cognitive barriers like indecision, fear of failure, or procrastination stop you. Our programs are designed to help you recognize and overcome these “tangles,” ensuring you stay unstuck in times of change."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "expertise",
+          "title": "Trustworthy and proven expertise",
+          "description": "Led by Brian Lambert, a thought leader in AI and digital transformation, we bring practical, data-backed strategies that empower you to master change with command and purpose."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "guide",
+      "heading": "Mastering the Digital Shift",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "guide-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "guide-body-text",
+              "text": "Explore the Digital Command guide to the digital shift.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/11/Ebook-Mastering-the-Digital-Shift-Landing-Page-1024x576.png",
+        "alt": "Mastering the Digital Shift guide"
+      },
+      "imageSide": "right",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get the guide",
+        "href": "https://learn.digitalcommand.co/shift"
+      },
+      "imageIsLink": true
+    }
+  ]
+}

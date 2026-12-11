@@ -1,0 +1,105 @@
+{
+  "projectId": "qkuizxl3",
+  "dataset": "production",
+  "capturedAt": "2026-12-11T10:09:51.763Z",
+  "sources": [
+    {
+      "file": "ai-readiness-draft.json",
+      "id": "wordpress.page.9646",
+      "path": "/ai-readiness",
+      "revision": "dnRhQwSpy2LDQOiitUfCIs",
+      "htmlSha256": "e2d299f46e424da0e5822c361cd53f13072b10a8e8f0fd475449822f959c69af"
+    },
+    {
+      "file": "calendar-draft.json",
+      "id": "wordpress.page.8362",
+      "path": "/calendar",
+      "revision": "dnRhQwSpy2LDQOiitUfCIs",
+      "htmlSha256": "cf8cdac3e6d99eb9928751f8758ba6890e88a43b100c8e195b1a58c87ca5f06b"
+    },
+    {
+      "file": "capabilities-draft.json",
+      "id": "wordpress.page.8437",
+      "path": "/capabilities",
+      "revision": "dnRhQwSpy2LDQOiitUfCIs",
+      "htmlSha256": "db505b254f7c38da178b84d123746044c8731ade068387b229d5494d4862f43b"
+    },
+    {
+      "file": "climb-draft.json",
+      "id": "wordpress.page.8964",
+      "path": "/climb",
+      "revision": "dnRhQwSpy2LDQOiitUfCIs",
+      "htmlSha256": "d05671128142429be4d8527b158060bdf83060738a1d11bf67307d197af011bc"
+    },
+    {
+      "file": "datadrag-draft.json",
+      "id": "wordpress.page.9418",
+      "path": "/datadrag",
+      "revision": "dnRhQwSpy2LDQOiitUfCIs",
+      "htmlSha256": "ec9f8a20a2029ca6447dcfcd8b18656084dc991e361c50bd444160af0132052a"
+    },
+    {
+      "file": "expense-draft.json",
+      "id": "wordpress.page.8110",
+      "path": "/expense",
+      "revision": "dnRhQwSpy2LDQOiitUfCIs",
+      "htmlSha256": "119a3537430a8e1110154aef8d38dc09cd025d75eac1be52b7716275b2fa4f88"
+    },
+    {
+      "file": "fieldguide-draft.json",
+      "id": "wordpress.page.8584",
+      "path": "/fieldguide",
+      "revision": "dnRhQwSpy2LDQOiitUfCIs",
+      "htmlSha256": "377da2b8f7cf6502328faa107cb2cd90971707af0f5fe55a9ed9a84aeb92156b"
+    },
+    {
+      "file": "getting-started-with-ai-draft.json",
+      "id": "wordpress.page.9747",
+      "path": "/getting-started-with-ai",
+      "revision": "dnRhQwSpy2LDQOiitUfCIs",
+      "htmlSha256": "dd8d83b33475361ea72f9ee8cf517e7196e06c2ef0232adca768c23f3fc88368"
+    },
+    {
+      "file": "lead-draft.json",
+      "id": "wordpress.page.8781",
+      "path": "/lead",
+      "revision": "dnRhQwSpy2LDQOiitUfCIs",
+      "htmlSha256": "b910eded9f28db25d1527d2055d9b97b152c0842e0954725671d4137c45da729"
+    },
+    {
+      "file": "live-draft.json",
+      "id": "wordpress.page.6752",
+      "path": "/live",
+      "revision": "dnRhQwSpy2LDQOiitUfCIs",
+      "htmlSha256": "f8c2ba4ad7af7163c505d5f0596ff8c0e3e28fc0a445c099ef24a85b316134e1"
+    },
+    {
+      "file": "privacy-policy-draft.json",
+      "id": "wordpress.page.3",
+      "path": "/privacy-policy",
+      "revision": "dnRhQwSpy2LDQOiitUfCIs",
+      "htmlSha256": "8055d73a6645db98d805ebacc2c8ecce7fa85cd3fd6770225f89ddb04f8babfd"
+    },
+    {
+      "file": "speed-layer-draft.json",
+      "id": "wordpress.page.9386",
+      "path": "/speed-layer",
+      "revision": "dnRhQwSpy2LDQOiitUfCIs",
+      "htmlSha256": "e3ddd29ff37dbf15370fe43076bbfa576fe7a57fe46de1af5292bf516fea699c"
+    },
+    {
+      "file": "switch-draft.json",
+      "id": "wordpress.page.9028",
+      "path": "/switch",
+      "revision": "dnRhQwSpy2LDQOiitUfCIs",
+      "htmlSha256": "3c618d76397ab596a973a7f3e5f1e3a031a5048e6a06f53690f2b337d2347a16"
+    },
+    {
+      "file": "terms-draft.json",
+      "id": "wordpress.page.3929",
+      "path": "/terms",
+      "revision": "dnRhQwSpy2LDQOiitUfCIs",
+      "htmlSha256": "83509b1cb1eba83ef4b3bb7933b93ca7ff7e47ccdb847958a2b9542a4d52d15d"
+    }
+  ]
+}

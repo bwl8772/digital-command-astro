@@ -13,7 +13,9 @@
     "preview:live-posts": "node --env-file=.env scripts/preview-post-conversion.mjs --live",
     "audit:post-preview": "node scripts/audit-post-preview.mjs",
     "test:imported-post-input": "node scripts/test-imported-post-input.mjs",
-    "test:prepared-sections-input": "node scripts/test-prepared-sections-input.mjs"
+    "test:prepared-sections-input": "node scripts/test-prepared-sections-input.mjs",
+    "check:landing-sources": "node --env-file=.env scripts/check-landing-sources.mjs",
+    "inventory:routes": "node --env-file=.env scripts/inventory-live-routes.mjs"
   },
   "engines": {
     "node": ">=24.22.1 <25"

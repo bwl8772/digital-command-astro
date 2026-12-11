@@ -1,0 +1,32 @@
+{
+  "/academy-assets/147b872b345cd49c2414b2ea83565ca2.png": [
+    {
+      "src": "/academy-assets/responsive/147b872b345cd49c2414b2ea83565ca2-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/academy-assets/responsive/147b872b345cd49c2414b2ea83565ca2-1410.webp",
+      "width": 1410
+    }
+  ],
+  "/academy-assets/68f0af87322b9b92c9aef1bd85c03847.png": [
+    {
+      "src": "/academy-assets/responsive/68f0af87322b9b92c9aef1bd85c03847-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/academy-assets/responsive/68f0af87322b9b92c9aef1bd85c03847-1728.webp",
+      "width": 1728
+    }
+  ],
+  "/academy-assets/a10f798c86fdc07b96b25f9bbaa68494.png": [
+    {
+      "src": "/academy-assets/responsive/a10f798c86fdc07b96b25f9bbaa68494-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/academy-assets/responsive/a10f798c86fdc07b96b25f9bbaa68494-1264.webp",
+      "width": 1264
+    }
+  ]
+}

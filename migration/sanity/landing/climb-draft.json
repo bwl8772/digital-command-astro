@@ -1,0 +1,474 @@
+{
+  "_id": "drafts.wordpress.page.8964",
+  "_type": "marketingPage",
+  "title": "Climb Higher",
+  "path": "/climb",
+  "sourceUrl": "https://digitalcommand.co/climb/",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore the Climb Path, digital skills resources, and opportunities to grow in your role.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Elevate Your Career Today!",
+      "eyebrow": "Climb Higher",
+      "introduction": "Become a go-to leader in your field by mastering critical AI and digital skills.",
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "journey",
+      "heading": "Your Climb Journey",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "journey-copy",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "journey-copy-text",
+              "marks": [],
+              "text": "This is your personal Climb Journey microsite. Revisit anytime to find tools, resources, and pathways to help you excel in your role."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "steps",
+      "heading": "How to Climb",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "step-1",
+          "title": "Step 1:",
+          "description": "Identify skill gaps and opportunities to improve."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "step-2",
+          "title": "Step 2:",
+          "description": "Complete certifications for advanced skills."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "step-3",
+          "title": "Step 3:",
+          "description": "Showcase your expertise to unlock new opportunities."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "path",
+      "heading": "You’ve built a strong foundation — now it’s time to climb higher. 🚀",
+      "body": [
+        {
+          "_key": "d1686675343a",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "The Climb Path is for professionals who are ready to level up their digital fluency and enhance their current role with future-proof skills. Whether you’re looking to automate workflows, leverage AI, or sharpen your data-driven decision-making, this path equips you with real-world strategies to stay competitive.",
+              "_key": "414f6f03f929"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "da874fc53483",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Through structured missions, hands-on learning, and AI-driven support, you’ll gain the confidence to navigate digital transformation, boost productivity, and position yourself as an expert in your field..",
+              "_key": "097efa92cd87"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "toolkit",
+      "heading": "Your Toolkit for Success",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "tool-1",
+          "title": "Certifications for digital fluency.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/consulting-icons-HCPVHSH-1.png",
+            "alt": ""
+          },
+          "imageStyle": "icon",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Find out more",
+            "href": "/training"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "tool-2",
+          "title": "Resources for increasing influence in the organization.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/1con.png",
+            "alt": ""
+          },
+          "imageStyle": "icon",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Learn More",
+            "href": "/resources/"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "tool-3",
+          "title": "Webinars or articles on becoming an indispensable team member.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/2con.png",
+            "alt": ""
+          },
+          "imageStyle": "icon",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Take a look",
+            "href": "/webinars/"
+          }
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "bookmark",
+      "heading": "Bookmark this page!",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "bookmark-copy",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "bookmark-copy-text",
+              "marks": [],
+              "text": "Don't forget to bookmark this page and revisit your Climb Journey."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "book",
+      "heading": "Get the AI Lead!",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/54bd46f1-12a5-4eaa-bad6-48d01357a5c7-1024x1024.jpg",
+        "alt": ""
+      },
+      "link": {
+        "_type": "sectionLink",
+        "label": "Find out more",
+        "href": "https://drbrianlambert.com/ai-lead/"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "articles",
+      "heading": "Unlock strategies forfuture-proof careers.",
+      "body": [
+        {
+          "_key": "70dafe595ddf",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "e2b1e98c9598"
+              ],
+              "text": "7 Best Career Opportunities for Purple Collar Workers: Master Digital Skills",
+              "_key": "3f5f4b923de0"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "e2b1e98c9598",
+              "_type": "link",
+              "href": "/7-best-opportunities-workers-digital-skills/"
+            }
+          ],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "6885497a9f02",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "3a91367f21ee"
+              ],
+              "text": "How to Transition from White Collar to Purple Collar",
+              "_key": "0c1bd9b3d4d4"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "3a91367f21ee",
+              "_type": "link",
+              "href": "/from-white-collar-to-purple-collar/"
+            }
+          ],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "1b3dcac71840",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "6486dae1245b"
+              ],
+              "text": "The Real AI Skills Gap in Sales Teams: 3 Steps to Close It Fast",
+              "_key": "af8eecdb59e3"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "6486dae1245b",
+              "_type": "link",
+              "href": "/real-ai-skills-gap/"
+            }
+          ],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "50f011dbb6fd",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "94b53ee3898e"
+              ],
+              "text": "How to Confidently Transition from Blue to Purple Collar",
+              "_key": "132f5c02fda6"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "94b53ee3898e",
+              "_type": "link",
+              "href": "/from-blue-to-purple-collar/"
+            }
+          ],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "8fc3d1e312f3",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "25ab5ea51f61"
+              ],
+              "text": "Boost Learning Agility: 5 Keys to Career Success",
+              "_key": "541671d29923"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "25ab5ea51f61",
+              "_type": "link",
+              "href": "/5-key-steps-to-learning-agility/"
+            }
+          ],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "testimonials",
+      "heading": "Learn from Experts Who’ve Elevated",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "quote-1",
+          "title": "Mid-Size Marketing Agency",
+          "description": "I was stuck, feeling like digital transformation was for 'tech people.' Digital Command's Switch Path showed me a step-by-step roadmap to build the right skills—without needing to code. Now, I confidently use AI tools to streamline my work, and I’m more valuable than ever!",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/attractive-young-bearded-guy-in-checkered-shirt-DYCEJ32.jpg",
+            "alt": ""
+          },
+          "imageStyle": "portrait"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "quote-2",
+          "title": "Mid-Career Professional",
+          "description": "I hesitated to change because I didn’t know where to start. The Switch Path help me see a way to take structured missions that made learning digital skills easy and practical. Now, I’m caught up and I finally feel in control of my career’s future.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/portrait-of-cheerful-pretty-redhead-young-woman-wi-MF8GNXT.jpg",
+            "alt": ""
+          },
+          "imageStyle": "portrait"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "quote-3",
+          "title": "Videen - Video Production",
+          "description": "Digital skills seemed overwhelming at first, but this journey transformed my confidence. The Switch Path helped me understand AI, automation, and digital strategy in a way that fit my role. Now, I lead conversations about digital solutions in my company!",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/02/portrait-of-happy-handsome-african-american-young-23Z2BHX.jpg",
+            "alt": ""
+          },
+          "imageStyle": "portrait"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "next",
+      "heading": "Take Your Next Step Today.",
+      "body": [
+        {
+          "_key": "a9fa5a405fbe",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "em"
+              ],
+              "text": "Climb Higher – Become a Certified Digital Expert in Your Field. ",
+              "_key": "41f1fb48f8f1"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "text": "Start Now!",
+              "_key": "568f2bfb4257"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        }
+      ],
+      "link": {
+        "_type": "sectionLink",
+        "label": "Check Out Our Courses",
+        "href": "https://learn.digitalcommand.co/"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "network",
+      "heading": "Explore the Expert Network",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "network-copy",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "network-copy-text",
+              "marks": [],
+              "text": "Connect with the Digital Command Expert Network."
+            }
+          ]
+        }
+      ],
+      "link": {
+        "_type": "sectionLink",
+        "label": "Explore the Expert Network",
+        "href": "/expert-network"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "social",
+      "heading": "Follow Digital Command",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "facebook",
+          "title": "Facebook",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Visit Facebook",
+            "href": "https://www.facebook.com/digitalcommand.co"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "pinterest",
+          "title": "Pinterest",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Visit Pinterest",
+            "href": "https://www.pinterest.com/digitalcommand"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "twitter",
+          "title": "X",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Visit X",
+            "href": "https://x.com/DrBrianLambert"
+          }
+        },
+        {
+          "_type": "featureItem",
+          "_key": "youtube",
+          "title": "YouTube",
+          "link": {
+            "_type": "sectionLink",
+            "label": "Visit YouTube",
+            "href": "https://www.youtube.com/@DrBrianLambert"
+          }
+        }
+      ]
+    }
+  ]
+}

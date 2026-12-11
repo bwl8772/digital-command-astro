@@ -11,26 +11,18 @@
   },
   "sections": [
     {
-      "_type": "contentSection",
-      "_key": "intro",
-      "heading": "Explore the guide",
-      "body": [
-        {
-          "_type": "block",
-          "_key": "intro-0",
-          "style": "normal",
-          "markDefs": [],
-          "children": [
-            {
-              "_type": "span",
-              "_key": "intro-0-text",
-              "text": "Discover how to overcome the 5 tangles holding you back and thrive in a fast-paced, digital world.",
-              "marks": []
-            }
-          ]
-        }
-      ],
+      "_type": "heroSection",
+      "_key": "guide-hero",
+      "eyebrow": "Free guide",
+      "heading": "Break Free from Overwhelm and Unlock Your Potential!",
+      "introduction": "Discover how to overcome the 5 tangles holding you back and thrive in a fast-paced, digital world.",
       "tone": "light",
+      "size": "large",
+      "illustration": {
+        "_type": "figure",
+        "sourceUrl": "https://lwfiles.mycourse.app/66231412e57161e45bb2d66a-public/a10f798c86fdc07b96b25f9bbaa68494.png",
+        "alt": "Untangling the Knots guide cover"
+      },
       "link": {
         "_type": "sectionLink",
         "label": "Get your free guide",
@@ -40,7 +32,7 @@
     {
       "_type": "featureSection",
       "_key": "benefits",
-      "heading": "What you’ll learn",
+      "heading": "Ready to transform how you work and live?",
       "items": [
         {
           "_type": "featureItem",
@@ -72,7 +64,8 @@
           "title": "Build trust",
           "description": "Build trust and foster collaboration for greater success."
         }
-      ]
+      ],
+      "introduction": "Get your free copy of \"Untangling the Knots\" and learn how to:"
     },
     {
       "_type": "contentSection",
@@ -81,14 +74,56 @@
       "body": [
         {
           "_type": "block",
-          "_key": "authors-0",
+          "_key": "authors-brian-heading",
+          "style": "h3",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "authors-brian-heading-text",
+              "text": "Dr. Brian Lambert",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "authors-brian",
           "style": "normal",
           "markDefs": [],
           "children": [
             {
               "_type": "span",
-              "_key": "authors-0-text",
-              "text": "Dr. Brian Lambert and Erich Starrett",
+              "_key": "authors-brian-text",
+              "text": "Dr. Brian Lambert is a renowned expert in leadership development and organizational behavior. With over 20 years of experience coaching executives and teams, Dr. Lambert specializes in helping individuals and organizations break through cognitive and emotional barriers to unlock their full potential. As a sought-after speaker and author, he has inspired thousands to rethink their approach to productivity, adaptability, and success in the digital age. In \"Untangling the Knots,\" Dr. Lambert brings his deep understanding of human behavior to life, offering actionable strategies to overcome the tangles that hold people back from thriving.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "authors-erich-heading",
+          "style": "h3",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "authors-erich-heading-text",
+              "text": "Erich Starrett",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "authors-erich",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "authors-erich-text",
+              "text": "Erich Starrett is a workplace innovator with a passion for simplifying complexity and driving meaningful change. With a career spanning more than 15 years, Erich has worked with global organizations to enhance team dynamics, foster innovation, and improve workplace productivity. His ability to identify and address the barriers to progress has made him a trusted advisor for leaders navigating today’s fast-paced digital landscape. In \"Untangling the Knots,\" Erich shares his insights into balancing control, building trust, and embracing imperfection to create sustainable success.",
               "marks": []
             }
           ]
@@ -105,43 +140,43 @@
           "_type": "featureItem",
           "_key": "chapters-0",
           "title": "Unraveling the Knots: Discovering Tangles",
-          "description": "Learn how cognitive and emotional barriers develop and recognize the five tangles: Time, More, Waste, Right, and Control."
+          "description": "This chapter introduces the concept of tangles as cognitive and emotional barriers that hinder productivity and adaptability. Readers will learn how tangles develop, why they persist, and how to recognize them in their own lives. By identifying the five key tangles—Time, More, Waste, Right, and Control—this chapter lays the foundation for untangling them."
         },
         {
           "_type": "featureItem",
           "_key": "chapters-1",
           "title": "Against the Clock: Managing Time Tangles",
-          "description": "Reclaim your schedule, prioritize effectively, and eliminate distractions."
+          "description": "The Time Tangle is rooted in the feeling of never having enough time. This chapter provides actionable strategies to reclaim your schedule, prioritize effectively, and eliminate distractions. Readers will learn how to focus on high-impact tasks and create breathing room for what truly matters."
         },
         {
           "_type": "featureItem",
           "_key": "chapters-2",
           "title": "Information Overload: Navigating More Tangles",
-          "description": "Filter what matters, embrace imperfection, and take confident action with incomplete information."
+          "description": "The More Tangle thrives on the endless pursuit of additional information, creating analysis paralysis. In this chapter, readers will explore the dangers of overthinking and learn how to filter what matters, embrace imperfection, and take confident action with incomplete information."
         },
         {
           "_type": "featureItem",
           "_key": "chapters-3",
           "title": "The Mirage of Waste: Overcoming Waste Tangles",
-          "description": "Reframe your perspective on effort, set clear goals, and celebrate progress."
+          "description": "The Waste Tangle stems from the fear that your efforts are futile or unappreciated. This chapter helps readers reframe their perspective on effort, set clear goals, and celebrate progress—even in the face of setbacks. By finding value in the journey, readers can break free from feelings of frustration and doubt."
         },
         {
           "_type": "featureItem",
           "_key": "chapters-4",
           "title": "Quest for Perfection: Solving Right Tangles",
-          "description": "Take action despite ambiguity, build tolerance for mistakes, and focus on progress over perfection."
+          "description": "The Right Tangle emerges from the drive for certainty and the fear of imperfection. This chapter empowers readers to take action despite ambiguity, build tolerance for mistakes, and focus on progress over perfection. Readers will discover how to cultivate adaptability and resilience in uncertain environments."
         },
         {
           "_type": "featureItem",
           "_key": "chapters-5",
           "title": "Focus the Victory: Conquering Control Tangles",
-          "description": "Let go, delegate effectively, and build trust within teams."
+          "description": "The Control Tangle arises from the need to micromanage and maintain order at all costs. This chapter teaches readers how to let go, delegate effectively, and build trust within teams. By shifting focus from control to collaboration, readers can foster innovation and shared success."
         },
         {
           "_type": "featureItem",
           "_key": "chapters-6",
           "title": "Untangling by Example: The Path Forward",
-          "description": "Explore real-world examples and develop a personalized action plan to sustain progress."
+          "description": "The final chapter ties everything together, offering real-world examples of success and actionable steps to tackle tangles in daily life. Readers will develop a personalized action plan to sustain their progress and embrace untangling as an ongoing journey toward growth and adaptability."
         }
       ]
     },

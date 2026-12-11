@@ -1,0 +1,79 @@
+---
+import Figure from './Figure.astro'
+interface Props {
+  heading: string
+  sectionId?: string
+  hideHeading?: boolean | null
+  images: Array<{ _key?: string; asset?: unknown; alt?: string | null; caption?: string | null; sourceUrl?: string | null }>
+}
+const { heading, sectionId, images, hideHeading = false } = Astro.props
+if (!images.length) throw new Error('A scrollable gallery needs at least one image.')
+---
+<section class="image-carousel" id={sectionId}>
+  <div class="carousel-inner">
+    <h2 class:list={hideHeading ? 'visually-hidden' : undefined}>{heading}</h2>
+    <div class="carousel-controls" hidden>
+      <button type="button" data-direction="previous" aria-label={`Previous images: ${heading}`}>Previous</button>
+      <button type="button" data-direction="next" aria-label={`Next images: ${heading}`}>Next</button>
+    </div>
+    <p class="carousel-status visually-hidden" aria-live="polite" aria-atomic="true"></p>
+    <div class="carousel-track" tabindex="0" role="region" aria-label={`${heading}: scroll to see more images`}>
+      {images.map(image => <div class="carousel-item"><Figure node={image} sizes="(max-width: 700px) calc(100vw - 2.5rem), 34rem" /></div>)}
+    </div>
+  </div>
+</section>
+<script>
+  document.querySelectorAll<HTMLElement>('.image-carousel').forEach(section => {
+    const track = section.querySelector<HTMLElement>('.carousel-track')
+    const controls = section.querySelector<HTMLElement>('.carousel-controls')
+    const status = section.querySelector<HTMLElement>('.carousel-status')
+    const previous = controls?.querySelector<HTMLButtonElement>('[data-direction="previous"]')
+    const next = controls?.querySelector<HTMLButtonElement>('[data-direction="next"]')
+    const items = [...section.querySelectorAll<HTMLElement>('.carousel-item')]
+    if (!track || !controls || !status || !previous || !next || typeof track.scrollBy !== 'function') return
+
+    const update = () => {
+      const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth)
+      controls.hidden = maxScroll <= 1
+      previous.setAttribute('aria-disabled', String(track.scrollLeft <= 1))
+      next.setAttribute('aria-disabled', String(track.scrollLeft >= maxScroll - 1))
+      const bounds = track.getBoundingClientRect()
+      const visible = items.flatMap((item, index) => {
+        const rect = item.getBoundingClientRect()
+        return rect.right > bounds.left + 1 && rect.left < bounds.right - 1 ? [index + 1] : []
+      })
+      if (visible.length) status.textContent = visible.length === 1 ? `Image ${visible[0]} of ${items.length}` : `Images ${visible[0]} to ${visible[visible.length - 1]} of ${items.length}`
+    }
+    let timer: ReturnType<typeof setTimeout> | undefined
+    track.addEventListener('scroll', () => {
+      clearTimeout(timer)
+      timer = setTimeout(update, 150)
+    }, { passive: true })
+    window.addEventListener('resize', update, { passive: true })
+    controls.querySelectorAll<HTMLButtonElement>('button').forEach(button => {
+      button.addEventListener('click', () => {
+        if (button.getAttribute('aria-disabled') === 'true') return
+        track.scrollBy({ left: (button.dataset.direction === 'previous' ? -1 : 1) * track.clientWidth, behavior: 'auto' })
+      })
+    })
+    update()
+  })
+</script>
+<style>
+  .image-carousel { padding: clamp(3rem, 7vw, 6rem) 1.25rem; background: #f4eff8; color: #160040; }
+  .carousel-inner { max-width: 72rem; margin-inline: auto; }
+  h2 { margin: 0 0 1.25rem; font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.12; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+  .carousel-controls { display: flex; justify-content: flex-end; gap: .75rem; margin-bottom: 1rem; }
+  .carousel-controls[hidden] { display: none; }
+  button { border: 1px solid #79018c; border-radius: .25rem; padding: .6rem 1rem; background: transparent; color: #79018c; font: inherit; font-weight: 700; cursor: pointer; }
+  button[aria-disabled="true"] { opacity: .5; cursor: default; }
+  button:focus-visible, .carousel-track:focus-visible { outline: 3px solid #79018c; outline-offset: 3px; }
+  .carousel-track { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding-bottom: .75rem; }
+  .carousel-item { flex: 0 0 calc((100% - 1rem) / 2); min-width: 0; scroll-snap-align: start; }
+  .carousel-item :global(figure) { margin: 0; }
+  .carousel-item :global(img) { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .35rem; }
+  .carousel-item :global(figcaption) { margin-top: .5rem; font-size: .875rem; }
+  @media (max-width: 700px) { .carousel-item { flex-basis: 100%; } }
+  @media (prefers-reduced-motion: reduce) { .carousel-track { scroll-behavior: auto; } }
+</style>

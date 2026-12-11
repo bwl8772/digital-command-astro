@@ -1,0 +1,28 @@
+{
+  "_id": "drafts.academy.contact-us",
+  "_type": "marketingPage",
+  "title": "Contact Digital Command Academy",
+  "path": "/academy/contact-us",
+  "sourceUrl": "https://learn.digitalcommand.co/contact-us",
+  "seo": {
+    "_type": "seo",
+    "description": "Get in touch with Digital Command Academy about your learning questions and requests.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "contact",
+      "eyebrow": "Digital Command Academy",
+      "heading": "Don't be shy. Get in touch.",
+      "introduction": "We are here to help, send us your requests!",
+      "tone": "light",
+      "size": "compact",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Open the Academy contact form",
+        "href": "https://learn.digitalcommand.co/contact-us"
+      }
+    }
+  ]
+}

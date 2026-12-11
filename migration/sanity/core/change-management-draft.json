@@ -1,0 +1,199 @@
+{
+  "_id": "drafts.preview.change-management",
+  "_type": "marketingPage",
+  "title": "Resiliency Services",
+  "path": "/change-management",
+  "sourceUrl": "https://digitalcommand.co/change-management",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore Digital Command resiliency services for navigating change and supporting digital transformation.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "source-hero",
+      "heading": "Digital Command: Resiliency Services",
+      "introduction": "By leveraging advanced strategies and cutting-edge methods, we ensure your organization remains agile, resilient, and prepared for any challenge.",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/stress-resilience-and-mental-health-concept-managing-stress-and-building-resilience-happy-senior.jpg",
+        "alt": ""
+      },
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "intro",
+      "heading": "Build digital resilience",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "intro-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "intro-body-text",
+              "text": "Resiliency services are crucial in supporting your organization through the rigors of digital transformation, ensuring that changes enhance rather than hinder your operational effectiveness. At Digital Command, our approach focuses on modeling “what good looks like” in terms of adopting new technologies and processes. This not only sets a clear benchmark for expected performance but also serves as a motivating vision for your team. By streamlining the adoption process, we address the common issue of behavioral inertia—often referred to as “behavioral weight”—which can create resistance to new ways of working, or “digital drag.”",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/change-1-1024x1024.jpg",
+        "alt": "Change concept"
+      },
+      "imageSide": "right"
+    },
+    {
+      "_type": "imageGallerySection",
+      "_key": "change-gallery",
+      "heading": "Perspectives on change",
+      "layout": "carousel",
+      "images": [
+        {
+          "_type": "figure",
+          "_key": "action",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/time-for-action-change-concept.jpg",
+          "alt": "A note reads “Time for Action.”"
+        },
+        {
+          "_type": "figure",
+          "_key": "small-changes",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/small-changes-change-everything-great-quote-.jpg",
+          "alt": "A sign reads “Small changes change everything.”"
+        },
+        {
+          "_type": "figure",
+          "_key": "comfort-zone",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/change.jpg",
+          "alt": "A chalk drawing marks a comfort zone."
+        },
+        {
+          "_type": "figure",
+          "_key": "meaning",
+          "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/english-meaning-of-change.jpg",
+          "alt": "The word change is highlighted on a page."
+        }
+      ],
+      "hideHeading": true
+    },
+    {
+      "_type": "contentSection",
+      "_key": "navigate",
+      "heading": "Navigate change with confidence",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "navigate-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "navigate-body-text",
+              "text": "Our services are designed to enhance productivity and performance, ensuring that your organization not only adapts to but thrives in the digital landscape. We provide structured support and guidance to encourage positive disruption, balancing the need for rapid digital advancements with the necessity to maintain continuity of operations. This dual focus is essential for achieving sustainable success, enabling your company to respond with agility to future challenges and opportunities in the digital age. By investing in resiliency services, you ensure that your organization is not just surviving but actively flourishing through its digital transformation journey.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "featureSection",
+      "_key": "principles",
+      "heading": "Empower, evolve, excel",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "streamline",
+          "title": "Streamline",
+          "description": "By organizing workflows and systems to minimize clutter and redundancy, organizations can respond more swiftly to changes and challenges, ensuring operational continuity and resilience. Streamlining processes reduces complexity, which helps in maintaining focus on core business goals during transitions, ultimately supporting sustainability and adaptability.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/empty-workplace-with-digital-tablet-on-wooden-table-in-modern-office-1024x684.jpg",
+            "alt": "Digital tablet on a desk"
+          },
+          "imageStyle": "photo"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "innovate",
+          "title": "Innovate",
+          "description": "When teams actively engage in creative problem-solving and are encouraged to think outside the box, they generate new ideas that can lead to breakthrough solutions for digital challenges. Innovation fosters an adaptable culture, crucial for organizations to stay relevant and competitive in rapidly changing technological landscapes.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/video-conference-meeting-from-home-asian-woman-present-business-chart-project-on-teleconference-1024x682.jpg",
+            "alt": "Person presenting in a video meeting"
+          },
+          "imageStyle": "photo"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "accelerate",
+          "title": "Accelerate",
+          "description": "When teams actively engage in creative problem-solving and are encouraged to think outside the box, they generate new ideas that can lead to breakthrough solutions for digital challenges. Innovation fosters an adaptable culture, crucial for organizations to stay relevant and competitive in rapidly changing technological landscapes.",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/05/light-trail-accelerating-through-a-tunnel-1024x682.jpg",
+            "alt": "Light trail through a tunnel"
+          },
+          "imageStyle": "photo"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "collective",
+      "heading": "Collective Intelligence: The Promise of Human and AI Synergy",
+      "body": [
+        {
+          "_type": "videoEmbed",
+          "_key": "collective-video",
+          "title": "Collective Intelligence: The Promise of Human and AI Synergy",
+          "url": "https://www.youtube.com/watch?v=pVsdgXPmCjY"
+        }
+      ],
+      "tone": "soft"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "guide",
+      "heading": "Mastering the Digital Shift",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "guide-body",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "guide-body-text",
+              "text": "Explore the Digital Command guide to the digital shift.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "tone": "light",
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2024/11/Digital-Command-1024x1024.png",
+        "alt": "Digital Command guide"
+      },
+      "imageSide": "right",
+      "link": {
+        "_type": "sectionLink",
+        "label": "Get the guide",
+        "href": "https://learn.digitalcommand.co/shift"
+      }
+    }
+  ]
+}

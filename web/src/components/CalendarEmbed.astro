@@ -1,0 +1,10 @@
+---
+interface Props { node: { title?: string | null; calendarId?: string | null } }
+const { node } = Astro.props
+const calendarId = node.calendarId?.trim()
+if (!calendarId || !/^[A-Za-z0-9]+$/.test(calendarId)) throw new Error('A calendar embed needs a valid Styled Calendar ID.')
+---
+<iframe class="calendar" title={node.title?.trim() || 'Digital Command calendar'} src={`https://embed.styledcalendar.com/#${calendarId}`} loading="lazy"></iframe>
+<style>
+  .calendar { display: block; width: 100%; min-height: 720px; border: 0; }
+</style>

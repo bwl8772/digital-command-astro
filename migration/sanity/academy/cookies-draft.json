@@ -1,0 +1,2345 @@
+{
+  "_id": "drafts.academy.cookies",
+  "_type": "marketingPage",
+  "title": "Cookie policy",
+  "path": "/academy/cookies",
+  "sourceUrl": "https://learn.digitalcommand.co/cookies",
+  "seo": {
+    "_type": "seo",
+    "description": "Read the Digital Command Academy cookie policy.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Cookie policy",
+      "tone": "light",
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "policy",
+      "heading": "Cookie policy",
+      "body": [
+        {
+          "_key": "657cf28b459c",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "This website ",
+              "_key": "44813e7163ea"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "learn.digitalcommand.co",
+              "_key": "9e17f4674e1d"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " uses Cookies and similar technologies in order to distinguish you from other users. By using Cookies, We are able to provide you with a better experience and to improve Our Site by better understanding how you use it. Please read this Cookie Policy carefully and ensure that you understand it. Your acceptance of Our Cookie Policy is deemed to occur when you press the “accept” button on Our Cookie banner or when you have selected your preferred Cookie options in Our Cookie manager and pressed the “Continue” button. If you do not agree to Our Cookie Policy, please stop using Our Site immediately.",
+              "_key": "cd8d1f6b4fe7"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "aa787e9173cf",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "1. Definitions and Interpretation",
+              "_key": "6b283fdc0d79"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "9976a6aceae4",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "In this Cookie Policy, unless the context otherwise requires, the following expressions have the following meanings: ",
+              "_key": "1a66bd01b3bc"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Cookie",
+              "_key": "26edb7e8634b"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ": means a small file placed on your computer or device by Our Site when you visit certain parts of Our Site and/or when you use certain features of Our Site; ",
+              "_key": "0e35fdf5e350"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Cookie Law",
+              "_key": "1f60b07ed45f"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ": means the relevant parts of the Privacy and Electronic Communications (EC Directive) Regulations 2003 and of EU Regulation 2016/679 General Data Protection Regulation (“GDPR”); ",
+              "_key": "9a82ab5b96f1"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Personal data",
+              "_key": "7f4ad598f699"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ": means any and all data that relates to an identifiable person who can be directly or indirectly identified from that data, as defined by EU Regulation 2016/679 General Data Protection Regulation (“GDPR”); and ",
+              "_key": "22de99ae45d8"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "We/Us/Our",
+              "_key": "ae2100ceda62"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ": means “Our Website/School/Company”, the brand owned and operated by Company name or Person.",
+              "_key": "30e11223c15d"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "dafc86633731",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "2. Information About Us",
+              "_key": "762c643ef0d9"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "e53c1b6a4d97",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Our Site is owned and operated by Company name or person(s).",
+              "_key": "b7c28cfe4920"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "af803b43f50f",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Registered address: ",
+              "_key": "8c17b5fbb1b0"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "9716 Rea Rd, Charlotte NC 28277",
+              "_key": "ff9c1ef94ab5"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "feec99850db4",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Email address: ",
+              "_key": "51750286cdef"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "your email",
+              "_key": "9e5b5211a722"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "5ec4320b9fae",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Telephone number: ",
+              "_key": "fcbd1569a9ef"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "your phone",
+              "_key": "db664d1264bc"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "167bd812e54d",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "3. How Does Our Site Use Cookies?",
+              "_key": "86480742dbd0"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "fc89927db4ce",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.1",
+              "_key": "48b9c1c5b55f"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Our Site may place and access certain first-party Cookies on your computer or device. First party Cookies are those placed directly by Us and are used only by Us. We use Cookies to facilitate and improve your experience of Our Site and services. We have carefully chosen these Cookies and have taken steps to ensure that your privacy and personal data is protected and respected at all times.",
+              "_key": "57fa448e8126"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "e094f4818bc1",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.2",
+              "_key": "1a1e6e345200"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " By using Our Site, you may also receive certain third-party Cookies on your computer or device. Third-party Cookies are those placed by websites, services, and/or parties other than Us. Third-party Cookies are used on Our Site for analytics and for marketing purposes. For more details, please refer to section 4 below.",
+              "_key": "5ea5c20ce6f5"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "02fedcf88b50",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.3",
+              "_key": "f4dd9781158f"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " All Cookies used by and on Our Site are used in accordance with current Cookie Law. We may use some or all of the following types of Cookie:",
+              "_key": "45994e29313d"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "49e4d3b42ca1",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.3.1 Strictly Necessary Cookies",
+              "_key": "e8d14dbdddd6"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "\nA Cookie falls into this category (usually first-party cookies) if it is essential to the operation of Our Site as without them we cannot provide the functionality that you need to use this website. For example, essential cookies help remember your preferences as you navigate through the online school, also support functions such as logging in, and payment transactions.",
+              "_key": "6ac7e98227e9"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "98c560d4f5bf",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.3.2 Functionality Cookies",
+              "_key": "d50a0548152c"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "\nFunctional Cookies allow our web site to remember choices you make, e.g. your user name, log in details and language preferences and any customizations you make to pages during your visit. They are necessary to provide features and services specific to individual users.",
+              "_key": "0d9f85523bfe"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "8a1b25cf75b7",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.3.3 Analytics Cookies",
+              "_key": "dd6451c16ffe"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "\nIt is important for Us to understand how you use Our Site, for example, how efficiently you are able to navigate around it, and what features you use. Analytics Cookies enable us to gather this information, helping Us to improve Our Site and your experience of it.",
+              "_key": "1234927cff2a"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "7699152f1ec0",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.3.4 Marketing/Targeting Cookies",
+              "_key": "7a9766ad1353"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "\nIt is important for Us to know when and how often you visit Our Site, and which parts of it you have used (including which pages you have visited and which links you have visited). As with analytics Cookies, this information helps us to better understand you and, in turn, to make Our Site and advertising more relevant to your interests. Some information gathered by targeting Cookies may also be shared with third parties.",
+              "_key": "7a5e4e51321e"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "d3e8f45f3e7b",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.3.5 Third Party Cookies",
+              "_key": "f9b0843e66c4"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "\nThird-party Cookies are not placed by Us; instead, they are placed by third parties that provide services to Us and/or to you. Third-party Cookies may be used by advertising services to serve up tailored advertising to you on Our Site, or by third parties providing analytics services to Us (these Cookies will work in the same way as analytics Cookies described above).",
+              "_key": "1f0e9fab5435"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "581afdbd26ef",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.3.6 Persistent Cookies",
+              "_key": "c96964d70da4"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "\nAny of the above types of Cookie may be a persistent Cookie. Persistent Cookies are those which remain on your computer or device for a predetermined period and are activated each time you visit Our Site.",
+              "_key": "cc582fba8b32"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "7d97c7222d16",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.3.7 Session Cookies",
+              "_key": "a9adf11489ff"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "\nAny of the above types of Cookie may be a session Cookie. Session Cookies are temporary and only remain on your computer or device from the point at which you visit Our Site until you close your browser. Session Cookies are deleted when you close your browser.",
+              "_key": "d5de593b224b"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "947356bbc5f0",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.4",
+              "_key": "10cfe6a7311d"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Cookies on Our Site are not permanent and will expire as indicated in the table below.",
+              "_key": "882aa46ee68c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "a18e6678531c",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.5",
+              "_key": "7230efbb40b0"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " For more details of the personal data that We collect and use, the measures we have in place to protect personal data, your legal rights, and our legal obligations, please refer to our Privacy Policy",
+              "_key": "2871cdc7d2fd"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "1321cbffb9e4",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "3.6",
+              "_key": "3d6e1e93000b"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " For more specific details of the Cookies that We use, please refer to the table below.",
+              "_key": "4fc4a4fd295b"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "7f87552d8bcc",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "4. What Cookies Does Our Site Use?",
+              "_key": "43fb60c0e6bc"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "4e7ddaf0dce5",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "4.1",
+              "_key": "c6d95e69d931"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " The following first-party Cookies may be placed on your computer or device:",
+              "_key": "5be97ddb50b3"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "contentTable",
+          "headerRow": false,
+          "rowHeaders": false,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "bf17e4d1-23a6-46f7-ab6f-633254b3e5ac",
+              "cells": [
+                "Name of Cookie",
+                "Purpose",
+                "Strictly Necessary",
+                "Expires"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "f7bb4007-ff40-4840-abac-6cb1abd37c77",
+              "cells": [
+                "XSRF-TOKEN",
+                "Preserves User Login information and states",
+                "Yes",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "9b91a63d-4a6e-4bea-b03b-926cf26b978c",
+              "cells": [
+                "DPSettings",
+                "Preserves the user's Cookie policy preferences",
+                "Yes",
+                "12 days"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "fbd622cd-2df4-4ca3-b7f7-4ff1afae5164",
+              "cells": [
+                "slim_session",
+                "Preserves User Login information and states",
+                "Yes",
+                "1 day"
+              ]
+            }
+          ],
+          "_key": "43e2a583daed"
+        },
+        {
+          "_key": "3226c5ebf1c1",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "4.2",
+              "_key": "0860a9239881"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " The following strictly necessary third-party Cookies may be placed on your computer or device (remove stripe cookies from the list if you don’t use stripe):",
+              "_key": "561475f62a43"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "contentTable",
+          "headerRow": false,
+          "rowHeaders": false,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "d91a7b63-f4f6-43e4-90a6-12455b801b30",
+              "cells": [
+                "Name of Cookie",
+                "Provider",
+                "Purpose",
+                "Expires"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "a9740755-d82f-4676-9505-da78cef372b9",
+              "cells": [
+                "nsr",
+                "m.stripe.network",
+                "Used to process payments for our website.",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "22260077-04df-44d2-8229-49c819170818",
+              "cells": [
+                "cookiesEnabled",
+                "checkout.stripe.com",
+                "Used to process payments for our website.",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "7c682d36-e899-436c-ba04-955d717f6c53",
+              "cells": [
+                "__stripe_sid",
+                "checkout.stripe.com",
+                "Used to process payments for our website.",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "552b7b6f-3deb-4c3e-b5ea-57f695bf44d3",
+              "cells": [
+                "__stripe_mid",
+                "checkout.stripe.com",
+                "Used to distinguish users.",
+                "1 year"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "f26bd129-d89e-4c76-b55a-ae25f5bd2a3b",
+              "cells": [
+                "ab_disable_remember_",
+                "checkout.stripe.com",
+                "Used to process payments for our website.",
+                "7 years"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "40dc826e-f90e-4d51-a1cd-d2609399f751",
+              "cells": [
+                "checkout-test-session",
+                "checkout.stripe.com",
+                "Used to process payments for our website.",
+                "10 years"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "8d8b9499-1f67-497e-8aec-fc3617727a47",
+              "cells": [
+                "cid",
+                "checkout.stripe.com",
+                "Used to process payments for our website.",
+                "for ever"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "e6a850cb-285e-4009-9c24-727fd8bed230",
+              "cells": [
+                "vuid",
+                "vimeo.com",
+                "These cookies are used by Vimeo to collect analytics tracking information.",
+                "1 year"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "3cea66f3-ffe7-419e-a514-714d814887e9",
+              "cells": [
+                "player",
+                "player.vimeo.com",
+                "These cookies are used by Vimeo to collect analytics tracking information.",
+                "1 year"
+              ]
+            }
+          ],
+          "_key": "8f39fab669e5"
+        },
+        {
+          "_key": "d77b50ffdff6",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "4.3",
+              "_key": "7820818abf01"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Our Site uses the following functional Cookies (remove cookies not exploited in your school):",
+              "_key": "72b41f794280"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "a50e6b0ebcf1",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "\n\n",
+              "_key": "52713d558f67"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Olark",
+              "_key": "402771f3b6a8"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_type": "contentTable",
+          "headerRow": false,
+          "rowHeaders": false,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "2964d08e-dfbe-4474-a86c-4fd17dcd9205",
+              "cells": [
+                "Name of Cookie",
+                "Provider",
+                "Purpose",
+                "Expires"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "06991c0a-8782-4099-8700-35cb58ae58bd",
+              "cells": [
+                "hblid",
+                "learn.digitalcommand.co",
+                "a visitor identifier that we use only on your site to remember this visitor between visits",
+                "2 years"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "ac79d8de-6a7e-4875-a3b1-0e9293166796",
+              "cells": [
+                "wcsid",
+                "learn.digitalcommand.co",
+                "a session identifier that we use only on your site to keep track of a single chat session",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "51138ec8-a70a-44f0-b8f5-00e63d1b6442",
+              "cells": [
+                "olfsk",
+                "learn.digitalcommand.co",
+                "storage identifier that we use to maintain chat state across pages (e.g. message history)",
+                "2 years"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "509c8cf6-e698-4d11-a0a3-4857be37a8dd",
+              "cells": [
+                "_okbk",
+                "learn.digitalcommand.co",
+                "extra state information (e.g. chat box being open/closed)",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "73a62742-cb33-4c95-9d42-421484f78a43",
+              "cells": [
+                "_ok",
+                "learn.digitalcommand.co",
+                "most recent Olark site ID (security measure)",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "c2e370a8-e5cc-494f-a5b2-0ce82c812e2d",
+              "cells": [
+                "_oklv",
+                "learn.digitalcommand.co",
+                "the Olark loader version (for improved caching)",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "b3eecaab-85ac-49c5-a45d-96026d361f81",
+              "cells": [
+                "_okla",
+                "learn.digitalcommand.co",
+                "used for caching purposes (loaded from CDN vs. loaded from our infrastructure)",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "cdd71f3a-2454-4bbd-9565-721bdad49fde",
+              "cells": [
+                "_okgid",
+                "learn.digitalcommand.co",
+                "used for caching by setting a hash for assets to determine if they have changed and if they need to be refreshed",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "0f6a7ea5-12d1-4794-bb93-43b9d9e6970e",
+              "cells": [
+                "_okac",
+                "learn.digitalcommand.co",
+                "used for caching by setting a hash for assets to determine if they have changed and if they need to be refreshed",
+                "When you close your browser"
+              ]
+            }
+          ],
+          "_key": "0e3969aba32c"
+        },
+        {
+          "_key": "3c6d70e11b65",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "TawkTo",
+              "_key": "ee0926a70656"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_type": "contentTable",
+          "headerRow": false,
+          "rowHeaders": false,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "4779645e-f68c-4a7d-9d68-e0470619a23f",
+              "cells": [
+                "Name of Cookie",
+                "Provider",
+                "Purpose",
+                "Expires"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "76cfe9ba-34bb-4508-a885-6646fc001217",
+              "cells": [
+                "TawkConnectionTime",
+                "learn.digitalcommand.co",
+                "previous registration time stamp",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "c307fcf8-b635-49bc-86b5-4be04759d092",
+              "cells": [
+                "Tawk_",
+                "learn.digitalcommand.co",
+                "socket connection url",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "6ac84a5c-15bc-44d4-a5ff-d2f2188d87d0",
+              "cells": [
+                "__tawkuuid",
+                "learn.digitalcommand.co",
+                "domain restriction values",
+                "6 months"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "751b8cd4-dda7-4b68-a414-c498aab18ae7",
+              "cells": [
+                "__cfduid",
+                "tawk.to",
+                "Used by the content network, Cloudflare, to identify trusted web traffic.",
+                "1 year"
+              ]
+            }
+          ],
+          "_key": "b43d4163e875"
+        },
+        {
+          "_key": "3b1522f08180",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Freshchat",
+              "_key": "36b3be22ebc8"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_type": "contentTable",
+          "headerRow": false,
+          "rowHeaders": false,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "0d86e165-d0c3-48cd-9317-ce3b030667a0",
+              "cells": [
+                "Name of Cookie",
+                "Provider",
+                "Purpose",
+                "Expires"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "c4353b59-87ac-4ad3-8ab5-b84e7e9296ee",
+              "cells": [
+                "pubsub_cookie",
+                "learn.digitalcommand.co",
+                "This cookie is used for the freshchat service",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "ef11f6d5-3dc3-4f04-b406-bc884b5c1802",
+              "cells": [
+                "hop-",
+                "learn.digitalcommand.co",
+                "This cookie is used for the freshchat service",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "8ca0006c-d9f9-46f0-8943-c53932e27afa",
+              "cells": [
+                "",
+                "learn.digitalcommand.co",
+                "This cookie is used for the freshchat service",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "b1c2231d-664e-4ef7-bdc8-146b07ff9d5c",
+              "cells": [
+                "_",
+                "learn.digitalcommand.co",
+                "This cookie is used for the freshchat service",
+                "1 year"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "3da9a0f6-9f74-440e-9048-c359f870a533",
+              "cells": [
+                "pnctest",
+                "learn.digitalcommand.co",
+                "This cookie is used for the freshchat service",
+                "1 year"
+              ]
+            }
+          ],
+          "_key": "6f576416a6fa"
+        },
+        {
+          "_key": "4cc2a60ed203",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Zendesk Web Widget",
+              "_key": "940dadb2bb7c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_type": "contentTable",
+          "headerRow": false,
+          "rowHeaders": false,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "eae1ef8e-8a9e-4c46-a595-baf4f8ec8586",
+              "cells": [
+                "Name of Cookie",
+                "Provider",
+                "Purpose",
+                "Expires"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "f0d33e82-3a88-41c4-80ad-ca76b6b46648",
+              "cells": [
+                "ZD-referrerPolicy",
+                "learn.digitalcommand.co",
+                "Stores referrer tags",
+                "Forever"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "03a64571-6c8f-490a-86bc-c74a8e751b2b",
+              "cells": [
+                "ZD-zE_oauth",
+                "learn.digitalcommand.co",
+                "Stores the authentication token once the user has been authenticated.",
+                "2 hours"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "abf32eba-afef-4b6b-bdaf-372bc0f726f9",
+              "cells": [
+                "ZD-currentTime",
+                "learn.digitalcommand.co",
+                "Sets the time when page loads.",
+                "Forever"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "8534cfcf-6694-4f62-925a-81c3808d5b42",
+              "cells": [
+                "ZD-settings",
+                "learn.digitalcommand.co",
+                "Stores a hash of settings so that we don't keep sending blips after the initial one",
+                "Forever"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "7f6bb409-2b4b-4f5e-962d-a496727db96e",
+              "cells": [
+                "ZD-suid",
+                "learn.digitalcommand.co",
+                "Session id for pathfinder.",
+                "20 minutes"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "99779e38-d2b3-4039-9316-e5b1fe30ec31",
+              "cells": [
+                "ZD-buid",
+                "learn.digitalcommand.co",
+                "Collects Machine ID.",
+                "Forever"
+              ]
+            }
+          ],
+          "_key": "f0eee0cc94c0"
+        },
+        {
+          "_key": "4fba730409e0",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Intercom",
+              "_key": "f51fe75ebc9e"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_type": "contentTable",
+          "headerRow": false,
+          "rowHeaders": false,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "3104e50f-d23d-4fd9-9836-35fda50e2a18",
+              "cells": [
+                "Name of Cookie",
+                "Provider",
+                "Purpose",
+                "Expires"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "363f7693-3f7d-4d2f-ae85-678e0eec0c38",
+              "cells": [
+                "intercom-id-",
+                "learn.digitalcommand.co",
+                "This cookie is used by Intercom as a session so that users can continue a chat as they move through the site.",
+                "9 months"
+              ]
+            }
+          ],
+          "_key": "89ea50df39a7"
+        },
+        {
+          "_key": "26728840acb6",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "4.4",
+              "_key": "87985666cb2f"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Our Site uses analytics services provided by ",
+              "_key": "824a56e1d806"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "your analytics services, if any",
+              "_key": "0fd9d7a7b306"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ". Website analytics refers to a set of tools used to collect and analyse anonymous usage information, enabling us to better understand how Our Site is used. This, in turn, enables us to improve Our Site and the products and services offered through them.",
+              "_key": "9a393982f602"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "1641e172b372",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "4.5",
+              "_key": "726d5d1c0020"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " The analytics services used by Our Site use Cookies to gather the required information. You do not have to allow us to use these Cookies, however, whilst our use of them does not pose any risk to your privacy or your safe use of Our Site, it does enable us to continually improve Our Site, making it a better and more useful experience for you.",
+              "_key": "c306c4f4f405"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "1be70ccad05b",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "4.6",
+              "_key": "6f9bcdfddf3b"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " The analytics services used by Our Site uses the following Cookies ",
+              "_key": "08b66ed41cb4"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "(remove cookies not exploited in your school)",
+              "_key": "b4a43de04546"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ":",
+              "_key": "0d944d835fd4"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "71695faf497f",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Google Analytics",
+              "_key": "bf343a76bd2f"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_type": "contentTable",
+          "headerRow": false,
+          "rowHeaders": false,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "82c3066e-a9e6-4fcd-a310-aca4e342cdd3",
+              "cells": [
+                "Name of Cookie",
+                "Provider",
+                "Purpose",
+                "Expires"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "49e1e4ba-0508-486a-a481-5a4640cc7751",
+              "cells": [
+                "_ga",
+                "learn.digitalcommand.co",
+                "Google Analytics: Registers a unique ID that is used to generate statistical data on how the visitor uses the website.",
+                "2 years"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "65288d53-9a35-43ef-9d21-d05ed4526089",
+              "cells": [
+                "_gat",
+                "learn.digitalcommand.co",
+                "Google Analytics: Used by Google Analytics to throttle the request rate.",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "bbe78e14-b574-4ce6-aadb-cd56febb56aa",
+              "cells": [
+                "_gid",
+                "learn.digitalcommand.co",
+                "Google Analytics: Registers a unique ID that is used to generate statistical data on how the visitor uses the website.",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "3ce1766d-241b-4b25-afae-6515beec18c9",
+              "cells": [
+                "collect",
+                "learn.digitalcommand.co",
+                "Google Analytics: Used to send data to Google Analytics about the visitor's device and behaviour. Tracks the visitor across devices and marketing channels.",
+                "When you close your browser"
+              ]
+            }
+          ],
+          "_key": "d434e51d144b"
+        },
+        {
+          "_key": "0db8d4848693",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Mixpanel",
+              "_key": "f3770e8419ad"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_type": "contentTable",
+          "headerRow": false,
+          "rowHeaders": false,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "6f9b13ed-74ea-42a4-9745-36f6835998b2",
+              "cells": [
+                "Name of Cookie",
+                "Provider",
+                "Purpose",
+                "Expires"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "66cfd300-702f-4875-b932-8d10a46422d5",
+              "cells": [
+                "mp_#_mixpanel",
+                "learn.digitalcommand.co",
+                "MixPanel: Cookie used by MixPanel for analytics purposes",
+                "1 year"
+              ]
+            }
+          ],
+          "_key": "9ef5ce3847e3"
+        },
+        {
+          "_key": "aca2dd36b6f4",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Sumo me",
+              "_key": "fac63bcd8203"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_type": "contentTable",
+          "headerRow": false,
+          "rowHeaders": false,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "84780507-8837-4c7f-9db0-5b82775f2f5c",
+              "cells": [
+                "Name of Cookie",
+                "Provider",
+                "Purpose",
+                "Expires"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "24f29246-0c0a-4663-b337-cc76ac2a2f0d",
+              "cells": [
+                "__smToken",
+                "learn.digitalcommand.co",
+                "The __smToken is set once you login to Sumo and is checked to verify whether you are logged into Sumo or not.",
+                "1 year"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "8a57ba69-6ccc-4551-ae42-4ce28cf22e7e",
+              "cells": [
+                "__smSmartbarShown",
+                "learn.digitalcommand.co",
+                "Is set when the Smartbar is shown",
+                "50 years"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "51ddab3c-8ed7-487f-ab0e-d45c6bbb7005",
+              "cells": [
+                "__smVID",
+                "learn.digitalcommand.co",
+                "Used to display relevant advertising",
+                "1 month"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "9513d2e1-7252-4149-901e-07978eb8ce76",
+              "cells": [
+                "__smSessionId",
+                "learn.digitalcommand.co",
+                "Used by Sumo to establish a cookie on a users computer to begin a session to enable Sumo products",
+                "When you close your browser"
+              ]
+            }
+          ],
+          "_key": "3f6dd008d1ed"
+        },
+        {
+          "_key": "549d0c8f16a4",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "4.7 Targeting/Marketing cookies",
+              "_key": "7fca4fc37c94"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "\nTargeting/Marketing cookies are used to track visitors across websites. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly personal information but are based on uniquely identifying your browser and internet device. The intention is to display ads that are relevant and engaging for the individual user and thereby more valuable for publishers and third-party advertisers. If you do not allow these cookies, you will experience less targeted advertising ",
+              "_key": "0a00e1199672"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "(remove cookies not exploited in your school)",
+              "_key": "de4f771b67d1"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ":",
+              "_key": "96e5cc78b268"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "contentTable",
+          "headerRow": false,
+          "rowHeaders": false,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "51f6abd6-912d-46fe-b9a4-9cc86848531d",
+              "cells": [
+                "Name of Cookie",
+                "Provider",
+                "Purpose",
+                "Expires"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "26812b40-5c4b-4465-9550-6b68edca2e6d",
+              "cells": [
+                "fr",
+                "facebook.com",
+                "Used by Facebook to deliver a series of advertisement products such as real time bidding from third-party advertisers",
+                "3 months"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "b6030f46-f555-4d0e-9360-606118f6a886",
+              "cells": [
+                "fr",
+                "facebook.com",
+                "Used by Facebook to deliver a series of advertisement products such as real time bidding from third-party advertisers",
+                "When you close your browser"
+              ]
+            }
+          ],
+          "_key": "89b6b5d75ff9"
+        },
+        {
+          "_key": "c90ef481f466",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Hubspot",
+              "_key": "0ec760fdcec7"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_type": "contentTable",
+          "headerRow": false,
+          "rowHeaders": false,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "d4085388-6795-40e0-b680-5e9abb8b29b4",
+              "cells": [
+                "Name of Cookie",
+                "Provider",
+                "Purpose",
+                "Expires"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "3fcaead0-3d85-437e-ac9e-e3087696c321",
+              "cells": [
+                "__hstc",
+                "learn.digitalcommand.co",
+                "The main cookie for tracking visitors. It contains the domain, utk (see below), initial timestamp (first visit), last timestamp (last visit), current timestamp (this visit), and session number (increments for each subsequent session).",
+                "2 years"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "2d22d507-525c-4701-a13c-50b0e4dd18eb",
+              "cells": [
+                "hubspotutk",
+                "learn.digitalcommand.co",
+                "This cookie is used for to keep track of a visitor's identity. This cookie is passed to HubSpot on form submission and used when de-duplicating contacts.",
+                "10 years"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "18003857-0a47-4743-b536-e2588006b7d0",
+              "cells": [
+                "__hssc",
+                "learn.digitalcommand.co",
+                "This cookie keeps track of sessions. This is used to determine if we should increment the session number and timestamps in the __hstc cookie. It contains the domain, viewCount (increments each pageView in a session), and session start timestamp.",
+                "30 min"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "b488774b-f669-4583-9af4-9eb0bea8b2bb",
+              "cells": [
+                "__hssrc",
+                "learn.digitalcommand.co",
+                "Whenever HubSpot changes the session cookie, this cookie is also set. We set it to 1 and use it to determine if the visitor has restarted their browser. If this cookie does not exist when we manage cookies, we assume it is a new session.",
+                "session"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "ad42d265-81fe-4cc3-8020-1d4bac622f2b",
+              "cells": [
+                "messagesUtk",
+                "learn.digitalcommand.co",
+                "This cookie is used to recognize visitors who chat with you via the messages tool. If the visitor leaves your site before they're added as a contact, they will have this cookie associated with their browser. If you have a history of chatting with a visitor and they return to your site later in the same cookied browser, the messages tool will load your conversation history with that visitor.",
+                "session"
+              ]
+            }
+          ],
+          "_key": "0812dfb71fbd"
+        },
+        {
+          "_key": "b9e4d3accde0",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Refersion",
+              "_key": "9e267cfe0f1c"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_type": "contentTable",
+          "headerRow": false,
+          "rowHeaders": false,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "3c97bbb7-e6f9-4257-acaa-158347b53187",
+              "cells": [
+                "Name of Cookie",
+                "Provider",
+                "Purpose",
+                "Expires"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "05c84c0b-1f2c-4677-8550-ae8beea37194",
+              "cells": [
+                "ci_session",
+                "refersion.com",
+                "Preserves users states across page requests.",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "fd9b83c2-1b6e-468e-b9e4-17dfaff06705",
+              "cells": [
+                "refersion_csrf_code",
+                "refersion.com",
+                "Sets csrf token to prevent cross site request forgery.",
+                "When you close your browser"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "0c14bcf2-c1e8-4030-a8c2-3645d11c9adf",
+              "cells": [
+                "__cfduid",
+                "refersion.com",
+                "Used by the content network, Cloudflare, to identify trusted web traffic.",
+                "1 year"
+              ]
+            }
+          ],
+          "_key": "196509521dc9"
+        },
+        {
+          "_key": "6ac36117d732",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Google AdWords",
+              "_key": "7ed1287218b5"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_type": "contentTable",
+          "headerRow": false,
+          "rowHeaders": false,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "58ba0f26-e498-424e-a60e-4db95ca61125",
+              "cells": [
+                "Name of Cookie",
+                "Provider",
+                "Purpose",
+                "Expires"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "0a44b19d-d23d-452f-9d96-67c10b800127",
+              "cells": [
+                "ads/ga-audiences",
+                "learn.digitalcommand.co",
+                "Used by Google AdWords to re-engage visitors that are likely to convert to customers based on the visitor's online behaviour across websites.",
+                "When you close your browser"
+              ]
+            }
+          ],
+          "_key": "b93207f5f7b5"
+        },
+        {
+          "_key": "61b90c238b0e",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Fomo",
+              "_key": "3ad612014fd2"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_type": "contentTable",
+          "headerRow": false,
+          "rowHeaders": false,
+          "rows": [
+            {
+              "_type": "tableRow",
+              "_key": "f25de705-6750-46ce-a16a-e454744df66c",
+              "cells": [
+                "Name of Cookie",
+                "Provider",
+                "Purpose",
+                "Expires"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "a542067b-fdee-4337-8142-d77f4fffcc40",
+              "cells": [
+                "Fomo.hstry-count-since-first-event-",
+                "learn.digitalcommand.co",
+                "Used by Fomo for showing user notifications.",
+                "Persistent"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "74e55360-b05b-4575-bae2-341b5304da1c",
+              "cells": [
+                "Fomo.hstry-first-timestamp-",
+                "learn.digitalcommand.co",
+                "Used by Fomo for showing user notifications",
+                "Persistent"
+              ]
+            },
+            {
+              "_type": "tableRow",
+              "_key": "b9898411-2d62-48fa-b844-e3ac81c80dee",
+              "cells": [
+                "Fomo.snv-",
+                "learn.digitalcommand.co",
+                "Used by Fomo for showing user notifications",
+                "Persistent"
+              ]
+            }
+          ],
+          "_key": "2503b02d95fa"
+        },
+        {
+          "_key": "1405a093434e",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "5. Consent and Control",
+              "_key": "a1dccceb05ee"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "a2628f0bdc71",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "(Keep section 5.1 and 5.2 if you are using our cookie opt-in mechanism from School Privacy settings.)",
+              "_key": "b8b512f6bd2d"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "d6c67a232d19",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "5.1",
+              "_key": "b9580d43c7ff"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Before Cookies are placed on your computer or device, you will be shown a banner requesting your consent to set those Cookies. By giving your consent to the placing of Cookies you are enabling Us to provide the best possible experience and service to you. You may, if you wish, deny consent to the placing of Cookies unless those Cookies are strictly necessary; however certain features of Our Site may not function fully or as intended. You will be given the opportunity to allow and/or deny different categories of Cookie that We use.",
+              "_key": "fb83f3fefdfa"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "19a7e3db5e6a",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "5.2",
+              "_key": "53f8b32e6af1"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " In addition to the controls that We provide, you can choose to enable or disable Cookies in your internet browser. Most internet browsers also enable you to choose whether you wish to disable all Cookies or only third-party Cookies. By default, most internet browsers accept Cookies but this can be changed. For further details, please consult the help menu in your internet browser or the documentation that came with your device.",
+              "_key": "3c8be5b37cce"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "521ab513e08c",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "5.3",
+              "_key": "5a865bdcb56e"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " The links below provide instructions on how to control Cookies in all mainstream browsers:",
+              "_key": "be45f1271015"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "0e9b26312d68",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "5.3.1",
+              "_key": "9c44f79d2940"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Google Chrome",
+              "_key": "20962959c5ce"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "d1af36ec39fb",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "5.3.2",
+              "_key": "a9903931e739"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Microsoft Internet Explorer",
+              "_key": "a54d60fa9563"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "d5eb37d9d6d5",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "5.3.3",
+              "_key": "fa08ec9f32e8"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Microsoft Edge (Please note that there are no specific instructions at this time, but Microsoft support will be able to assist)",
+              "_key": "1858bd95f912"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "f9ad2e94db2a",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "5.3.4",
+              "_key": "ce880a9cef28"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Safari (macOS)",
+              "_key": "6a37df066c54"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "83901e42b452",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "5.3.5",
+              "_key": "66a0d1090804"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Safari (iOS)",
+              "_key": "34ad53b82d17"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "dbaab3e75eec",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "5.3.6",
+              "_key": "65e2ca68af31"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Mozilla Firefox",
+              "_key": "72b4024a4ebd"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "0a1c14bda58d",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "5.3.7",
+              "_key": "fa23f76197e5"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Android (Please refer to your device’s documentation for manufacturers’ own browsers)",
+              "_key": "881761241382"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "72bc014390bd",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "6. Changes to this Cookie Policy",
+              "_key": "30ad9642266e"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "07c0b62b39c9",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "6.1",
+              "_key": "9ac7f2ad3a70"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " We may alter this Cookie Policy at any time. Any such changes will become binding on you on your first use of Our Site after the changes have been made. You are therefore advised to check this page from time to time.",
+              "_key": "b7f650185de5"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "d3251c4c5436",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "6.2",
+              "_key": "d0f887560d9a"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " In the event of any conflict between the current version of this Cookie Policy and any previous version(s), the provisions current and in effect shall prevail unless it is expressly stated otherwise.",
+              "_key": "7e0022ed8371"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "e8510d469899",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "7. Further Information",
+              "_key": "96e770183c41"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "h3"
+        },
+        {
+          "_key": "ebcdccfaea13",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "7.1",
+              "_key": "c4160af4b4ed"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " If you would like to know more about how We use Cookies, please contact Us at ",
+              "_key": "918243950298"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "info@digitalcommand.co",
+              "_key": "e8fdec2ace3b"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ".",
+              "_key": "634ff9941238"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "8b2e22c3de3d",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "7.2",
+              "_key": "4009d722218d"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " For more information about privacy, data protection and our terms and conditions, please visit the following:",
+              "_key": "dc1dccece670"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "97033a1348d7",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "7.2.1",
+              "_key": "c90b016137f1"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " ",
+              "_key": "775f97eef983"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "4718f3b8cc47"
+              ],
+              "text": "Privacy Policy",
+              "_key": "bfae95cd9a11"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "4718f3b8cc47",
+              "_type": "link",
+              "href": "https://learn.digitalcommand.co/privacy",
+              "openInNewTab": true
+            }
+          ],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "9d318180a238",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "7.2.1",
+              "_key": "65b2ba3a4e9c"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " ",
+              "_key": "2d0a032ef655"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "954eeba305ae"
+              ],
+              "text": "Terms & Conditions",
+              "_key": "bdc7411074e5"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "954eeba305ae",
+              "_type": "link",
+              "href": "https://learn.digitalcommand.co/terms",
+              "openInNewTab": true
+            }
+          ],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ],
+      "tone": "light"
+    }
+  ]
+}

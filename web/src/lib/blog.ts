@@ -5,6 +5,8 @@ import { getAuthors, getCategories, getPosts, getTags, type BlogCategory } from 
 import { localizeWordPressAssets } from './wordpress-assets'
 import { belongsToArchive, mergeAuthorArchives, mergeTagArchives } from './archive-membership'
 import wordpressArchives from '../content/wordpress-archives.json'
+import { selectArchiveImage } from './archive-image'
+import { contextualizeHistoricalForecast } from './historical-forecast'
 
 export const POSTS_PER_PAGE = 10
 
@@ -32,7 +34,7 @@ export async function getBlogData(): Promise<{ posts: BlogPostSummary[], categor
   if (import.meta.env.CONTENT_SOURCE === 'export') {
     const docs = readFileSync(resolve(process.cwd(), '../migration/sanity/import.ndjson'), 'utf8')
       .split('\n').filter(Boolean).map((line) => JSON.parse(line))
-    const posts = getExportedPosts()
+    const posts = getExportedPosts().map(post => ({ ...post, excerpt: contextualizeHistoricalForecast(post.excerpt) }))
     const categories = docs.filter((doc) => doc._type === 'category').map((category) => ({
       title: category.title as string,
       path: category.path as string,
@@ -44,12 +46,18 @@ export async function getBlogData(): Promise<{ posts: BlogPostSummary[], categor
 
   const [posts, categories] = await Promise.all([getPosts(), getCategories()])
   return {
-    posts: posts.map((post) => ({ ...post, imageUrl: post.heroImage?.asset?.url || (post.heroImage?.sourceUrl || post.legacyFeaturedImageUrl ? localizeWordPressAssets(post.heroImage?.sourceUrl || post.legacyFeaturedImageUrl || '') : null) })),
+    posts: posts.map((post) => ({ ...post, excerpt: post.excerpt ? contextualizeHistoricalForecast(post.excerpt) : post.excerpt, imageUrl: selectArchiveImage(post, localizeWordPressAssets) })),
     categories: withEmptyCategory(categories),
   }
 }
 
 function withEmptyCategory(categories: BlogCategory[]) {
+  const seen = new Set<string>()
+  for (const category of categories) {
+    if (!/^\/category\/[a-z0-9]+(?:-[a-z0-9]+)*$/.test(category.path)) throw new Error(`Invalid category archive path: ${category.path}`)
+    if (seen.has(category.path)) throw new Error(`Duplicate category archive path: ${category.path}`)
+    seen.add(category.path)
+  }
   // WordPress exposes this archive even when no posts use its default category.
   return categories.some((category) => category.path === '/category/uncategorized')
     ? categories

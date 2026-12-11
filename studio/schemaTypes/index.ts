@@ -2,6 +2,11 @@ import { defineArrayMember, defineField, defineType } from 'sanity'
 import { ImportedPostInput } from './ImportedPostInput'
 import { PreparedSectionsInput } from './PreparedSectionsInput'
 
+const SNAPSHOT_PAGE_PATHS = [
+  '/', '/solutions', '/launchpad', '/consulting', '/get-navi', '/change-management',
+  '/expert-network', '/resources', '/events', '/webinars', '/digital-academy',
+  '/fellowship', '/about-us', '/our-story', '/faq', '/contact', '/230k-by-2030',
+] as const
 const CORE_PAGE_PATHS = [
   '/',
   '/solutions',
@@ -28,6 +33,11 @@ const CORE_PAGE_PATHS = [
   '/contact',
   '/230k-by-2030',
   '/404',
+  '/vector',
+  '/500',
+  '/3xx',
+  '/sitemap.xml',
+  '/webinars/ai-for-everyone',
 ] as const
 const ROUTABLE_DOCUMENT_TYPES = ['marketingPage', 'post', 'category'] as const
 
@@ -50,7 +60,13 @@ function pathField(title = 'Original site path') {
           if (!value || typeof value !== 'string') return true
 
           const path = normalizePath(value)
-          if (CORE_PAGE_PATHS.includes(path as (typeof CORE_PAGE_PATHS)[number])) {
+          if (context.document?._type === 'category' && !/^\/category\/[a-z0-9]+(?:-[a-z0-9]+)*$/.test(path)) {
+            return 'Use /category/ followed by a lowercase slug, for example /category/digital-skills.'
+          }
+          if (context.document?._type !== 'category' && (/^\/(?:author|tag|category)\//.test(path) || /^\/blog\/page\/\d+$/.test(path))) {
+            return `${path} is reserved for a generated archive.`
+          }
+          if (CORE_PAGE_PATHS.includes(path as (typeof CORE_PAGE_PATHS)[number]) && !(context.document?._type === 'marketingPage' && SNAPSHOT_PAGE_PATHS.includes(path as (typeof SNAPSHOT_PAGE_PATHS)[number]))) {
             return `${path} is owned by Astro. Add or edit that page in web/src/pages instead.`
           }
 
@@ -86,6 +102,7 @@ const seo = defineType({
 
 const figure = defineType({
   name: 'figure', title: 'Image', type: 'image', options: { hotspot: true },
+  validation: rule => rule.custom(value => !value || value.asset || value.sourceUrl ? true : 'Choose an uploaded image or provide a source URL.'),
   fields: [
     defineField({ name: 'alt', title: 'Alternative text', type: 'string', description: 'Describe the image; leave empty only when it is decorative.' }),
     defineField({ name: 'caption', title: 'Caption', type: 'string' }),
@@ -100,6 +117,9 @@ const importedFigure = defineType({
     defineField({ name: 'sourceUrl', title: 'Original media URL', type: 'url', validation: rule => rule.required() }),
     defineField({ name: 'alt', title: 'Alternative text', type: 'string', description: 'Describe the image; leave empty only when it is decorative.' }),
     defineField({ name: 'caption', title: 'Caption', type: 'string' }),
+    defineField({ name: 'linkHref', title: 'Image link', type: 'string', description: 'Optional URL or site path.' }),
+    defineField({ name: 'linkLabel', title: 'Image link label', type: 'string', description: 'Describe the destination when the image alternative text does not.' }),
+    defineField({ name: 'openInNewTab', title: 'Open image link in a new tab', type: 'boolean', initialValue: false }),
   ],
   preview: { select: { alt: 'alt', caption: 'caption' }, prepare: ({ alt, caption }) => ({ title: caption || alt || 'Imported image', subtitle: 'Imported image' }) },
 })
@@ -113,6 +133,16 @@ const video = defineType({
     defineField({ name: 'captionUrl', title: 'Captions URL', type: 'url' }),
   ],
   preview: { select: { title: 'title', subtitle: 'url' } },
+})
+
+const calendarEmbed = defineType({
+  name: 'calendarEmbed', title: 'Events calendar', type: 'object',
+  description: 'Embed a Styled Calendar using its calendar ID.',
+  fields: [
+    defineField({ name: 'title', title: 'Accessible title', type: 'string', initialValue: 'Digital Command calendar', validation: rule => rule.required() }),
+    defineField({ name: 'calendarId', title: 'Calendar ID', type: 'string', validation: rule => rule.required().regex(/^[A-Za-z0-9]+$/, { name: 'calendar ID' }) }),
+  ],
+  preview: { select: { title: 'title', subtitle: 'calendarId' } },
 })
 
 const contentTable = defineType({
@@ -156,6 +186,7 @@ const richText = defineType({
     defineArrayMember({ type: 'figure' }),
     defineArrayMember({ type: 'importedFigure' }),
     defineArrayMember({ type: 'videoEmbed' }),
+    defineArrayMember({ type: 'calendarEmbed' }),
     defineArrayMember({ type: 'contentTable' }),
     defineArrayMember({ type: 'contentDivider' }),
     defineArrayMember({ type: 'listBoundary' }),
@@ -176,6 +207,7 @@ const contentSection = defineType({
     defineField({ name: 'heading', title: 'Heading', type: 'string', validation: rule => rule.required() }),
     defineField({ name: 'body', title: 'Content', type: 'richText' }),
     defineField({ name: 'image', title: 'Image', type: 'figure' }),
+    defineField({ name: 'imageIsLink', title: 'Link the image to the section link', type: 'boolean', initialValue: false, description: 'Use when the image is also a call to action. Add a section link below.', validation: rule => rule.custom((value, context) => !value || (context.parent && typeof context.parent === 'object' && 'image' in context.parent && 'link' in context.parent && context.parent.image && context.parent.link) ? true : 'Add an image and section link first.') }),
     defineField({ name: 'imageSide', title: 'Image position', type: 'string', options: { list: [{ title: 'Right', value: 'right' }, { title: 'Left', value: 'left' }], layout: 'radio' }, initialValue: 'right' }),
     defineField({ name: 'tone', title: 'Background', type: 'string', options: { list: [{ title: 'White', value: 'light' }, { title: 'Soft purple', value: 'soft' }, { title: 'Dark purple', value: 'dark' }] }, initialValue: 'light' }),
     defineField({ name: 'link', title: 'Optional link', type: 'sectionLink' }),
@@ -183,20 +215,90 @@ const contentSection = defineType({
   preview: { select: { title: 'heading' }, prepare: ({ title }) => ({ title: title || 'Content and image', subtitle: 'Content section' }) },
 })
 
+const heroSection = defineType({
+  name: 'heroSection', title: 'Page hero', type: 'object',
+  description: 'A page-opening headline with an optional background image. Place it first and use only one per page.',
+  fields: [
+    defineField({ name: 'heading', title: 'Headline', type: 'string', validation: rule => rule.required() }),
+    defineField({ name: 'eyebrow', title: 'Small label above headline', type: 'string' }),
+    defineField({ name: 'introduction', title: 'Introduction', type: 'text', rows: 3 }),
+    defineField({ name: 'image', title: 'Background image', type: 'figure' }),
+    defineField({ name: 'illustration', title: 'Optional foreground image', type: 'figure' }),
+    defineField({ name: 'tone', title: 'Hero background', type: 'string', options: { list: [{ title: 'Dark', value: 'dark' }, { title: 'Light', value: 'light' }], layout: 'radio' }, initialValue: 'dark' }),
+    defineField({ name: 'size', title: 'Hero size', type: 'string', options: { list: [{ title: 'Compact', value: 'compact' }, { title: 'Large', value: 'large' }], layout: 'radio' }, initialValue: 'compact' }),
+    defineField({ name: 'alignment', title: 'Text alignment', type: 'string', options: { list: [{ title: 'Left', value: 'left' }, { title: 'Center', value: 'center' }], layout: 'radio' }, initialValue: 'left' }),
+    defineField({ name: 'link', title: 'Optional link', type: 'sectionLink' }),
+    defineField({ name: 'secondaryLink', title: 'Optional secondary link', type: 'sectionLink' }),
+    defineField({ name: 'brandImage', title: 'Optional partner logo', type: 'figure' }),
+  ],
+  preview: { select: { title: 'heading' }, prepare: ({ title }) => ({ title: title || 'Page hero', subtitle: 'Page hero' }) },
+})
+
 const featureSection = defineType({
   name: 'featureSection', title: 'Feature list', type: 'object',
   fields: [
     defineField({ name: 'heading', title: 'Heading', type: 'string', validation: rule => rule.required() }),
     defineField({ name: 'introduction', title: 'Introduction', type: 'text', rows: 3 }),
+    defineField({ name: 'closing', title: 'Optional closing text', type: 'text', rows: 3 }),
+    defineField({ name: 'link', title: 'Optional section link', type: 'sectionLink' }),
     defineField({ name: 'items', title: 'Features', type: 'array', validation: rule => rule.required().min(1), of: [defineArrayMember({
       name: 'featureItem', title: 'Feature', type: 'object', fields: [
+        defineField({ name: 'eyebrow', title: 'Optional label above title', type: 'string' }),
         defineField({ name: 'title', title: 'Title', type: 'string', validation: rule => rule.required() }),
         defineField({ name: 'description', title: 'Description', type: 'text', rows: 3 }),
+        defineField({ name: 'image', title: 'Optional image or icon', type: 'figure' }),
+        defineField({ name: 'imageStyle', title: 'Image style', type: 'string', options: { list: [{ title: 'Icon', value: 'icon' }, { title: 'Photograph', value: 'photo' }, { title: 'Portrait', value: 'portrait' }], layout: 'radio' }, initialValue: 'icon', hidden: ({ parent }) => !parent?.image }),
         defineField({ name: 'link', title: 'Optional link', type: 'sectionLink' }),
       ], preview: { select: { title: 'title' } },
     })] }),
   ],
   preview: { select: { title: 'heading' }, prepare: ({ title }) => ({ title: title || 'Feature list', subtitle: 'Feature section' }) },
+})
+
+const faqSection = defineType({
+  name: 'faqSection', title: 'Questions and answers', type: 'object',
+  fields: [
+    defineField({ name: 'heading', title: 'Heading', type: 'string', validation: rule => rule.required() }),
+    defineField({ name: 'introduction', title: 'Introduction', type: 'text', rows: 3 }),
+    defineField({ name: 'questions', title: 'Questions', type: 'array', validation: rule => rule.required().min(1), of: [defineArrayMember({
+      name: 'faqItem', title: 'Question and answer', type: 'object', fields: [
+        defineField({ name: 'question', title: 'Question', type: 'string', validation: rule => rule.required() }),
+        defineField({ name: 'answer', title: 'Answer', type: 'richText', validation: rule => rule.required().min(1) }),
+      ], preview: { select: { title: 'question' } },
+    })] }),
+  ],
+  preview: { select: { title: 'heading' }, prepare: ({ title }) => ({ title: title || 'Questions and answers', subtitle: 'FAQ section' }) },
+})
+
+const latestPostsSection = defineType({
+  name: 'latestPostsSection', title: 'Latest blog posts', type: 'object',
+  fields: [
+    defineField({ name: 'heading', title: 'Heading', type: 'string', validation: rule => rule.required() }),
+    defineField({ name: 'limit', title: 'Number of posts', type: 'number', initialValue: 3, validation: rule => rule.required().integer().min(1).max(6) }),
+  ],
+  preview: { select: { title: 'heading' }, prepare: ({ title }) => ({ title: title || 'Latest blog posts', subtitle: 'Posts from Sanity' }) },
+})
+
+const imageGallerySection = defineType({
+  name: 'imageGallerySection', title: 'Image gallery', type: 'object',
+  fields: [
+    defineField({ name: 'heading', title: 'Heading', type: 'string', validation: rule => rule.required() }),
+    defineField({ name: 'layout', title: 'Layout', type: 'string', options: { list: [{ title: 'Grid', value: 'grid' }, { title: 'Scrollable gallery', value: 'carousel' }], layout: 'radio' }, initialValue: 'grid' }),
+    defineField({ name: 'hideHeading', title: 'Visually hide heading', type: 'boolean', initialValue: false, description: 'Keep the heading available to assistive technology when the surrounding page already introduces the gallery.' }),
+    defineField({ name: 'images', title: 'Images', type: 'array', of: [defineArrayMember({ type: 'figure' })], validation: rule => rule.required().min(1).max(8) }),
+  ],
+  preview: { select: { title: 'heading' }, prepare: ({ title }) => ({ title: title || 'Image gallery', subtitle: 'Image gallery' }) },
+})
+
+const copyTemplateSection = defineType({
+  name: 'copyTemplateSection', title: 'Copyable text', type: 'object',
+  fields: [
+    defineField({ name: 'heading', title: 'Heading', type: 'string', validation: rule => rule.required() }),
+    defineField({ name: 'introduction', title: 'Introduction', type: 'text', rows: 3 }),
+    defineField({ name: 'template', title: 'Text to copy', type: 'text', rows: 12, validation: rule => rule.required() }),
+    defineField({ name: 'buttonLabel', title: 'Button label', type: 'string', initialValue: 'Copy text', validation: rule => rule.required() }),
+  ],
+  preview: { select: { title: 'heading' }, prepare: ({ title }) => ({ title: title || 'Copyable text', subtitle: 'Copyable text' }) },
 })
 
 const sharedFields = [
@@ -209,10 +311,11 @@ const sharedFields = [
 
 const marketingPage = defineType({
   name: 'marketingPage', title: 'Marketing landing page', type: 'document',
-  description: 'Campaign and marketing pages rendered by Astro from Sanity content. Core website pages live in the Astro codebase.',
+  description: 'Campaign pages and reviewed replacements for snapshot-backed pages rendered by Astro.',
   fields: [
     ...sharedFields,
-    defineField({ name: 'sections', title: 'Page sections', type: 'array', of: [defineArrayMember({ type: 'contentSection' }), defineArrayMember({ type: 'featureSection' })], components: { input: PreparedSectionsInput }, description: 'Adding sections replaces the entire imported page and rich-text content on the website. Recreate and review the whole page before publishing.' }),
+    defineField({ name: 'renderAsCorePage', title: 'Use this page for its main site path', type: 'boolean', initialValue: false, hidden: ({ document }) => !SNAPSHOT_PAGE_PATHS.includes(document?.path as (typeof SNAPSHOT_PAGE_PATHS)[number]), description: 'Turn on only after the complete page has been reviewed. Publishing with this enabled replaces the snapshot at this path on the next site build.', validation: rule => rule.custom((value, context) => !value || (SNAPSHOT_PAGE_PATHS.includes(context.document?.path as (typeof SNAPSHOT_PAGE_PATHS)[number]) && Array.isArray(context.document?.sections) && context.document.sections.length > 0) ? true : 'Choose a snapshot-backed path and add at least one complete page section.') }),
+    defineField({ name: 'sections', title: 'Page sections', type: 'array', of: [defineArrayMember({ type: 'heroSection' }), defineArrayMember({ type: 'contentSection' }), defineArrayMember({ type: 'featureSection' }), defineArrayMember({ type: 'faqSection' }), defineArrayMember({ type: 'latestPostsSection' }), defineArrayMember({ type: 'imageGallerySection' }), defineArrayMember({ type: 'copyTemplateSection' })], validation: rule => rule.custom(value => !Array.isArray(value) || value.every((section, index) => !section || typeof section !== 'object' || !('_type' in section) || section._type !== 'heroSection' || index === 0) ? true : 'A page hero can only appear as the first section.'), components: { input: PreparedSectionsInput }, description: 'Adding sections replaces the entire imported page and rich-text content on the website. Recreate and review the whole page before publishing.' }),
     defineField({ name: 'body', title: 'Content', type: 'richText', components: { input: ImportedPostInput }, description: 'Adding content here replaces the entire imported WordPress page on the website. Copy and review all existing content before publishing.' }),
     defineField({ name: 'legacyHtml', title: 'Imported WordPress HTML', type: 'text', rows: 12, readOnly: true, description: 'Sanitized migration source. Replace with structured content as pages are redesigned.' }),
     defineField({ name: 'legacyTemplate', title: 'WordPress template', type: 'string', readOnly: true }),
@@ -281,4 +384,4 @@ const post = defineType({
   preview: { select: { title: 'title', subtitle: 'path', media: 'heroImage' } },
 })
 
-export const schemaTypes = [seo, figure, importedFigure, video, contentTable, contentDivider, listBoundary, richText, sectionLink, contentSection, featureSection, marketingPage, author, category, tag, post]
+export const schemaTypes = [seo, figure, importedFigure, video, calendarEmbed, contentTable, contentDivider, listBoundary, richText, sectionLink, heroSection, contentSection, featureSection, faqSection, latestPostsSection, imageGallerySection, copyTemplateSection, marketingPage, author, category, tag, post]

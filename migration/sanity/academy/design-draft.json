@@ -11,26 +11,18 @@
   },
   "sections": [
     {
-      "_type": "contentSection",
-      "_key": "intro",
-      "heading": "Explore the guide",
-      "body": [
-        {
-          "_type": "block",
-          "_key": "intro-0",
-          "style": "normal",
-          "markDefs": [],
-          "children": [
-            {
-              "_type": "span",
-              "_key": "intro-0-text",
-              "text": "Empowering educators, leaders, and trainers to craft transformative learning journeys tailored to the digital-first world.",
-              "marks": []
-            }
-          ]
-        }
-      ],
+      "_type": "heroSection",
+      "_key": "guide-hero",
+      "eyebrow": "Free guide",
+      "heading": "Transform Adult Learning with Curiosity-Driven Experiences",
+      "introduction": "Empowering educators, leaders, and trainers to craft transformative learning journeys tailored to the digital-first world.",
       "tone": "light",
+      "size": "large",
+      "illustration": {
+        "_type": "figure",
+        "sourceUrl": "https://lwfiles.mycourse.app/66231412e57161e45bb2d66a-public/147b872b345cd49c2414b2ea83565ca2.png",
+        "alt": "Cover of Unlock Their Potential: Curiosity-Driven Learning Experiences"
+      },
       "link": {
         "_type": "sectionLink",
         "label": "Get your free guide",
@@ -40,7 +32,7 @@
     {
       "_type": "featureSection",
       "_key": "benefits",
-      "heading": "What you’ll learn",
+      "heading": "Ready to embrace digital-first principles to energize learning?",
       "items": [
         {
           "_type": "featureItem",
@@ -64,7 +56,7 @@
           "_type": "featureItem",
           "_key": "benefits-3",
           "title": "Apply AI",
-          "description": "Use AI to design real-world scenarios that engage problem-solving."
+          "description": "Leverage AI to design impactful, real-world scenarios to engage problem-solving."
         },
         {
           "_type": "featureItem",
@@ -72,7 +64,8 @@
           "title": "Create learning moments",
           "description": "Create transformative learning moments with actionable insights backed by neuroscience."
         }
-      ]
+      ],
+      "introduction": "Learning isn’t just about knowledge—it’s about sparking curiosity."
     },
     {
       "_type": "contentSection",
@@ -81,14 +74,56 @@
       "body": [
         {
           "_type": "block",
-          "_key": "authors-0",
+          "_key": "authors-brian-heading",
+          "style": "h3",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "authors-brian-heading-text",
+              "text": "Dr. Brian Lambert",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "authors-brian",
           "style": "normal",
           "markDefs": [],
           "children": [
             {
               "_type": "span",
-              "_key": "authors-0-text",
-              "text": "Dr. Brian Lambert and Erich Starrett",
+              "_key": "authors-brian-text",
+              "text": "Dr. Brian Lambert is a renowned expert in leadership development and organizational behavior. With over 20 years of experience coaching executives and teams, Dr. Lambert specializes in helping individuals and organizations break through cognitive and emotional barriers to unlock their full potential. As a sought-after speaker and author, he has inspired thousands to rethink their approach to productivity, adaptability, and success in the digital age.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "authors-erich-heading",
+          "style": "h3",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "authors-erich-heading-text",
+              "text": "Erich Starrett",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "authors-erich",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "authors-erich-text",
+              "text": "Erich Starrett is a workplace innovator with a passion for simplifying complexity and driving meaningful change. With a career spanning more than 15 years, Erich has worked with global organizations to enhance team dynamics, foster innovation, and improve workplace productivity. His ability to identify and address the barriers to progress has made him a trusted advisor for leaders navigating today’s fast-paced digital landscape. In \"Unlocking their Potential\" Erich shares his insights into balancing control, building trust, and embracing imperfection to create teachable moments.",
               "marks": []
             }
           ]
@@ -159,7 +194,21 @@
             {
               "_type": "span",
               "_key": "cta-0-text",
-              "text": "Take the first step in transformative learning design. Empower adult learners through curiosity-driven experiences and actionable strategies.",
+              "text": "Take the first step in transformative learning design.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "cta-1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "cta-1-text",
+              "text": "Empower adult learners to unlock their potential through curiosity-driven experiences. This guide provides you with the tools and strategies to create learning programs that inspire action, critical thinking, and meaningful results.",
               "marks": []
             }
           ]

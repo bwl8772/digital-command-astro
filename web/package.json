@@ -10,21 +10,31 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && npm run audit:wordpress-links && npm run audit:metadata",
+    "predev": "npm run images:archive",
+    "build": "astro build && npm run build:redirects && npm run audit:wordpress-links && npm run audit:metadata && npm run audit:railway-output",
+    "prebuild": "npm run images:archive",
     "audit:wordpress-links": "node scripts/audit-wordpress-links.mjs",
     "audit:metadata": "node scripts/audit-build-metadata.mjs",
+    "build:redirects": "node scripts/generate-railway-redirects.mjs",
+    "audit:railway-output": "node scripts/audit-railway-output.mjs",
+    "images:academy": "node scripts/generate-academy-responsive.mjs",
+    "images:archive": "node scripts/generate-archive-responsive.mjs",
+    "images:archive:refresh": "node scripts/refresh-archive-sources.mjs",
+    "images:wordpress-index": "node scripts/index-wordpress-responsive.mjs",
+    "test:archive-image": "node scripts/test-archive-image.mjs",
+    "test:legacy-capabilities": "node scripts/test-legacy-capabilities.mjs",
     "preview": "astro preview",
     "check": "astro check",
     "astro": "astro"
   },
   "dependencies": {
     "@portabletext/astro": "^0.2.0",
-    "@sanity/astro": "^3.6.1",
     "@sanity/client": "^8.15.0",
     "@sanity/image-url": "^2.1.1",
     "astro": "^7.4.8",
     "groq": "^6.22.0",
-    "parse5": "8.1.1"
+    "parse5": "8.1.1",
+    "sharp": "0.35.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",

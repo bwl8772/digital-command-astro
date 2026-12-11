@@ -1,0 +1,123 @@
+{
+  "_id": "drafts.wordpress.page.6752",
+  "_type": "marketingPage",
+  "title": "Livestream",
+  "path": "/live",
+  "sourceUrl": "https://digitalcommand.co/live/",
+  "seo": {
+    "_type": "seo",
+    "description": "Watch the Brian Lambert Show and explore previous conversations about digital transformation.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Livestream Watch page",
+      "introduction": "Welcome to the live stream watch page.",
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "broadcast",
+      "heading": "Watch the broadcast!",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "schedule",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "schedule-text",
+              "marks": [],
+              "text": "Be sure to join the Brian Lambert show weekly at noon eastern (5 pm UTC)."
+            }
+          ]
+        },
+        {
+          "_type": "videoEmbed",
+          "_key": "player",
+          "title": "The Brian Lambert Show livestream",
+          "url": "https://player.restream.io/?token=91071b89fc4540efa94f5ab761d5f824"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "previous",
+      "heading": "Previous shows",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "previous-copy",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "previous-copy-text",
+              "marks": [],
+              "text": "Watch previous shows on YouTube."
+            }
+          ]
+        }
+      ],
+      "link": {
+        "_type": "sectionLink",
+        "label": "Watch previous shows on YouTube",
+        "href": "https://www.youtube.com/playlist?list=PLl_Ged-mdZZVFHsMmmd0pDAq_tggBk7EF"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "about",
+      "heading": "About the show",
+      "body": [
+        {
+          "_type": "block",
+          "_key": "about-1",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "about-1-text",
+              "marks": [],
+              "text": "The Brian Lambert Show is your go-to destination for mastering the digital economy."
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "about-2",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "about-2-text",
+              "marks": [],
+              "text": "Hosted by digital transformation expert Brian Lambert, this dynamic, interactive show blends expert insights, live problem-solving, and actionable strategies to help professionals and businesses thrive in today’s digital-first world. From breaking down complex tech topics to showcasing real-world solutions for modern challenges, the show empowers viewers with the skills and confidence needed to lead and succeed in the evolving digital landscape."
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "about-3",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "about-3-text",
+              "marks": [],
+              "text": "Tune in weekly to learn, engage, and future-proof your career—because mastering change starts here!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

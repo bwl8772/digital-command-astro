@@ -1,5 +1,7 @@
 # build output
-dist/
+/dist/
+# Regenerated from local source images before Astro builds or starts.
+/public/archive-responsive/
 # generated types
 .astro/
 

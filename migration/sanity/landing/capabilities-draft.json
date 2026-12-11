@@ -1,0 +1,715 @@
+{
+  "_id": "drafts.wordpress.page.8437",
+  "_type": "marketingPage",
+  "title": "Capabilities",
+  "path": "/capabilities",
+  "sourceUrl": "https://digitalcommand.co/capabilities/",
+  "seo": {
+    "_type": "seo",
+    "description": "Explore Digital Command capabilities in digital skills, leadership, and workforce transformation.",
+    "noIndex": true
+  },
+  "sections": [
+    {
+      "_type": "heroSection",
+      "_key": "intro",
+      "heading": "Digital Command, llc",
+      "introduction": "Master Change. Lead with Command.",
+      "size": "compact"
+    },
+    {
+      "_type": "contentSection",
+      "_key": "company",
+      "heading": "Company details",
+      "body": [
+        {
+          "_key": "854a253439a9",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Name",
+              "_key": "3c96f63571d7"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ": Digital Command, LLC",
+              "_key": "348fff66cd8d"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "88edefe5e26b",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Founded",
+              "_key": "d158f386bdea"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ": October 20, 2020",
+              "_key": "c5c6103d0304"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "e62e40d0163b",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Incorporated in",
+              "_key": "8d402e543c9e"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ": North Carolina",
+              "_key": "2760d1d64620"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "b5e074816379",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Type",
+              "_key": "5d55a3c3f25c"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ": Limited Liability Company (LLC)",
+              "_key": "a7f9899ceccb"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "239963a80576",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Certifications",
+              "_key": "fbff1e799971"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": ": Veteran-Owned Small Business (VOSB)",
+              "_key": "1d39851dd5e2"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ],
+      "image": {
+        "_type": "figure",
+        "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/01/cyber-intelligence-team-of-experts-in-a-governmental-hacking-room-1024x575.jpg",
+        "alt": "Cyber intelligence team of experts in a governmental hacking room"
+      }
+    },
+    {
+      "_type": "contentSection",
+      "_key": "overview",
+      "heading": "Overview",
+      "body": [
+        {
+          "_key": "275efdb494b5",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Digital Command, LLC specializes in empowering government agencies and organizations to thrive in the digital-first economy. As a Veteran-Owned Small Business, we provide expertise in digital skills training, leadership development, and workforce transformation, ensuring measurable success in navigating the rapidly evolving digital landscape.",
+              "_key": "b601b6d68de2"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        },
+        {
+          "_key": "b98a59ceb8dc",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Our solutions are designed to address the unique challenges of government teams, focusing on AI and data literacy, change management, and operational optimization. With proven methodologies like “The Five Tangles” and actionable strategies from tools such as",
+              "_key": "d3857546e88c"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "8858ddc30a93",
+                "em"
+              ],
+              "text": " The AI Lead: Overcoming Data Drag",
+              "_key": "1addb073a6b0"
+            },
+            {
+              "_type": "span",
+              "marks": [
+                "8858ddc30a93"
+              ],
+              "text": ",",
+              "_key": "3a6bff033208"
+            },
+            {
+              "_type": "span",
+              "marks": [],
+              "text": " Digital Command empowers leaders to break barriers and achieve operational excellence.",
+              "_key": "42cba0189875"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "8858ddc30a93",
+              "_type": "link",
+              "href": "https://drbrianlambert.com/ai-lead/",
+              "openInNewTab": true
+            }
+          ],
+          "_type": "block",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "competencies",
+      "heading": "Core Competencies",
+      "body": [
+        {
+          "_key": "aa09bed451f7",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "f99aa1f63ec9"
+              ],
+              "text": "Digital Skills Training",
+              "_key": "ceb7670d38f3"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "f99aa1f63ec9",
+              "_type": "link",
+              "href": "/digital-academy/"
+            }
+          ],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "f0440d2f873d",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "9e296c1a371b"
+              ],
+              "text": "Leadership Development",
+              "_key": "34215a2cd310"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "9e296c1a371b",
+              "_type": "link",
+              "href": "/consulting/"
+            }
+          ],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "2cc370922578",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "6abacf692c1d"
+              ],
+              "text": "Workforce Transformation",
+              "_key": "ad6da8c23a27"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "6abacf692c1d",
+              "_type": "link",
+              "href": "/consulting/"
+            }
+          ],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "listBoundary",
+          "_key": "6884b39d7402"
+        },
+        {
+          "_key": "3e664647ed55",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "951109c4fd08"
+              ],
+              "text": "AI and Data Literacy Programs",
+              "_key": "02c048458fd9"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "951109c4fd08",
+              "_type": "link",
+              "href": "/digital-academy"
+            }
+          ],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "3f338a2e40b8",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "0a443b6f4ad5"
+              ],
+              "text": "Tailored Curriculum Development",
+              "_key": "183a1c5e10aa"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "0a443b6f4ad5",
+              "_type": "link",
+              "href": "/consulting"
+            }
+          ],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "49cd7552abad",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "44c50812f553"
+              ],
+              "text": "Workforce Development for Future",
+              "_key": "f14f0dc3f591"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "44c50812f553",
+              "_type": "link",
+              "href": "https://learn.digitalcommand.co/shift"
+            }
+          ],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "listBoundary",
+          "_key": "d4cbad25a938"
+        },
+        {
+          "_key": "2c3b8c008216",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "935bc75daca6"
+              ],
+              "text": "AI Leadership Coaching",
+              "_key": "5646c9cee74c"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "935bc75daca6",
+              "_type": "link",
+              "href": "/change-management/"
+            }
+          ],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "a26fe18e56cf",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "8d19de6778e5"
+              ],
+              "text": "Strategic Playbooks",
+              "_key": "f9d68cdd9445"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "8d19de6778e5",
+              "_type": "link",
+              "href": "/consulting/"
+            }
+          ],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "405b7aad8eac",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [
+                "e486a950ca6d"
+              ],
+              "text": "Digital Equity Initiatives",
+              "_key": "85c0b7181817"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "e486a950ca6d",
+              "_type": "link",
+              "href": "/230k-by-2030/"
+            }
+          ],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "certifications",
+      "heading": "Certifications and Compliance",
+      "body": [
+        {
+          "_key": "95016cd77c72",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Certifications: Veteran-Owned Small Business (VOSB)",
+              "_key": "ec10e1393a81"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "d4da36a9199a",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Compliance: Adherence to industry standards for workforce transformation and digital literacy",
+              "_key": "f7509b194cf3"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "29c073aec172",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "NAICS Codes:",
+              "_key": "a37bc113ec52"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_type": "listBoundary",
+          "_key": "28c1967c1d09"
+        },
+        {
+          "_key": "dc2edc684bc7",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "611430: Professional and Management Development Training",
+              "_key": "7eb49708e6ae"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "d2b40ce36025",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "611420: Computer Training",
+              "_key": "1832a036a9de"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        },
+        {
+          "_key": "25d6398e5858",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "541611: Administrative Management and General Management Consulting Services",
+              "_key": "6a15ba429b76"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal",
+          "level": 1,
+          "listItem": "bullet"
+        }
+      ]
+    },
+    {
+      "_type": "featureSection",
+      "_key": "differentiators",
+      "heading": "Key Differentiators",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "feature-1",
+          "title": "Action-Oriented",
+          "description": "Our “Digital First, Job Second” core philosophy ensures immediate, measurable impact. By prioritizing digital fluency, we empower teams to tackle challenges head-on and adapt seamlessly to a technology-driven world."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "feature-2",
+          "title": "AI and Big Data Expertise",
+          "description": "Combining cutting-edge knowledge in AI and data integration, we deliver solutions that eliminate inefficiencies and unlock the full potential of advanced technologies. From real-time analytics to ethical AI adoption, our expertise ensures optimized decision-making and operational excellence."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "feature-3",
+          "title": "Tailored Specifically for the Digtial Age",
+          "description": "Through our academy, we offer tailored learning paths and practical training, empowering individuals and organizations with skills in AI, data literacy, and leadership. These programs ensure teams are equipped with the tools to thrive in the evolving digital workplace."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "feature-4",
+          "title": "Proven Frameworks",
+          "description": "Digital Command leverages its expertise in overcoming transformation barriers with methodologies like The Five Tangles, addressing resistance to change, and fostering innovation in organizations of all sizes."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "feature-5",
+          "title": "Proven Blueprint for Transformation",
+          "description": "Our foundational content based on the best-selling and awards winning book, The AI Lead: Overcoming Data Drag, provides leaders with actionable insights to address organizational bottlenecks, optimize workflows, and lead with precision in the AI age. It serves as both a guide and inspiration for leveraging AI for strategic success."
+        },
+        {
+          "_type": "featureItem",
+          "_key": "feature-6",
+          "title": "New Foundations for the Digital Age",
+          "description": "We build resilient, digitally fluent teams by emphasizing accessibility, equity, and innovation. Our commitment to foundational digital skills bridges the gap between technical expertise and leadership, creating a sustainable future for professionals and organizations alike."
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "help",
+      "heading": "Need Help?",
+      "body": [
+        {
+          "_key": "dc9e405cd493",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Tell us a bit about your needs, and we’ll connect you with the right solutions to help you take command.",
+              "_key": "9d2381eb410d"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        }
+      ],
+      "link": {
+        "_type": "sectionLink",
+        "label": "+1 980.202.2906",
+        "href": "tel:+19802022906"
+      }
+    },
+    {
+      "_type": "featureSection",
+      "_key": "testimonials",
+      "heading": "Testimonials",
+      "items": [
+        {
+          "_type": "featureItem",
+          "_key": "testimonial-1",
+          "title": "Sarah MProject Manager",
+          "description": "\"Before discovering Digital Command, I felt completely overwhelmed by the rapid pace of change in the digital workplace. I didn’t think someone without a technical background like mine could thrive in such a demanding environment. The training programs opened my eyes to practical, actionable skills I could apply immediately. Today, I’m leading projects with confidence and helping my team embrace digital transformation.\"",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/01/female-lawyer-conducts-an-online-consultation-from-a-laptop-via-video-link-for-a-client-work-in-a.jpg",
+            "alt": "female lawyer conducts an online consultation from a laptop via video link for a client. work in a"
+          },
+          "imageStyle": "portrait"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "testimonial-2",
+          "title": "Jason T.Junior Analyst",
+          "description": "\"As someone mid-career, I thought I had all the tools I needed—until I realized I was falling behind. Digital Command’s tailored curriculum not only taught me AI basics but also how to integrate these tools into my role. The clarity and simplicity of the program changed my career trajectory. I finally feel relevant and empowered in the workplace again.\"",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/01/corporate-black-man-and-smile-in-portrait-with-arms-crossed-in-city-town-or-metro-in-government-.jpg",
+            "alt": "Corporate, black man and smile in portrait with arms crossed in city, town or metro in government."
+          },
+          "imageStyle": "portrait"
+        },
+        {
+          "_type": "featureItem",
+          "_key": "testimonial-3",
+          "title": "Emily LOperations Specialist",
+          "description": "\"I had no idea where to begin with digital skills—it all felt so complicated. Digital Command showed me that you don’t need to be a tech expert to make a difference. With their step-by-step guidance and approachable learning paths, I now feel confident using AI and data-driven insights to solve real problems in my organization.\"",
+          "image": {
+            "_type": "figure",
+            "sourceUrl": "https://digitalcommand.co/wp-content/uploads/2025/01/closeup-portrait-of-an-attractive-young-office-worker-in-a-meeting.jpg",
+            "alt": "Closeup portrait of an attractive young office worker in a meeting"
+          },
+          "imageStyle": "portrait"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "questions",
+      "heading": "questions?",
+      "body": [
+        {
+          "_key": "f3899eeed911",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Our team is here to support you at every step of your digital transformation journey.",
+              "_key": "ba83e38adc70"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "_type": "contentSection",
+      "_key": "pdf",
+      "heading": "Download a PDF",
+      "body": [
+        {
+          "_key": "826b644ac63e",
+          "children": [
+            {
+              "_type": "span",
+              "marks": [],
+              "text": "Click below to download a copy of our capability statement.",
+              "_key": "668f094129ee"
+            }
+          ],
+          "markDefs": [],
+          "_type": "block",
+          "style": "normal"
+        }
+      ],
+      "link": {
+        "_type": "sectionLink",
+        "label": "Download the capability statement",
+        "href": "/wp-content/uploads/2025/01/Capability_Statement-2025.pdf"
+      }
+    }
+  ]
+}

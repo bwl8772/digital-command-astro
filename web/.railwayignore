@@ -1,1 +1,5 @@
 # Keep the mirrored uploads in Railway CLI deployments; the site renders them locally.
+# Local environment files contain credentials; configure Railway variables separately.
+.env
+.env.*
+!.env.example

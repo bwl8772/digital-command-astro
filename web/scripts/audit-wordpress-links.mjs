@@ -63,7 +63,14 @@ for (const file of await files(root)) {
     if (attrs.id) ids.add(attrs.id)
     if (node.tagName === 'a' && attrs.name) ids.add(attrs.name)
     if (node.tagName === 'a' && attrs.href && oldSite.test(attrs.href)) issues.push({ file, target: attrs.href })
+    // Embeds and form controls can navigate or load content without an <a> or
+    // <img>. Catch the retired origins there as well as in ordinary links.
+    for (const [tag, attribute] of [['object', 'data'], ['form', 'action'], ['button', 'formaction'], ['input', 'formaction'], ['use', 'href']]) {
+      if (node.tagName === tag && attrs[attribute] && oldOrigin.test(attrs[attribute])) issues.push({ file, target: attrs[attribute] })
+    }
+    if (node.tagName === 'link' && attrs.href && !/\b(?:canonical|stylesheet)\b/i.test(attrs.rel || '') && oldOrigin.test(attrs.href)) issues.push({ file, target: attrs.href })
     if (node.tagName === 'a' && attrs.href?.trim() === '#') issues.push({ file, target: 'link has no destination (#)' })
+    if (node.tagName === 'a' && /^(?:mailto|tel):(?:\s|%20)/i.test(attrs.href || '')) issues.push({ file, target: `contact link begins with whitespace: ${attrs.href}` })
     if (node.tagName === 'a' && attrs.href && attrs.href !== '#') {
       try {
         const url = new URL(attrs.href, `https://digitalcommand.co${route}`)

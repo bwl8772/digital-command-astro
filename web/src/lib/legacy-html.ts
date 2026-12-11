@@ -1,4 +1,5 @@
 import { contentLink } from './content-link'
+import { contextualizeHistoricalForecast } from './historical-forecast'
 
 /** Repair known malformed links in the imported WordPress content at render time.
  * The source remains intact in Sanity so editors can review it separately.
@@ -15,6 +16,11 @@ export function normalizeKnownExternalLinks(html: string) {
       const target = contentLink(href)
       return target ? `${prefix}${quote}${target}${quote}` : original
     })
+    .replace(/(<a\b[^>]*\bhref=)(["'])(http:\/\/(?:www\.)?(?:pinterest\.com|drbrianlambert\.com|openai\.com|developers\.google\.com|elastic\.co)(?:[/?#][^"']*)?)\2/gi,
+      (original, prefix: string, quote: string, href: string) => {
+        const target = contentLink(href)
+        return target ? `${prefix}${quote}${target}${quote}` : original
+      })
     .replace(/<a\b[^>]*\bhref=(["'])https?:\/\/(?:www\.)?drbrianlambert\.com\/ai-age-shifting-minds-work-and-strategy\/?\1[^>]*>([\s\S]*?)<\/a>/gi, '<span>$2</span>')
 }
 
@@ -80,6 +86,23 @@ export function labelSnapshotVideoLinks(html: string) {
     )
 }
 
+/** Elementor's unedited sample is not a Digital Command video. */
+export function replaceDefaultElementorVideoLinks(html: string) {
+  return html.replace(/<a\b[^>]*\bhref=(["'])([^"']*elementor-action[^"']*)\1[^>]*>/gi, (tag, _quote: string, href: string) => {
+    try {
+      const action = decodeURIComponent(href.replaceAll('&amp;', '&'))
+      const settings = new URLSearchParams(action.slice(action.indexOf('elementor-action:') + 'elementor-action:'.length)).get('settings')
+      if (!settings) return tag
+      const video = new URL(JSON.parse(Buffer.from(settings, 'base64').toString('utf8')).url)
+      if (!['youtube.com', 'www.youtube.com'].includes(video.hostname) || video.pathname !== '/embed/XHOmBV4js_E') return tag
+      return tag
+        .replace(/\bhref=(["'])[^"']*\1/i, 'href="https://www.youtube.com/@DrBrianLambert"')
+        .replace(/\s+(?:aria-label|title)=(["'])[^"']*\1/gi, '')
+        .replace(/>$/, ' aria-label="Explore Digital Command videos on YouTube" title="Explore Digital Command videos on YouTube">')
+    } catch { return tag }
+  })
+}
+
 export function repairLegacyEmbeds(html: string) {
   return html
     .replace(/\[styled-calendar\s+calendar-id="([A-Za-z0-9]+)"\]/g, (_match, id: string) => calendarFrame(id))
@@ -88,8 +111,16 @@ export function repairLegacyEmbeds(html: string) {
 
 export function normalizeLegacyHtml(html: string, path = '') {
   let cleaned = path === '/lead' ? removeLeadDemoTestimonials(html) : html
-  if (path === '/climb') cleaned = cleaned.replace(/<a\b[^>]*\bhref=(["'])https?:\/\/(?:www\.)?purplecollar\.pro\/?\1[^>]*>\s*Join a Digital Expert Community\s*<\/a>/i, '<a href="/expert-network">Explore the Expert Network</a>')
-  if (path === '/getting-started-with-ai') cleaned = cleaned.replace(/<p>\s*Break down the process for accessibility and action:\s*<\/p>/gi, '')
+  if (['/7-best-opportunities-workers-digital-skills', '/master-artificial-intelligence-ai-in-your-organization-and-industry'].includes(path)) cleaned = contextualizeHistoricalForecast(cleaned, true)
+  if (path === '/climb') cleaned = cleaned
+    .replace(/<a\b[^>]*\bhref=(["'])https?:\/\/(?:www\.)?purplecollar\.pro\/?\1[^>]*>\s*Join a Digital Expert Community\s*<\/a>/i, '<a href="/expert-network">Explore the Expert Network</a>')
+    .replace(/(href=["']https:\/\/(?:www\.facebook\.com\/digitalcommand\.co|x\.com\/DrBrianLambert|www\.youtube\.com\/@DrBrianLambert))(?:%20)+(["'])/gi, '$1$2')
+    .replace(/(<a\b[^>]*\bhref=["']https?:\/\/www\.pinterest\.com\/digitalcommand["'][^>]*>)[\s\S]*?<\/a>/i, '$1Pinterest</a>')
+  if (path === '/getting-started-with-ai') cleaned = cleaned
+    .replace(/<p>\s*Break down the process for accessibility and action:\s*<\/p>/gi, '')
+    .replace(/<img\b(?=[^>]*\bsrc=["'][^"']*\/2251799859691872_42c4\.jpg(?:[?#][^"']*)?["'])[^>]*>/gi, '<img src="/images/generated/team-learning-v1.png" width="1672" height="941" alt="" loading="lazy" decoding="async">')
+    .replace('In the next two years, AI will reshape 85 million jobs. Are you embracing the change—or reacting to it?', 'AI is changing how people work. Are you preparing to lead that change?')
+    .replace("The World Economic Forum estimates that 85 million roles will be redefined by AI by 2025. If you're not learning, you're losing ground.", 'In 2020, the World Economic Forum projected that shifts between people and machines could displace 85 million jobs by 2025. This was a forecast, not a count of jobs lost. <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2020/executive-summary">Read the report</a>.')
   if (path === '/live') cleaned = cleaned
     // Elementor's absolute positioning loses its containing box on export.
     .replace(/<iframe\b[^>]*\bsrc=(["'])(https:\/\/player\.restream\.io\/[^"']+)\1[^>]*>\s*<\/iframe>/gi, (_match, quote: string, src: string) => `<iframe title="The AI Lead live broadcast" src=${quote}${src}${quote} loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>`)
@@ -100,11 +131,17 @@ export function normalizeLegacyHtml(html: string, path = '') {
   )
   // Elementor accordion controls lost their behavior during import. Their
   // accompanying text is already visible, so render the labels as headings.
-  if (path === '/ai-readiness') cleaned = cleaned.replace(/<a\s+role=["']button["']\s*>\s*Why It Matters\s*<\/a>/i, '<h2>Why It Matters</h2>')
+  if (path === '/ai-readiness') cleaned = cleaned
+    .replace(/<a\s+role=["']button["']\s*>\s*Why It Matters\s*<\/a>/i, '<h2>Why It Matters</h2>')
+    .replace(/<img\b(?=[^>]*\b(?:src|data-src)=["'][^"']*\/Screenshot_82\.png(?:[?#][^"']*)?["'])(?=[^>]*\balt=["']["'])[^>]*>/gi, image => image.replace(/\balt=["']["']/i, 'alt="AI readiness radar covering strategy, data, architecture, operations, and impact"'))
   if (path === '/capabilities') cleaned = cleaned
-    .replace(/(?:<svg\b[^>]*>[\s\S]*?<\/svg>\s*){2}<a\s+tabindex=["']0["']\s*>([^<]+)<\/a>/gi, '<h3>$1</h3>')
+    .replace(/(?:<svg\b[^>]*>(?:(?!<\/?svg\b)[\s\S])*<\/svg>\s*){2}<a\s+tabindex=["']0["']\s*>([^<]+)<\/a>/gi, '<h3>$1</h3>')
     .replace(/<a\s+tabindex=["']0["']\s*>([^<]+)<\/a>/gi, '<h3>$1</h3>')
   return normalizeKnownExternalLinks(repairLegacyEmbeds(cleaned))
+    // Repair whitespace in two imported contact destinations without changing
+    // the published source content in Sanity.
+    .replace(/(href=["'])tel:%2019802022906(["'])/gi, '$1tel:+19802022906$2')
+    .replace(/(href=["'])mailto:\s+info@digitalcommand\.co(["'])/gi, '$1mailto:info@digitalcommand.co$2')
     // Remove a known authoring instruction that was published as page copy.
     .replace(/<p>\s*Visually and verbally highlight these five zones with impact-driven one-liners:\s*<\/p>/gi, '')
     // Elementor's export leaves a nonfunctional two-item breadcrumb fragment.
