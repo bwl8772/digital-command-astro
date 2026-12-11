@@ -124,6 +124,26 @@ iframe {
   text-transform: uppercase;
 }
 
+/* Elementor's captured styles also target every button on the page. */
+body .site-header .submenu-toggle {
+  display: inline-block;
+  min-width: 0;
+  width: auto;
+  padding: 0.5rem 0.35rem;
+  color: #fff;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  line-height: 1;
+  cursor: pointer;
+}
+
+body .site-header .nav-toggle {
+  min-width: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
 .submenu-toggle {
   padding: 0 0 0 0.35rem;
   background: none;
@@ -132,7 +152,7 @@ iframe {
 
 .submenu {
   position: absolute;
-  top: calc(100% + 1.25rem);
+  top: 100%;
   left: -1rem;
   display: none;
   width: 260px;
@@ -398,6 +418,15 @@ iframe {
     width: auto;
     margin-top: 0.75rem;
     box-shadow: none;
+  }
+
+  .nav-parent:hover .submenu,
+  .nav-parent:focus-within .submenu {
+    display: none;
+  }
+
+  .nav-parent.is-open .submenu {
+    display: block;
   }
 
   .post-grid,

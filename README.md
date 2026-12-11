@@ -33,4 +33,6 @@ Studio is at `http://localhost:3333`. The Astro site is at `http://localhost:432
 
 Astro's static routes take priority over its catch-all. The Sanity Studio also prevents marketing documents from using reserved core paths, and the web build fails on duplicate routable paths.
 
+The `/blog` archive and the original paths of published marketing pages and posts are built from the configured Sanity dataset. Rebuild the static site after publishing changes in Studio. To preview the saved WordPress export without a Sanity connection, run `CONTENT_SOURCE=export npm run dev` or `CONTENT_SOURCE=export npm run build`; this preview does not include subsequent Sanity edits.
+
 See [route ownership](docs/ROUTE_OWNERSHIP.md) for the WordPress IDs and complete classification. Core-page snapshots are an interim parity baseline: tracking scripts and live submissions are removed, but some visual styles and media still reference public WordPress assets until the asset migration is complete.

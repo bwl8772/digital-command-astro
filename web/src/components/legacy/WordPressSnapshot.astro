@@ -29,6 +29,24 @@ const { page } = Astro.props
     <Fragment set:html={page.head} />
     <style is:global>
       html, body { margin: 0; min-height: 100%; }
+
+      body.elementor-page #content > .ast-container,
+      body.ast-page-builder-template #content > .ast-container {
+        width: 100%;
+        max-width: none;
+        padding-left: 0;
+        padding-right: 0;
+      }
+
+      body.ast-theme-transparent-header .elementor-location-header {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        background: transparent;
+      }
+
       [data-static-form] button[type='submit'] { cursor: not-allowed; }
       .dc-form-status { margin-top: 0.75rem; font: 600 0.95rem/1.5 system-ui, sans-serif; }
 

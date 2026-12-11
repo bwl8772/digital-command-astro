@@ -1,16 +1,31 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro'
-import { getExportedDocument, getExportedDocuments } from '../lib/exported-content'
+import PortableBody from '../components/PortableBody.astro'
+import { getExportedDocuments } from '../lib/exported-content'
+import { getRoutableContentByPath, getRoutableContentPaths } from '../lib/sanity'
 import { normalizeSitePath, paramFromSitePath } from '../lib/paths'
 
-export function getStaticPaths() {
-  return getExportedDocuments().map((document) => ({
-    params: { path: paramFromSitePath(document.path) },
+export async function getStaticPaths() {
+  if (import.meta.env.CONTENT_SOURCE === 'export') {
+    return getExportedDocuments().map((doc) => ({ params: { path: paramFromSitePath(doc.path) }, props: { doc } }))
+  }
+  const routes = await getRoutableContentPaths()
+  if (!routes.length) throw new Error('Sanity has no published landing pages or posts. Import and verify the WordPress content before building, or use CONTENT_SOURCE=export for an offline preview.')
+  const seen = new Set<string>()
+  return Promise.all(routes.map(async (route) => {
+    const path = normalizeSitePath(route.path)
+    if (seen.has(path)) throw new Error(`Duplicate Sanity route: ${path}`)
+    seen.add(path)
+    const content = await getRoutableContentByPath(path)
+    if (!content) throw new Error(`Sanity document missing at ${path}`)
+    return { params: { path: paramFromSitePath(path) }, props: { doc: {
+      ...content,
+      imageUrl: content.heroImage?.asset?.url || content.legacyFeaturedImageUrl || null,
+    } } }
   }))
 }
 
-const path = normalizeSitePath(Astro.params.path)
-const doc = getExportedDocument(path)
+const { doc } = Astro.props
 ---
 
 {!doc ? (
@@ -22,7 +37,7 @@ const doc = getExportedDocument(path)
     </main>
   </BaseLayout>
 ) : (
-  <BaseLayout title={doc.title} description={doc.excerpt}>
+  <BaseLayout title={doc.title} description={doc.excerpt} seo={'seo' in doc ? doc.seo : null}>
     <article class:list={['content-page', doc._type === 'post' ? 'blog-post' : 'marketing-page']}>
       <header class:list={['page-hero', doc.imageUrl && 'has-image']} style={doc.imageUrl ? `--hero-image: url('${doc.imageUrl}')` : undefined}>
         <p class="eyebrow">{doc._type === 'post' ? 'Digital Command Blog' : 'Digital Command'}</p>
@@ -32,7 +47,11 @@ const doc = getExportedDocument(path)
         )}
       </header>
       <div class="content-shell">
-        <div class="prose legacy-html" set:html={doc.legacyHtml} />
+        {'body' in doc && Array.isArray(doc.body) && doc.body.length ? (
+          <PortableBody value={doc.body} />
+        ) : (
+          <div class="prose legacy-html" set:html={doc.legacyHtml || ''} />
+        )}
       </div>
     </article>
   </BaseLayout>

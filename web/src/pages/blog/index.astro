@@ -1,8 +1,14 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro'
 import { getExportedPosts } from '../../lib/exported-content'
+import { getPosts } from '../../lib/sanity'
 
-const posts = getExportedPosts()
+const posts = import.meta.env.CONTENT_SOURCE === 'export'
+  ? getExportedPosts()
+  : (await getPosts()).map((post) => ({
+      ...post,
+      imageUrl: post.heroImage?.asset?.url || post.legacyFeaturedImageUrl || null,
+    }))
 ---
 
 <BaseLayout title="Blog | Digital Command" description="Digital Command articles.">
