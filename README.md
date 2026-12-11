@@ -37,4 +37,6 @@ The `/blog` archive and the original paths of published marketing pages and post
 
 Category archives are populated from Sanity. Legacy tag and author archives preserve their URLs using historical associations from the WordPress export; see [route ownership](docs/ROUTE_OWNERSHIP.md) for the remaining editorial migration. Run `npm run audit:metadata` after a build to check generated content pages for titles, descriptions, canonicals and favicon links.
 
+Referenced WordPress media and styles have a local mirror under `web/public/wp-content/` and `web/public/wp-includes/`. After building with Sanity, `node scripts/mirror-wordpress-assets.mjs` updates the mirror and [asset inventory](migration/inventory/wordpress-assets.json). Rebuild after updating the mirror. Review failed entries in that inventory before cutover; the mirror currently adds approximately 387 MB to the project and does not replace a complete WordPress media backup.
+
 See [route ownership](docs/ROUTE_OWNERSHIP.md) for the WordPress IDs and complete classification. Core-page snapshots are an interim parity baseline: tracking scripts and live submissions are removed, but some visual styles and media still reference public WordPress assets until the asset migration is complete.

@@ -3,8 +3,9 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { dirname, extname, join, resolve } from 'node:path'
 import { parse } from '../web/node_modules/parse5/dist/index.js'
 
-// Run after a Sanity-backed Astro build. Mirrors only assets used by the built
-// pages, then follows CSS url() references. It never overwrites existing files.
+// Run after a Sanity-backed Astro build. Mirrors assets used by the built pages,
+// follows CSS url() references, and rewrites mirrored CSS to use local copies.
+// Downloads never overwrite existing files; mirrored stylesheets are rewritten.
 const root = resolve(import.meta.dirname, '..')
 const dist = join(root, 'web/dist')
 const publicRoot = join(root, 'web/public')
@@ -42,7 +43,7 @@ function walk(node) {
     for (const { name, value } of node.attrs || []) {
       if (['src', 'href', 'data-src', 'poster'].includes(name)) add(value)
       if (['srcset', 'data-srcset'].includes(name)) for (const item of value.split(',')) add(item.trim().split(/\s+/)[0])
-      if (name === 'style') collectText(value, origin)
+      if (name === 'style' || name.startsWith('data-bg')) collectText(value, origin)
     }
   }
   if (node.nodeName === '#text' && node.parentNode?.tagName === 'style') collectText(node.value, origin)

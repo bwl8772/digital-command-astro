@@ -45,3 +45,9 @@ export function getCategories() {
 export function getRoutableContentPaths() {
   return sanityClient.fetch(ROUTABLE_CONTENT_PATHS_QUERY, { corePaths: [...CORE_PAGE_PATHS] })
 }
+
+export function getSitemapContentPaths() {
+  return sanityClient.fetch<Array<{ path: string }>>(`
+    *[_type in ["marketingPage", "post"] && defined(path) && !(path in $corePaths) && seo.noIndex != true && !defined(seo.canonicalUrl)]{path}
+  `, { corePaths: [...CORE_PAGE_PATHS] })
+}

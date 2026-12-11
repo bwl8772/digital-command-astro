@@ -21,3 +21,9 @@ Set `PUBLIC_SANITY_PROJECT_ID` and `PUBLIC_SANITY_DATASET` to the same values as
 WordPress remains live until cutover. Visual parity work comes after the content inventory and first imported page/post.
 
 The generated core snapshots in `src/content/core` are the current visual-parity baseline. Regenerate them from authorized captures with `npm run snapshot:core` at the repository root. The importer strips scripts, trackers, embeds, and form submission behavior; do not treat snapshot forms as production integrations.
+
+## Railway staging
+
+The frontend is a static Astro build. For a Railway Website, retain the repository root as the source directory: the build also reads the WordPress export and asset inventory outside `web/`. Install the web dependencies with `npm ci --prefix web`, build with `npm run build`, and use `web/dist` as the output directory. Set the Sanity project, dataset, API version, and read token as build environment variables where needed; do not commit tokens. Publish in Studio and rebuild to update the static site. See [Railway Websites](https://docs.railway.com/websites) for the current configuration options.
+
+Before production cutover, verify the generated routes and redirects on the actual Railway staging service, including HTTP status codes and the custom 404 page. Static-host redirect handling can differ from Astro's local preview. Restore and test the contact, fellowship, and newsletter integrations, resolve the missing files in the asset inventory, and complete visual comparisons before switching traffic.

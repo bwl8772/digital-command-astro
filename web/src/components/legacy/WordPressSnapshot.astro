@@ -26,6 +26,9 @@ const description = descriptionOverrides[page.path] || page.description
 const body = localizeWordPressAssets(page.body.replaceAll(
   '/wp-content/uploads/2024/11/elementor/thumbs/Brad-Southwell-e1734731740169-150x150.jpeg',
   '/wp-content/uploads/2024/11/Brad-Southwell-e1734731740169.jpeg',
+).replaceAll(
+  '/wp-content/uploads/2024/11/Allan-Mills2.png',
+  '/wp-content/uploads/2024/10/Allan-Mills2.png',
 )).replace(
   /href=(["'])(https?:\/\/wordpress-1565623-6085193\.cloudwaysapps\.com\/[^"']*)\1/gi,
   (original, quote, address) => {
@@ -181,6 +184,11 @@ const body = localizeWordPressAssets(page.body.replaceAll(
   <body class={page.bodyClass} data-snapshot-source={page.source}>
     <Fragment set:html={body} />
     <script is:inline>
+      document.querySelectorAll('[data-bg-image]').forEach((element) => {
+        const image = element.getAttribute('data-bg-image')
+        if (element instanceof HTMLElement && image && /^url\(/i.test(image)) element.style.backgroundImage = image
+      })
+
       document.querySelectorAll('[data-static-form]').forEach((form) => {
         form.addEventListener('submit', (event) => {
           event.preventDefault()

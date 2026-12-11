@@ -602,7 +602,7 @@
   {
     "path": "/wp-content/plugins/gum-elementor-addon//css/owl.video.play.png",
     "source": "https://digitalcommand.co/wp-content/plugins/gum-elementor-addon//css/owl.video.play.png",
-    "error": "HTTP 500"
+    "error": "HTTP 404"
   },
   {
     "path": "/wp-content/plugins/gum-elementor-addon/css/style.css",
@@ -3477,6 +3477,12 @@
     "source": "https://digitalcommand.co/wp-content/uploads/2024/12/Webinar-Hero-Page-300x169.png",
     "bytes": 15134,
     "sha256": "91762ce2d8dadef713479bf8a808a663f56bbfed689dd1c3dac5050af5c98199"
+  },
+  {
+    "path": "/wp-content/uploads/2024/12/Webinar-Hero-Page.png",
+    "source": "https://digitalcommand.co/wp-content/uploads/2024/12/Webinar-Hero-Page.png",
+    "bytes": 1446271,
+    "sha256": "d0267b393bff9e48c2de181e97b40a6b918efc2da0e03419341ab77827d1eaab"
   },
   {
     "path": "/wp-content/uploads/2025/01/AI-Lead-Field-Guide-Cover_Page_001-1187x1536.png",
