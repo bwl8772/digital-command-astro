@@ -4,6 +4,7 @@ import { isCorePagePath, normalizeSitePath } from './paths'
 
 export interface ExportedDocument {
   _type: 'post' | 'marketingPage'
+  wordpressId: number | null
   title: string
   path: string
   excerpt: string
@@ -67,6 +68,7 @@ function toDocument(record: Record<string, unknown>, type: ExportedDocument['_ty
 
   return {
     _type: type,
+    wordpressId: typeof record.id === 'number' ? record.id : null,
     title: decodeText(renderedText(record.title)) || 'Digital Command',
     path,
     excerpt: decodeText(renderedText(record.excerpt)),

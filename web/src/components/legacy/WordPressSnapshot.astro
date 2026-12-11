@@ -1,5 +1,6 @@
 ---
 import { isCorePagePath } from '../../lib/paths'
+import { localizeWordPressAssets } from '../../lib/wordpress-assets'
 interface Snapshot {
   source: string
   path: string
@@ -17,7 +18,15 @@ interface Props {
 }
 
 const { page } = Astro.props
-const body = page.body.replace(
+const descriptionOverrides: Record<string, string> = {
+  '/launchpad': 'Build a structured AI strategy that accelerates business transformation and delivers measurable impact.',
+  '/digital-training': 'Build the digital skills and confidence to lead change and thrive in the digital economy with Digital Command training.',
+}
+const description = descriptionOverrides[page.path] || page.description
+const body = localizeWordPressAssets(page.body.replaceAll(
+  '/wp-content/uploads/2024/11/elementor/thumbs/Brad-Southwell-e1734731740169-150x150.jpeg',
+  '/wp-content/uploads/2024/11/Brad-Southwell-e1734731740169.jpeg',
+)).replace(
   /href=(["'])(https?:\/\/wordpress-1565623-6085193\.cloudwaysapps\.com\/[^"']*)\1/gi,
   (original, quote, address) => {
     const url = new URL(address)
@@ -34,9 +43,11 @@ const body = page.body.replace(
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{page.title}</title>
-    {page.description && <meta name="description" content={page.description} />}
+    {description && <meta name="description" content={description} />}
     <link rel="canonical" href={page.canonical || new URL(page.path, Astro.site)} />
-    <Fragment set:html={page.head} />
+    <Fragment set:html={localizeWordPressAssets(page.head)} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate icon" href="/favicon.ico" />
     <style is:global>
       html, body { margin: 0; min-height: 100%; }
 

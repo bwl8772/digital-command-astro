@@ -1,40 +1,11 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro'
-import { getExportedPosts } from '../../lib/exported-content'
-import { getPosts } from '../../lib/sanity'
+import BlogArchive from '../../components/BlogArchive.astro'
+import { getBlogData, POSTS_PER_PAGE } from '../../lib/blog'
 
-const posts = import.meta.env.CONTENT_SOURCE === 'export'
-  ? getExportedPosts()
-  : (await getPosts()).map((post) => ({
-      ...post,
-      imageUrl: post.heroImage?.asset?.url || post.legacyFeaturedImageUrl || null,
-    }))
+const { posts, categories } = await getBlogData()
 ---
 
-<BaseLayout title="Blog | Digital Command" description="Digital Command articles.">
-  <main class="archive-page">
-    <header class="page-hero compact-hero">
-      <p class="eyebrow">Digital Command</p>
-      <h1>Latest Posts</h1>
-      <p>Practical insight for leading, adapting, and building capability in the digital age.</p>
-    </header>
-    <ul class="post-grid">
-      {posts.map((post) => (
-        <li class="post-card">
-          {post.imageUrl && (
-            <a href={post.path} class="post-card-image" tabindex="-1">
-              <img src={post.imageUrl} alt="" />
-            </a>
-          )}
-          <div class="post-card-body">
-            <a href={post.path}>{post.title}</a>
-            {post.publishedAt && (
-              <div class="meta">{new Date(post.publishedAt).toLocaleDateString('en-US')}</div>
-            )}
-            {post.excerpt && <p>{post.excerpt}</p>}
-          </div>
-        </li>
-      ))}
-    </ul>
-  </main>
+<BaseLayout title="Blog | Digital Command" description="Explore Digital Command articles on AI, digital skills, transformation, and leading change.">
+  <BlogArchive title="Digital Command Blog" basePath="/blog" posts={posts.slice(0, POSTS_PER_PAGE)} categories={categories} page={1} totalPages={Math.ceil(posts.length / POSTS_PER_PAGE)} />
 </BaseLayout>

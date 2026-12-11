@@ -1,0 +1,57 @@
+---
+import type { BlogCategory, } from '../lib/sanity'
+import type { BlogPostSummary } from '../lib/blog'
+
+interface Props {
+  posts: BlogPostSummary[]
+  categories: BlogCategory[]
+  title: string
+  basePath: string
+  page: number
+  totalPages: number
+}
+
+const { posts, categories, title, basePath, page, totalPages } = Astro.props
+const pageUrl = (number: number) => number === 1 ? basePath : `${basePath}/page/${number}`
+---
+
+<main class="archive-page">
+  <header class="page-hero compact-hero">
+    <p class="eyebrow">Digital Command</p>
+    <h1>{title}</h1>
+    <p>Master Change. Lead With Command.</p>
+  </header>
+  <nav class="blog-categories" aria-label="Blog categories">
+    <a href="/blog" aria-current={basePath === '/blog' ? 'page' : undefined}>All articles</a>
+    {categories.filter(category => category.postPaths.length > 0).map(category => (
+      <a href={category.path} aria-current={basePath === category.path ? 'page' : undefined}>{category.title}</a>
+    ))}
+  </nav>
+  {posts.length ? (
+    <ul class="post-grid">
+      {posts.map((post) => (
+        <li class="post-card">
+          {post.imageUrl && (
+            <a href={post.path} class="post-card-image" tabindex="-1" aria-hidden="true">
+              <img src={post.imageUrl} alt="" loading="lazy" />
+            </a>
+          )}
+          <div class="post-card-body">
+            <a href={post.path}>{post.title}</a>
+            {post.publishedAt && <div class="meta"><time datetime={post.publishedAt}>{new Date(post.publishedAt).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</time></div>}
+            {post.excerpt && <p>{post.excerpt}</p>}
+          </div>
+        </li>
+      ))}
+    </ul>
+  ) : <p class="empty-state">There are no articles in this category yet. <a href="/blog">Explore all articles</a>.</p>}
+  {totalPages > 1 && (
+    <nav class="blog-pagination" aria-label="Article pages">
+      {page > 1 && <a href={pageUrl(page - 1)} rel="prev">Previous</a>}
+      {Array.from({ length: totalPages }, (_, index) => index + 1).map(number => (
+        <a href={pageUrl(number)} aria-current={number === page ? 'page' : undefined} aria-label={`Page ${number}`}>{number}</a>
+      ))}
+      {page < totalPages && <a href={pageUrl(page + 1)} rel="next">Next</a>}
+    </nav>
+  )}
+</main>

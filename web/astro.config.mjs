@@ -21,13 +21,13 @@ export default defineConfig({
   site: 'https://digitalcommand.co',
   trailingSlash: 'ignore',
   redirects: {
+    '/home-2': '/',
     '/one-digital-world': '/fellowship',
     '/webinars/charting-a-path-to-digital-dominance': '/webinars',
     '/webinars/ai-for-everyone': '/webinars',
     '/webinars/ai-unlocked': '/webinars',
     '/webinars/drive-impact-with-ai': '/webinars',
     '/webinars/ai-lead-brian-lambert': '/live',
-    '/author/digital_command': '/blog',
     '/rise-of-the-purple-collar-worker-the-best-of-both-worlds-in-a-digital-first-job-second-era':
       '/rise-of-the-purple-collar-worker',
     '/digital-command-pathways': '/digital-academy',

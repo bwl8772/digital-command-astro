@@ -5,6 +5,8 @@ import { getExportedDocuments } from '../lib/exported-content'
 import { getRoutableContentByPath, getRoutableContentPaths } from '../lib/sanity'
 import { normalizeSitePath, paramFromSitePath } from '../lib/paths'
 import { normalizeLegacyHtml } from '../lib/legacy-html'
+import { contentDescription } from '../lib/seo'
+import { localizeWordPressAssets } from '../lib/wordpress-assets'
 
 export async function getStaticPaths() {
   if (import.meta.env.CONTENT_SOURCE === 'export') {
@@ -21,12 +23,13 @@ export async function getStaticPaths() {
     if (!content) throw new Error(`Sanity document missing at ${path}`)
     return { params: { path: paramFromSitePath(path) }, props: { doc: {
       ...content,
-      imageUrl: content.heroImage?.asset?.url || content.legacyFeaturedImageUrl || null,
+      imageUrl: content.heroImage?.asset?.url || (content.legacyFeaturedImageUrl ? localizeWordPressAssets(content.legacyFeaturedImageUrl) : null),
     } } }
   }))
 }
 
 const { doc } = Astro.props
+const description = doc && contentDescription(doc.title, doc.excerpt, doc.legacyHtml, 'body' in doc ? doc.body : undefined)
 ---
 
 {!doc ? (
@@ -38,7 +41,7 @@ const { doc } = Astro.props
     </main>
   </BaseLayout>
 ) : (
-  <BaseLayout title={doc.title} description={doc.excerpt} seo={'seo' in doc ? doc.seo : null}>
+  <BaseLayout title={doc.title} description={description} seo={'seo' in doc ? doc.seo : null}>
     <article class:list={['content-page', doc._type === 'post' ? 'blog-post' : 'marketing-page']}>
       <header class:list={['page-hero', doc.imageUrl && 'has-image']} style={doc.imageUrl ? `--hero-image: url('${doc.imageUrl}')` : undefined}>
         <p class="eyebrow">{doc._type === 'post' ? 'Digital Command Blog' : 'Digital Command'}</p>
@@ -51,7 +54,7 @@ const { doc } = Astro.props
         {'body' in doc && Array.isArray(doc.body) && doc.body.length ? (
           <PortableBody value={doc.body} />
         ) : (
-          <div class="prose legacy-html" set:html={normalizeLegacyHtml(doc.legacyHtml || '')} />
+          <div class="prose legacy-html" set:html={localizeWordPressAssets(normalizeLegacyHtml(doc.legacyHtml || ''))} />
         )}
       </div>
     </article>

@@ -57,6 +57,10 @@ Published WordPress pages that are not in the header navigation become `marketin
 
 All 70 published WordPress posts become `post` documents in Sanity. Their existing root-level paths are preserved. `/blog` remains an Astro-owned archive page that queries these documents. Authors and categories are separate referenced Sanity documents.
 
+The blog archive and its `/blog/page/N` pages are generated from Sanity posts. Category archives and their pagination use Sanity category references. The original `/tag/{slug}` and `/author/{slug}` archive URLs and their pagination are also generated, using post content from Sanity and the historical tag/author associations in `migration/wordpress-export/posts/`. Those historical associations are a migration bridge: changes to them in WordPress or Sanity do not automatically update these archives. Move them into an editable Sanity taxonomy and reconcile the content before retiring the export.
+
+WordPress's default empty category, an empty tag, and two authors without exported posts are retained as empty archives. `/home-2` redirects to `/`, the WordPress homepage's current public destination. Rebuild Astro after publishing Sanity changes; these archives are generated at build time.
+
 ## Collision policy
 
 - Astro static routes win at runtime.

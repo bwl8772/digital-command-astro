@@ -5,6 +5,7 @@
     "dev": "npm run dev --prefix web",
     "dev:studio": "npm run dev --prefix studio",
     "build": "npm run build --prefix web",
+    "audit:metadata": "node scripts/audit-build-metadata.mjs",
     "build:studio": "npm run build --prefix studio",
     "check": "npm run check --prefix web && npm run typecheck --prefix studio",
     "sanity:prepare": "node scripts/build-sanity-import.mjs",

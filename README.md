@@ -35,4 +35,6 @@ Astro's static routes take priority over its catch-all. The Sanity Studio also p
 
 The `/blog` archive and the original paths of published marketing pages and posts are built from the configured Sanity dataset. Rebuild the static site after publishing changes in Studio. To preview the saved WordPress export without a Sanity connection, run `CONTENT_SOURCE=export npm run dev` or `CONTENT_SOURCE=export npm run build`; this preview does not include subsequent Sanity edits.
 
+Category archives are populated from Sanity. Legacy tag and author archives preserve their URLs using historical associations from the WordPress export; see [route ownership](docs/ROUTE_OWNERSHIP.md) for the remaining editorial migration. Run `npm run audit:metadata` after a build to check generated content pages for titles, descriptions, canonicals and favicon links.
+
 See [route ownership](docs/ROUTE_OWNERSHIP.md) for the WordPress IDs and complete classification. Core-page snapshots are an interim parity baseline: tracking scripts and live submissions are removed, but some visual styles and media still reference public WordPress assets until the asset migration is complete.

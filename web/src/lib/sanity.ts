@@ -15,8 +15,31 @@ export function getRoutableContentByPath(path: string) {
   })
 }
 
+interface SanityPostSummary {
+  _id: string
+  wordpressId?: number | null
+  title: string
+  path: string
+  excerpt?: string | null
+  publishedAt?: string | null
+  heroImage?: { asset?: { url?: string | null } | null } | null
+  legacyFeaturedImageUrl?: string | null
+}
+
 export function getPosts() {
-  return sanityClient.fetch(POSTS_QUERY)
+  return sanityClient.fetch<SanityPostSummary[]>(POSTS_QUERY)
+}
+
+export interface BlogCategory {
+  title: string
+  path: string
+  postPaths: string[]
+}
+
+export function getCategories() {
+  return sanityClient.fetch<BlogCategory[]>(`*[_type == "category" && defined(path)] | order(title asc) {
+    title, path, "postPaths": *[_type == "post" && references(^._id) && defined(path)].path
+  }`)
 }
 
 export function getRoutableContentPaths() {

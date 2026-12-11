@@ -40,6 +40,7 @@ export const ROUTABLE_CONTENT_BY_PATH_QUERY = defineQuery(/* groq */ `
 export const POSTS_QUERY = defineQuery(/* groq */ `
   *[_type == "post" && defined(path)] | order(publishedAt desc) {
     _id,
+    wordpressId,
     title,
     path,
     excerpt,

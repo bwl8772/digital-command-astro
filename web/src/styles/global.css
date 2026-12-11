@@ -279,6 +279,49 @@ body .site-header .nav-toggle {
   background: #f7f5f8;
 }
 
+.blog-categories,
+.blog-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  width: min(1180px, calc(100% - 3rem));
+  margin: 0 auto;
+}
+
+.blog-categories {
+  padding-top: 3rem;
+}
+
+.blog-categories a,
+.blog-pagination a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.6rem 0.9rem;
+  color: var(--navy);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid #d8cfdd;
+}
+
+.blog-categories a:hover,
+.blog-categories a:focus-visible,
+.blog-categories a[aria-current='page'],
+.blog-pagination a:hover,
+.blog-pagination a:focus-visible,
+.blog-pagination a[aria-current='page'] {
+  color: #fff;
+  background: var(--purple);
+  border-color: var(--purple);
+}
+
+.blog-pagination {
+  padding: 0 0 5rem;
+}
+
 .post-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
