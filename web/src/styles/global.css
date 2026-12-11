@@ -290,7 +290,7 @@ body .site-header .nav-toggle {
 }
 
 .blog-categories {
-  padding-top: 3rem;
+  padding-top: 2.5rem;
 }
 
 .blog-categories a,
@@ -328,7 +328,7 @@ body .site-header .nav-toggle {
   gap: 2rem;
   width: min(1180px, calc(100% - 3rem));
   margin: 0 auto;
-  padding: 5rem 0;
+  padding: 3rem 0;
 }
 
 .post-card {
@@ -487,4 +487,50 @@ body .site-header .nav-toggle {
   .page-hero {
     min-height: 320px;
   }
+}
+
+.not-found-copy {
+  max-width: 38rem;
+  margin: 1rem auto 0;
+  color: rgb(255 255 255 / 88%);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.not-found-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.not-found-actions a {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.85rem 1.35rem;
+  border: 2px solid #fff;
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.not-found-actions a:first-child {
+  border-color: var(--yellow);
+  background: var(--yellow);
+  color: var(--navy);
+}
+
+.not-found-actions a:hover {
+  background: #fff;
+  color: var(--navy);
+}
+
+.not-found-actions a:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 3px;
 }

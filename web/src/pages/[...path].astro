@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro'
+import NotFound from '../components/NotFound.astro'
 import PortableBody from '../components/PortableBody.astro'
 import { getExportedDocuments } from '../lib/exported-content'
 import { getRoutableContentByPath, getRoutableContentPaths } from '../lib/sanity'
@@ -34,12 +35,8 @@ const legacyHtml = doc?.path === '/switch' ? removeSwitchDemoTestimonials(doc.le
 ---
 
 {!doc ? (
-  <BaseLayout title="Not found | Digital Command">
-    <main>
-      <h1>Page not found</h1>
-      <p>This path is not part of the Digital Command site.</p>
-      <p><a href="/">Back to home</a></p>
-    </main>
+  <BaseLayout title="Page not found | Digital Command" description="This address is not part of Digital Command. Return home, or continue with solutions and the blog." seo={{ noIndex: true }}>
+    <NotFound />
   </BaseLayout>
 ) : (
   <BaseLayout title={doc.title} description={description} seo={'seo' in doc ? doc.seo : null} socialType={doc._type === 'post' ? 'article' : 'website'}>

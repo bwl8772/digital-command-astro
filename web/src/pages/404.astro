@@ -1,11 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro'
+import NotFound from '../components/NotFound.astro'
 ---
 
-<BaseLayout title="Page not found | Digital Command" description="The page you requested could not be found. Explore Digital Command's resources, training, and services." seo={{ noIndex: true }}>
-  <main>
-    <h1>Page not found</h1>
-    <p>This route is not defined by an Astro core page or published Sanity content.</p>
-    <p><a href="/">Back to home</a></p>
-  </main>
+<BaseLayout title="Page not found | Digital Command" description="This address is not part of Digital Command. Return home, or continue with solutions and the blog." seo={{ noIndex: true }}>
+  <NotFound />
 </BaseLayout>
