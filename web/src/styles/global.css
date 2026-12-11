@@ -471,7 +471,12 @@ body .site-header .nav-toggle {
     right: 0;
     left: 0;
     display: none;
-    padding: 1rem 1.5rem 2rem;
+    padding: 1rem 1.5rem max(2rem, env(safe-area-inset-bottom));
+    max-height: calc(100vh - 84px);
+    max-height: calc(100dvh - 84px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
     background: var(--navy);
   }
 
@@ -486,6 +491,9 @@ body .site-header .nav-toggle {
   .primary-nav > ul > li {
     padding: 0.7rem 0;
   }
+
+  .primary-nav > ul > li > a { display: inline-block; padding: 0.55rem 0; }
+  body .site-header .submenu-toggle { min-width: 44px; min-height: 44px; }
 
   .submenu {
     position: static;

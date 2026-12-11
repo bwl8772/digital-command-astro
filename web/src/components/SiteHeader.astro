@@ -90,6 +90,10 @@ const about = [
     })
   })
 
+  navigation?.addEventListener('click', (event) => {
+    if (event.target instanceof Element && event.target.closest('a')) closeNavigation()
+  })
+
   document.addEventListener('keydown', (event) => {
     if (event.key !== 'Escape' || !header?.contains(document.activeElement)) return
     const parent = (document.activeElement as HTMLElement | null)?.closest('.nav-parent')

@@ -33,7 +33,8 @@ export const ROUTABLE_CONTENT_BY_PATH_QUERY = defineQuery(/* groq */ `
     ${seoFields},
     legacyHtml,
     legacyFeaturedImageUrl,
-    body
+    body,
+    sections
   }
 `)
 

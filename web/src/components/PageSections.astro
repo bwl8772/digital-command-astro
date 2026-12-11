@@ -1,0 +1,72 @@
+---
+import Figure from './Figure.astro'
+import PortableBody from './PortableBody.astro'
+import { contentLink } from '../lib/content-link'
+
+interface PageLink { label?: string | null; href?: string | null }
+interface Section {
+  _type?: string
+  _key?: string
+  heading?: string | null
+  body?: unknown
+  image?: { asset?: unknown; alt?: string | null; caption?: string | null; sourceUrl?: string | null } | null
+  imageSide?: string | null
+  tone?: string | null
+  link?: PageLink | null
+  introduction?: string | null
+  items?: Array<{ _key?: string; title?: string | null; description?: string | null; link?: PageLink | null }> | null
+}
+interface Props { sections: Section[] }
+const { sections } = Astro.props
+---
+
+{sections.map(section => section._type === 'contentSection' ? (
+  <section class:list={['page-section', `tone-${section.tone === 'dark' || section.tone === 'soft' ? section.tone : 'light'}`]}>
+    <div class:list={['section-inner', section.image && 'has-image', section.imageSide === 'left' && 'image-left']}>
+      <div class="section-copy">
+        {section.heading && <h2>{section.heading}</h2>}
+        <PortableBody value={section.body} />
+        {section.link?.label && contentLink(section.link.href) && <a class="section-link" href={contentLink(section.link.href)}>{section.link.label}</a>}
+      </div>
+      {section.image && <div class="section-image"><Figure node={section.image} /></div>}
+    </div>
+  </section>
+) : section._type === 'featureSection' ? (
+  <section class="page-section feature-section">
+    <div class="section-inner">
+      {section.heading && <h2>{section.heading}</h2>}
+      {section.introduction && <p class="feature-introduction">{section.introduction}</p>}
+      <ul class="features">
+        {(section.items || []).map(item => <li>
+          {item.title && <h3>{item.title}</h3>}
+          {item.description && <p>{item.description}</p>}
+          {item.link?.label && contentLink(item.link.href) && <a href={contentLink(item.link.href)}>{item.link.label}</a>}
+        </li>)}
+      </ul>
+    </div>
+  </section>
+) : null)}
+
+<style>
+  .page-section { padding: clamp(3rem, 7vw, 6rem) 1.25rem; }
+  .tone-light, .feature-section { background: #fff; color: #160040; }
+  .tone-soft { background: #f4eff8; color: #160040; }
+  .tone-dark { background: #160040; color: #fff; }
+  .section-inner { max-width: 72rem; margin-inline: auto; }
+  .has-image { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(2rem, 5vw, 5rem); }
+  .image-left .section-image { order: -1; }
+  h2 { margin: 0 0 1.25rem; font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.12; }
+  .section-copy, .feature-introduction { max-width: 43rem; }
+  .section-copy :global(.prose) { max-width: none; }
+  .tone-dark :global(.prose), .tone-dark :global(.prose a) { color: inherit; }
+  .section-image :global(figure) { margin: 0; }
+  .section-image :global(img) { display: block; width: 100%; height: auto; border-radius: .5rem; }
+  .section-image :global(figcaption) { margin-top: .6rem; font-size: .875rem; }
+  .section-link { display: inline-block; margin-top: 1rem; padding: .85rem 1.35rem; background: #fed647; color: #160040; font-weight: 700; text-decoration: none; border-radius: .25rem; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 2rem; list-style: none; margin: 2.5rem 0 0; padding: 0; }
+  .features li { border-top: .2rem solid #79018c; padding-top: 1.25rem; min-width: 0; }
+  .features h3 { margin: 0 0 .75rem; font-size: 1.3rem; }
+  .features p { margin: 0 0 1rem; }
+  .features a { color: #79018c; font-weight: 700; }
+  @media (max-width: 700px) { .has-image { grid-template-columns: minmax(0, 1fr); } .image-left .section-image { order: initial; } }
+</style>

@@ -161,6 +161,43 @@ const richText = defineType({
   ],
 })
 
+const sectionLink = defineType({
+  name: 'sectionLink', title: 'Link', type: 'object',
+  fields: [
+    defineField({ name: 'label', title: 'Link text', type: 'string', validation: rule => rule.required() }),
+    defineField({ name: 'href', title: 'URL or site path', type: 'string', description: 'Use a site path beginning with /, a page anchor beginning with #, or a full https:// URL.', validation: rule => rule.required().custom(value => !value || /^(\/(?!\/)|#|https?:\/\/|mailto:|tel:)/i.test(value.trim()) ? true : 'Enter a site path, anchor, or complete URL.') }),
+  ],
+})
+
+const contentSection = defineType({
+  name: 'contentSection', title: 'Content and image', type: 'object',
+  fields: [
+    defineField({ name: 'heading', title: 'Heading', type: 'string', validation: rule => rule.required() }),
+    defineField({ name: 'body', title: 'Content', type: 'richText' }),
+    defineField({ name: 'image', title: 'Image', type: 'figure' }),
+    defineField({ name: 'imageSide', title: 'Image position', type: 'string', options: { list: [{ title: 'Right', value: 'right' }, { title: 'Left', value: 'left' }], layout: 'radio' }, initialValue: 'right' }),
+    defineField({ name: 'tone', title: 'Background', type: 'string', options: { list: [{ title: 'White', value: 'light' }, { title: 'Soft purple', value: 'soft' }, { title: 'Dark purple', value: 'dark' }] }, initialValue: 'light' }),
+    defineField({ name: 'link', title: 'Optional link', type: 'sectionLink' }),
+  ],
+  preview: { select: { title: 'heading' }, prepare: ({ title }) => ({ title: title || 'Content and image', subtitle: 'Content section' }) },
+})
+
+const featureSection = defineType({
+  name: 'featureSection', title: 'Feature list', type: 'object',
+  fields: [
+    defineField({ name: 'heading', title: 'Heading', type: 'string', validation: rule => rule.required() }),
+    defineField({ name: 'introduction', title: 'Introduction', type: 'text', rows: 3 }),
+    defineField({ name: 'items', title: 'Features', type: 'array', validation: rule => rule.required().min(1), of: [defineArrayMember({
+      name: 'featureItem', title: 'Feature', type: 'object', fields: [
+        defineField({ name: 'title', title: 'Title', type: 'string', validation: rule => rule.required() }),
+        defineField({ name: 'description', title: 'Description', type: 'text', rows: 3 }),
+        defineField({ name: 'link', title: 'Optional link', type: 'sectionLink' }),
+      ], preview: { select: { title: 'title' } },
+    })] }),
+  ],
+  preview: { select: { title: 'heading' }, prepare: ({ title }) => ({ title: title || 'Feature list', subtitle: 'Feature section' }) },
+})
+
 const sharedFields = [
   defineField({ name: 'title', title: 'Title', type: 'string', validation: rule => rule.required() }),
   pathField(),
@@ -174,6 +211,7 @@ const marketingPage = defineType({
   description: 'Campaign and marketing pages rendered by Astro from Sanity content. Core website pages live in the Astro codebase.',
   fields: [
     ...sharedFields,
+    defineField({ name: 'sections', title: 'Page sections', type: 'array', of: [defineArrayMember({ type: 'contentSection' }), defineArrayMember({ type: 'featureSection' })], description: 'Adding sections replaces the entire imported page and rich-text content on the website. Recreate and review the whole page before publishing.' }),
     defineField({ name: 'body', title: 'Content', type: 'richText', description: 'Adding content here replaces the entire imported WordPress page on the website. Copy and review all existing content before publishing.' }),
     defineField({ name: 'legacyHtml', title: 'Imported WordPress HTML', type: 'text', rows: 12, readOnly: true, description: 'Sanitized migration source. Replace with structured content as pages are redesigned.' }),
     defineField({ name: 'legacyTemplate', title: 'WordPress template', type: 'string', readOnly: true }),
@@ -242,4 +280,4 @@ const post = defineType({
   preview: { select: { title: 'title', subtitle: 'path', media: 'heroImage' } },
 })
 
-export const schemaTypes = [seo, figure, importedFigure, video, contentTable, contentDivider, listBoundary, richText, marketingPage, author, category, tag, post]
+export const schemaTypes = [seo, figure, importedFigure, video, contentTable, contentDivider, listBoundary, richText, sectionLink, contentSection, featureSection, marketingPage, author, category, tag, post]

@@ -62,18 +62,19 @@ export function getRoutableContentPaths() {
 }
 
 export async function getSitemapContentPaths() {
-  const pages = await sanityClient.fetch<Array<{ path: string; placeholderHtml?: string | null; placeholderBodyCount?: number | null }>>(`
+  const pages = await sanityClient.fetch<Array<{ path: string; placeholderHtml?: string | null; placeholderBodyCount?: number | null; placeholderSectionCount?: number | null }>>(`
     *[_type in ["marketingPage", "post"] && defined(path) && !(path in $corePaths) && seo.noIndex != true && !defined(seo.canonicalUrl)]{
       path,
       "placeholderHtml": select(path == "/landing-page" => legacyHtml),
-      "placeholderBodyCount": select(path == "/landing-page" => count(body))
+      "placeholderBodyCount": select(path == "/landing-page" => count(body)),
+      "placeholderSectionCount": select(path == "/landing-page" => count(sections))
     }
   `, { corePaths: [...CORE_PAGE_PATHS] })
-  return pages.filter(page => page.path !== '/landing-page' || Boolean(page.placeholderHtml?.trim() || page.placeholderBodyCount))
+  return pages.filter(page => page.path !== '/landing-page' || Boolean(page.placeholderHtml?.trim() || page.placeholderBodyCount || page.placeholderSectionCount))
 }
 
 export function getHumanSitemapContent() {
   return sanityClient.fetch<Array<{ _type: 'post' | 'marketingPage'; title: string; path: string }>>(`
-    *[_type in ["marketingPage", "post"] && defined(path) && defined(title) && !(path in $corePaths) && seo.noIndex != true && !defined(seo.canonicalUrl) && (length(legacyHtml) > 0 || length(body) > 0)] | order(title asc){_type, title, path}
+    *[_type in ["marketingPage", "post"] && defined(path) && defined(title) && !(path in $corePaths) && seo.noIndex != true && !defined(seo.canonicalUrl) && (length(legacyHtml) > 0 || length(body) > 0 || length(sections) > 0)] | order(title asc){_type, title, path}
   `, { corePaths: [...CORE_PAGE_PATHS] })
 }

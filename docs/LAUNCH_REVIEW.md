@@ -6,11 +6,12 @@ This is a working record of the migration, not approval to deploy or change prod
 
 - The current public WordPress inventory has 35 published pages, 70 posts, 10 categories, 53 tags, and seven authors. Their paths have generated Astro routes, including a homepage redirect for `/home-2` and paginated archives.
 - Published posts and marketing pages render from Sanity project `qkuizxl3`, dataset `production`. Category and author membership use Sanity references; imported posts retain historical tag associations until an editor explicitly replaces them with Sanity tags. Historical tag associations and author archive paths currently use the saved WordPress export.
-- The Sanity-backed build checks metadata on every generated content page and rejects links or asset references to the former WordPress hosts. Referenced WordPress assets are mirrored locally; the separate Academy site at `learn.digitalcommand.co` remains an intentional external destination.
+- The Sanity-backed build checks metadata on every generated content page and rejects links or asset references to the former WordPress hosts. Referenced WordPress assets are mirrored locally; the separate Academy site at `learn.digitalcommand.co` currently remains an external destination while its marketing pages are inventoried for migration.
 - A 390-pixel Chrome pass checked the 18 core pages, 16 marketing pages, and 70 posts for horizontal overflow, oversized inline icons, and visible broken images. It does not establish pixel-perfect visual parity or cover every interaction at every viewport.
 
 ## Production issues and remaining review
 
+- The Academy has additional landing pages outside the WordPress export. Its public sitemap inventory and migration considerations are recorded in [Academy migration inventory](ACADEMY_MIGRATION.md); these pages have not yet been recreated in Astro and Sanity. Preserve the live course, account, enrollment, and payment flows during that work.
 - On 2026-12-10, the live sitemap listed 128 routes versus 193 in the workspace build. The 65 omitted routes were tag and author archives; sampled `/author/barry_shields`, `/tag/2025`, and `/tag/ai/page/2` returned 404 in production. Verify the full deployed route set and deployment version.
 - Railway's production service uses `/web` as its source root. The workspace now bundles archive and asset indexes inside `web/`; an isolated Sanity-backed web-root build generated 193 sitemap entries, including the sampled missing routes. This change is not verified on the deployed service.
 - The standalone web build now runs the old-WordPress link audit itself. The Railway CLI ignore file no longer excludes the mirrored uploads; review the approximately 387 MB asset mirror before a CLI deployment.

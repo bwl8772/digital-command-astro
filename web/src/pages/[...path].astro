@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro'
 import NotFound from '../components/NotFound.astro'
 import PortableBody from '../components/PortableBody.astro'
+import PageSections from '../components/PageSections.astro'
 import HumanSitemap from '../components/HumanSitemap.astro'
 import { getExportedDocuments } from '../lib/exported-content'
 import { getHumanSitemapContent, getRoutableContentByPath, getRoutableContentPaths } from '../lib/sanity'
@@ -47,9 +48,12 @@ const descriptionOverrides: Record<string, string> = {
 }
 const legacyHtml = doc?.path === '/switch' ? removeSwitchDemoTestimonials(doc.legacyHtml || '') : doc?.legacyHtml || ''
 const hasBody = doc && 'body' in doc && Array.isArray(doc.body) && doc.body.length > 0
-const useSitemapFallback = doc?.path === '/sitemap' && !hasBody && !legacyHtml.trim()
-const emptyLandingPage = doc?.path === '/landing-page' && !hasBody && !legacyHtml.trim()
-const description = doc && (emptyLandingPage ? 'Explore Digital Command resources and training while this page is being prepared.' : descriptionOverrides[doc.path] || contentDescription(doc.title, doc.excerpt, doc.legacyHtml, 'body' in doc ? doc.body : undefined))
+const sections = doc && 'sections' in doc && Array.isArray(doc.sections) ? doc.sections : []
+const hasSections = doc?._type === 'marketingPage' && sections.length > 0
+const useSitemapFallback = doc?.path === '/sitemap' && !hasSections && !hasBody && !legacyHtml.trim()
+const emptyLandingPage = doc?.path === '/landing-page' && !hasSections && !hasBody && !legacyHtml.trim()
+const sectionDescription = hasSections ? sections.flatMap(section => 'introduction' in section && section.introduction ? [section.introduction] : []).find(Boolean) : undefined
+const description = doc && (emptyLandingPage ? 'Explore Digital Command resources and training while this page is being prepared.' : descriptionOverrides[doc.path] || contentDescription(doc.title, sectionDescription || doc.excerpt, hasSections ? undefined : doc.legacyHtml, hasSections ? sections.flatMap(section => 'body' in section && Array.isArray(section.body) ? section.body : []) : 'body' in doc ? doc.body : undefined))
 const editorialSeo = doc && 'seo' in doc ? doc.seo : null
 const pageSeo = emptyLandingPage ? { ...(editorialSeo || {}), noIndex: true } : editorialSeo
 const sitemapEntries = useSitemapFallback
@@ -73,7 +77,7 @@ const sitemapEntries = useSitemapFallback
           <p class="meta">{new Date(doc.publishedAt).toLocaleDateString('en-US')}</p>
         )}
       </header>
-      <div class="content-shell">
+      {hasSections ? <PageSections sections={sections} /> : <div class="content-shell">
         {useSitemapFallback ? (
           <HumanSitemap entries={sitemapEntries} />
         ) : emptyLandingPage ? (
@@ -83,7 +87,7 @@ const sitemapEntries = useSitemapFallback
         ) : (
           <div class="prose legacy-html" set:html={localizeWordPressAssets(normalizeLegacyHtml(legacyHtml, doc.path))} />
         )}
-      </div>
+      </div>}
     </article>
   </BaseLayout>
 )}

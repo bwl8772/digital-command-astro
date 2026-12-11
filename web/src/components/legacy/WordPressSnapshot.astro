@@ -230,6 +230,23 @@ const body = markDisconnectedSnapshotForms(bodyWithContactFallback)
         border: 0;
       }
 
+      /* Captured Elementor menus rely on JavaScript that is not shipped with
+         static snapshots. Keep the explicit disclosure state visible on both
+         desktop and touch, and let the mobile panel scroll on short screens. */
+      .elementor-nav-menu .menu-item-has-children.is-submenu-open > .sub-menu {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+      }
+      .elementor-nav-menu .dropdown-menu-toggle { display: none !important; }
+      .elementor-nav-menu .sub-arrow[role="button"] { cursor: pointer; }
+      @media (hover: hover) and (min-width: 1025px) {
+        .elementor-nav-menu--main .menu-item-has-children:hover > .sub-menu {
+          display: block !important; visibility: visible !important;
+          opacity: 1 !important; pointer-events: auto !important;
+        }
+      }
       @media (max-width: 1024px) {
         nav.elementor-nav-menu--dropdown.elementor-active {
           position: fixed !important;
@@ -237,7 +254,10 @@ const body = markDisconnectedSnapshotForms(bodyWithContactFallback)
           left: 0 !important;
           width: 100% !important;
           max-height: calc(100vh - var(--dc-menu-top, 80px));
+          max-height: calc(100dvh - var(--dc-menu-top, 80px));
           overflow-y: auto;
+          overscroll-behavior: contain;
+          -webkit-overflow-scrolling: touch;
           z-index: 9999;
         }
 
@@ -291,14 +311,30 @@ const body = markDisconnectedSnapshotForms(bodyWithContactFallback)
 
         toggle.addEventListener('click', toggleMenu)
         toggle.addEventListener('keydown', (event) => {
-          if (event.key !== 'Enter' && event.key !== ' ') return
+          if (toggle instanceof HTMLButtonElement || (event.key !== 'Enter' && event.key !== ' ')) return
           event.preventDefault()
           toggleMenu()
         })
       })
 
-      document.querySelectorAll('.elementor-nav-menu .menu-item-has-children > a .sub-arrow').forEach((arrow) => {
+      const legacyHeader = document.querySelector('.elementor-location-header')
+      legacyHeader?.querySelectorAll('a[href="/digital-training/"], a[href="/digital-training"]').forEach((link) => {
+        link.setAttribute('href', '/training')
+        if (link.textContent?.trim() === 'Digital Skills Training') link.textContent = 'AI Training'
+      })
+      const disclosureArrows = [...document.querySelectorAll('.elementor-nav-menu .menu-item-has-children > a .sub-arrow')]
+      const closeLegacySubmenus = () => disclosureArrows.forEach((arrow) => {
         const link = arrow.closest('a')
+        const item = arrow.closest('.menu-item-has-children')
+        item?.classList.remove('is-submenu-open')
+        arrow.setAttribute('aria-expanded', 'false')
+        link?.setAttribute('aria-expanded', 'false')
+        item?.querySelector(':scope > .sub-menu')?.setAttribute('aria-hidden', 'true')
+      })
+      disclosureArrows.forEach((arrow) => {
+        const link = arrow.closest('a')
+        const item = arrow.closest('.menu-item-has-children')
+        const submenu = item?.querySelector(':scope > .sub-menu')
         const legacyToggle = link?.querySelector('.dropdown-menu-toggle')
         legacyToggle?.setAttribute('aria-hidden', 'true')
         legacyToggle?.setAttribute('tabindex', '-1')
@@ -306,24 +342,35 @@ const body = markDisconnectedSnapshotForms(bodyWithContactFallback)
         arrow.setAttribute('tabindex', '0')
         arrow.setAttribute('aria-label', `Toggle ${link?.textContent.trim() || 'navigation'} submenu`)
         arrow.setAttribute('aria-expanded', 'false')
-
+        submenu?.querySelectorAll('a[tabindex="-1"]').forEach((child) => child.removeAttribute('tabindex'))
         const toggleSubmenu = (event) => {
-          if (!window.matchMedia('(max-width: 1024px)').matches) return
           event.preventDefault()
           event.stopPropagation()
-
-          const item = arrow.closest('.menu-item-has-children')
-          const submenu = item?.querySelector(':scope > .sub-menu')
           const open = item?.classList.contains('is-submenu-open') ?? false
-          item?.classList.toggle('is-submenu-open', !open)
-          link?.setAttribute('aria-expanded', String(!open))
-          arrow.setAttribute('aria-expanded', String(!open))
-          submenu?.setAttribute('aria-hidden', String(open))
+          closeLegacySubmenus()
+          if (!open) {
+            item?.classList.add('is-submenu-open')
+            link?.setAttribute('aria-expanded', 'true')
+            arrow.setAttribute('aria-expanded', 'true')
+            submenu?.setAttribute('aria-hidden', 'false')
+          }
         }
         arrow.addEventListener('click', toggleSubmenu)
         arrow.addEventListener('keydown', (event) => {
           if (event.key === 'Enter' || event.key === ' ') toggleSubmenu(event)
         })
+      })
+      document.addEventListener('keydown', (event) => {
+        if (event.key !== 'Escape') return
+        const openArrow = disclosureArrows.find((arrow) => arrow.getAttribute('aria-expanded') === 'true')
+        if (openArrow) { closeLegacySubmenus(); openArrow.focus() }
+        else {
+          const menuToggle = document.querySelector('.elementor-menu-toggle[aria-expanded="true"]')
+          if (menuToggle) { menuToggle.click(); menuToggle.focus() }
+        }
+      })
+      document.addEventListener('click', (event) => {
+        if (event.target instanceof Node && !legacyHeader?.contains(event.target)) closeLegacySubmenus()
       })
 
       document.querySelectorAll('.elementor-accordion, .elementor-toggle').forEach((group) => {
