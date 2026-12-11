@@ -21,9 +21,14 @@ export function uniqueSnapshotFormFields(html: string) {
 
 /** Name icon-only video triggers in the captured Elementor markup. */
 export function labelSnapshotVideoLinks(html: string) {
-  return html.replace(/<a\b(?=[^>]*\bclass=['"][^'"]*\belementor-icon\b)(?=[^>]*\bhref=['"][^'"]*elementor-action)[^>]*>/gi, (tag) =>
-    /\saria-label\s*=/i.test(tag) ? tag : tag.replace(/>$/, ' aria-label="Play video">'),
-  )
+  return html
+    .replace(/<a\b(?=[^>]*\bclass=['"][^'"]*\belementor-icon\b)(?=[^>]*\bhref=['"][^'"]*elementor-action)[^>]*>/gi, (tag) =>
+      /\saria-label\s*=/i.test(tag) ? tag : tag.replace(/>$/, ' aria-label="Play video">'),
+    )
+    // The webinar card has a named link as well as an empty decorative overlay link.
+    .replace(/(<div\b[^>]*class=['"][^'"]*\beael-entry-overlay\b[^'"]*['"][^>]*>\s*<i\b[^>]*><\/i>\s*<a\b)([^>]*)(>\s*<\/a>)/gi, (_match, start: string, attributes: string, end: string) =>
+      /\saria-hidden\s*=/i.test(attributes) ? `${start}${attributes}${end}` : `${start}${attributes} aria-hidden="true" tabindex="-1"${end}`,
+    )
 }
 
 export function repairLegacyEmbeds(html: string) {
