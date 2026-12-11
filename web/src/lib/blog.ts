@@ -1,9 +1,10 @@
-import { existsSync, readFileSync, readdirSync } from 'node:fs'
+import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { getExportedPosts } from './exported-content'
 import { getAuthors, getCategories, getPosts, getTags, type BlogCategory } from './sanity'
 import { localizeWordPressAssets } from './wordpress-assets'
 import { belongsToArchive, mergeAuthorArchives, mergeTagArchives } from './archive-membership'
+import wordpressArchives from '../content/wordpress-archives.json'
 
 export const POSTS_PER_PAGE = 10
 
@@ -24,30 +25,7 @@ export interface TaxonomyArchive { title: string; path: string; wordpressIds: nu
 /** The saved WordPress taxonomy preserves legacy tag and author URLs while
  * the articles themselves continue to come from Sanity. */
 export function getWordPressArchives() {
-  const tags = new Map<number, TaxonomyArchive>()
-  const authors = new Map<number, TaxonomyArchive>()
-  const directory = resolve(process.cwd(), '../migration/wordpress-export/posts')
-  const files = existsSync(directory) ? readdirSync(directory).filter((name) => name.endsWith('.json')) : []
-  for (const file of files) {
-    const record = JSON.parse(readFileSync(resolve(directory, file), 'utf8'))
-    const postId = record.post?.id
-    if (typeof postId !== 'number') continue
-    for (const tag of record.terms?.post_tag || []) {
-      const entry: TaxonomyArchive = tags.get(tag.id) || { title: tag.name, path: `/tag/${tag.slug}`, wordpressIds: [] }
-      entry.wordpressIds.push(postId)
-      tags.set(tag.id, entry)
-    }
-    if (record.author?.slug) {
-      const author = record.author
-      const entry: TaxonomyArchive = authors.get(author.id) || { title: author.name, path: `/author/${author.slug}`, wordpressIds: [], authorRef: `wordpress.author.${author.id}` }
-      entry.wordpressIds.push(postId)
-      authors.set(author.id, entry)
-    }
-  }
-  if (!tags.has(42)) tags.set(42, { title: 'More Tangle', path: '/tag/more-tangle', wordpressIds: [] })
-  if (!authors.has(10)) authors.set(10, { title: 'darshan development', path: '/author/darshandevelopment', wordpressIds: [], authorRef: 'wordpress.author.10' })
-  if (!authors.has(8)) authors.set(8, { title: 'Digital Command Tech Help', path: '/author/tech_support', wordpressIds: [], authorRef: 'wordpress.author.8' })
-  return { tags: [...tags.values()], authors: [...authors.values()] }
+  return wordpressArchives
 }
 
 export async function getBlogData(): Promise<{ posts: BlogPostSummary[], categories: BlogCategory[] }> {

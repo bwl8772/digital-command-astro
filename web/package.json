@@ -10,7 +10,9 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && npm run audit:wordpress-links && npm run audit:metadata",
+    "audit:wordpress-links": "node scripts/audit-wordpress-links.mjs",
+    "audit:metadata": "node scripts/audit-build-metadata.mjs",
     "preview": "astro preview",
     "check": "astro check",
     "astro": "astro"
@@ -21,7 +23,8 @@
     "@sanity/client": "^8.15.0",
     "@sanity/image-url": "^2.1.1",
     "astro": "^7.4.8",
-    "groq": "^6.22.0"
+    "groq": "^6.22.0",
+    "parse5": "8.1.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",

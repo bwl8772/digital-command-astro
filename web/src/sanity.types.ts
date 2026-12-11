@@ -79,6 +79,7 @@ export type RichText = Array<
       listItem?: "bullet" | "number";
       markDefs?: Array<{
         href: string;
+        openInNewTab?: boolean;
         _type: "link";
         _key: string;
       }>;
@@ -91,6 +92,9 @@ export type RichText = Array<
     } & Figure)
   | ({
       _key: string;
+    } & ImportedFigure)
+  | ({
+      _key: string;
     } & VideoEmbed)
   | ({
       _key: string;
@@ -98,6 +102,9 @@ export type RichText = Array<
   | ({
       _key: string;
     } & ContentDivider)
+  | ({
+      _key: string;
+    } & ListBoundary)
 >;
 
 export type SanityImageAssetReference = {
@@ -189,6 +196,11 @@ export type Seo = {
   noIndex?: boolean;
 };
 
+export type ListBoundary = {
+  _type: "listBoundary";
+  note?: string;
+};
+
 export type ContentDivider = {
   _type: "contentDivider";
   label?: string;
@@ -212,6 +224,13 @@ export type VideoEmbed = {
   url: string;
   poster?: Figure;
   captionUrl?: string;
+};
+
+export type ImportedFigure = {
+  _type: "importedFigure";
+  sourceUrl: string;
+  alt?: string;
+  caption?: string;
 };
 
 export type SanityImageCrop = {
@@ -341,9 +360,11 @@ export type AllSanitySchemaTypes =
   | Author
   | MarketingPage
   | Seo
+  | ListBoundary
   | ContentDivider
   | ContentTable
   | VideoEmbed
+  | ImportedFigure
   | SanityImageCrop
   | SanityImageHotspot
   | SanityImagePaletteSwatch

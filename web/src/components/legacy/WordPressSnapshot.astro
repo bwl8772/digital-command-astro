@@ -1,5 +1,5 @@
 ---
-import { labelSnapshotVideoLinks, repairLegacyEmbeds, uniqueSnapshotFormFields } from '../../lib/legacy-html'
+import { labelSnapshotVideoLinks, markDisconnectedSnapshotForms, repairLegacyEmbeds, uniqueSnapshotFormFields } from '../../lib/legacy-html'
 import { isCorePagePath } from '../../lib/paths'
 import { absoluteSocialImage, robotsDirective, snapshotSocialImage } from '../../lib/seo'
 import { localizeWordPressAssets } from '../../lib/wordpress-assets'
@@ -23,12 +23,14 @@ const { page } = Astro.props
 const descriptionOverrides: Record<string, string> = {
   '/launchpad': 'Build a structured AI strategy that accelerates business transformation and delivers measurable impact.',
   '/digital-training': 'Build the digital skills and confidence to lead change and thrive in the digital economy with Digital Command training.',
+  '/events': 'Explore upcoming Digital Command events and opportunities to build digital skills and lead change.',
+  '/webinars': 'Explore upcoming Digital Command webinars and watch sessions about AI, digital skills, and leading change.',
 }
 const description = descriptionOverrides[page.path] || page.description
 const canonical = page.canonical || new URL(page.path, Astro.site).toString()
 const socialImage = absoluteSocialImage(snapshotSocialImage(page.body), Astro.site)
 const head = localizeWordPressAssets(page.head).replace(/<link\b[^>]*\bid=["']astra-addon-css-css["'][^>]*>/gi, '')
-const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds(localizeWordPressAssets(page.body.replaceAll(
+const renderedBody = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds(localizeWordPressAssets(page.body.replaceAll(
   '/wp-content/uploads/2024/11/elementor/thumbs/Brad-Southwell-e1734731740169-150x150.jpeg',
   '/wp-content/uploads/2024/11/Brad-Southwell-e1734731740169.jpeg',
 ).replaceAll(
@@ -49,6 +51,10 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
       : original
   },
 ))))
+const bodyWithContactFallback = page.path === '/contact'
+  ? renderedBody.replace(/(<form\b(?=[^>]*\bid=["']contact_us["'])[^>]*>)/i, '$1<p class="dc-contact-fallback">This form is temporarily unavailable. You can <a href="https://drbrianlambert.com/contact/">contact Brian Lambert</a> instead.</p>')
+  : renderedBody
+const body = markDisconnectedSnapshotForms(bodyWithContactFallback)
 ---
 
 <!doctype html>
@@ -117,8 +123,26 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
 
       [data-static-form] button[type='submit'] { cursor: not-allowed; }
       .dc-form-status { margin-top: 0.75rem; font: 600 0.95rem/1.5 system-ui, sans-serif; }
+      .dc-contact-fallback { width: 100%; margin: 0 0 1rem; color: #fff; font: 500 1rem/1.5 system-ui, sans-serif; }
+      .dc-contact-fallback a { color: #fff; text-decoration: underline; }
+      .dc-form-unavailable { width: 100%; margin: 0 0 1rem; color: #fff; font: 500 1rem/1.5 system-ui, sans-serif; }
+      .dc-form-unavailable a { color: #fff; text-decoration: underline; }
+      [data-static-form] :is(input, textarea, select, button):disabled { opacity: .6; cursor: not-allowed; }
 
       body.dc-lightbox-open { overflow: hidden; }
+
+      /* The Resources snapshot ends with an empty spacer before the footer. */
+      body[data-page-path='/resources'] [data-id='c3e44b4'] { display: none; }
+
+      @media (max-width: 767px) {
+        /* Captured spacer-only sections leave large blank blocks on small screens. */
+        body[data-page-path='/solutions'] [data-id='c3e44b4'],
+        body[data-page-path='/events'] [data-id='b036a73'],
+        body[data-page-path='/webinars'] [data-id='b036a73'],
+        body[data-page-path='/digital-academy'] [data-id='05c3866'],
+        body[data-page-path='/fellowship'] [data-id='173213a'],
+        body[data-page-path='/contact'] [data-id='650aae1'] { display: none; }
+      }
 
       .dc-video-lightbox {
         position: fixed;
@@ -192,6 +216,10 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
         will-change: transform;
       }
 
+      @media (prefers-reduced-motion: reduce) {
+        .dc-carousel-ready > .swiper-wrapper { transition: none; }
+      }
+
       .dc-carousel-ready > .swiper-wrapper > .swiper-slide {
         flex: 0 0 auto;
         height: auto;
@@ -221,7 +249,7 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
       }
     </style>
   </head>
-  <body class={page.bodyClass} data-snapshot-source={page.source}>
+  <body class={page.bodyClass} data-snapshot-source={page.source} data-page-path={page.path}>
     {page.path === '/faq' && <h1 class="dc-visually-hidden">Frequently Asked Questions</h1>}
     <Fragment set:html={body} />
     <script is:inline>
@@ -240,7 +268,7 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
             status.setAttribute('role', 'status')
             form.append(status)
           }
-          status.textContent = 'This preview form is not connected yet. No information was sent.'
+          status.textContent = 'This form is temporarily unavailable. No information was sent.'
         })
       })
 
@@ -533,7 +561,7 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
           move(event.key === 'ArrowLeft' ? -1 : 1)
         })
 
-        if (settings.autoplay === 'yes') {
+        if (settings.autoplay === 'yes' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
           const delay = numberSetting(settings.autoplay_speed, 5000)
           const startAutoplay = () => {
             if (autoplayTimer !== null) window.clearInterval(autoplayTimer)
@@ -555,6 +583,7 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
       })
 
       let lastLightboxTrigger = null
+      let backgroundInertStates = []
 
       const lightbox = document.createElement('div')
       lightbox.className = 'dc-video-lightbox'
@@ -610,6 +639,12 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
       function openVideoLightbox(videoUrl, trigger) {
         if (!(lightboxFrame instanceof HTMLIFrameElement)) return
         lastLightboxTrigger = trigger instanceof HTMLElement ? trigger : null
+        if (lightbox.hidden) {
+          backgroundInertStates = [...document.body.children]
+            .filter((element) => element !== lightbox && element instanceof HTMLElement)
+            .map((element) => ({ element, inert: element.inert }))
+          backgroundInertStates.forEach(({ element }) => { element.inert = true })
+        }
         lightboxFrame.src = videoUrl
         lightbox.hidden = false
         document.body.classList.add('dc-lightbox-open')
@@ -620,6 +655,8 @@ const body = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLegacyEmbeds
         if (lightboxFrame instanceof HTMLIFrameElement) lightboxFrame.src = 'about:blank'
         lightbox.hidden = true
         document.body.classList.remove('dc-lightbox-open')
+        backgroundInertStates.forEach(({ element, inert }) => { element.inert = inert })
+        backgroundInertStates = []
         if (lastLightboxTrigger instanceof HTMLElement) lastLightboxTrigger.focus()
         lastLightboxTrigger = null
 

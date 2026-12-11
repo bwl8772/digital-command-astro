@@ -1,0 +1,566 @@
+{
+  "tags": [
+    {
+      "title": "Future of Work",
+      "path": "/tag/future-of-work",
+      "wordpressIds": [
+        6191
+      ]
+    },
+    {
+      "title": "Purple Collar",
+      "path": "/tag/purple-collar",
+      "wordpressIds": [
+        6191,
+        5805,
+        6115,
+        4039,
+        6095,
+        5962,
+        4043,
+        4506,
+        3998,
+        5919,
+        5935,
+        4677,
+        5582,
+        4394,
+        5960
+      ]
+    },
+    {
+      "title": "Agility",
+      "path": "/tag/agility",
+      "wordpressIds": [
+        6020,
+        1994
+      ]
+    },
+    {
+      "title": "Learning",
+      "path": "/tag/learning",
+      "wordpressIds": [
+        6020
+      ]
+    },
+    {
+      "title": "Creativity",
+      "path": "/tag/creativity",
+      "wordpressIds": [
+        1995
+      ]
+    },
+    {
+      "title": "Problem Solving",
+      "path": "/tag/problem-solving",
+      "wordpressIds": [
+        1995
+      ]
+    },
+    {
+      "title": "AI",
+      "path": "/tag/ai",
+      "wordpressIds": [
+        5597,
+        5827,
+        5977,
+        4033,
+        5805,
+        5685,
+        5938,
+        5614,
+        5582,
+        6085,
+        5972,
+        4042
+      ]
+    },
+    {
+      "title": "Digital Skills",
+      "path": "/tag/digital-skills",
+      "wordpressIds": [
+        5597,
+        5685,
+        4637,
+        4646,
+        5755,
+        6048,
+        5565,
+        5610,
+        5614,
+        5817,
+        3970,
+        4026,
+        6000
+      ]
+    },
+    {
+      "title": "Roadmap",
+      "path": "/tag/roadmap",
+      "wordpressIds": [
+        4681
+      ]
+    },
+    {
+      "title": "Transformation",
+      "path": "/tag/transformation",
+      "wordpressIds": [
+        4681,
+        1989,
+        5985,
+        3728,
+        247,
+        1991,
+        5980
+      ]
+    },
+    {
+      "title": "AI Skills Gap",
+      "path": "/tag/ai-skills-gap",
+      "wordpressIds": [
+        5830,
+        6000
+      ]
+    },
+    {
+      "title": "2025",
+      "path": "/tag/2025",
+      "wordpressIds": [
+        8207
+      ]
+    },
+    {
+      "title": "Trends",
+      "path": "/tag/trends",
+      "wordpressIds": [
+        8207
+      ]
+    },
+    {
+      "title": "Management",
+      "path": "/tag/management",
+      "wordpressIds": [
+        5827,
+        5977,
+        4753,
+        5565,
+        4036,
+        5772,
+        3948
+      ]
+    },
+    {
+      "title": "Cyber",
+      "path": "/tag/cyber",
+      "wordpressIds": [
+        6058
+      ]
+    },
+    {
+      "title": "Digital Age",
+      "path": "/tag/digital-age",
+      "wordpressIds": [
+        4033,
+        5938,
+        5935,
+        5610,
+        4221
+      ]
+    },
+    {
+      "title": "AI Maturity",
+      "path": "/tag/ai-maturity",
+      "wordpressIds": [
+        6122
+      ]
+    },
+    {
+      "title": "AI Strategy",
+      "path": "/tag/ai-strategy",
+      "wordpressIds": [
+        6122
+      ]
+    },
+    {
+      "title": "AI Safety",
+      "path": "/tag/ai-safety",
+      "wordpressIds": [
+        6115
+      ]
+    },
+    {
+      "title": "AI Agent",
+      "path": "/tag/ai-agent",
+      "wordpressIds": [
+        8242
+      ]
+    },
+    {
+      "title": "AI Workflow",
+      "path": "/tag/ai-workflow",
+      "wordpressIds": [
+        8242
+      ]
+    },
+    {
+      "title": "Automation",
+      "path": "/tag/automation",
+      "wordpressIds": [
+        8242
+      ]
+    },
+    {
+      "title": "Google",
+      "path": "/tag/google",
+      "wordpressIds": [
+        4637
+      ]
+    },
+    {
+      "title": "Training",
+      "path": "/tag/training",
+      "wordpressIds": [
+        4646,
+        3948
+      ]
+    },
+    {
+      "title": "Best Practice",
+      "path": "/tag/best-practice",
+      "wordpressIds": [
+        4753,
+        1992
+      ]
+    },
+    {
+      "title": "Career",
+      "path": "/tag/career",
+      "wordpressIds": [
+        4674,
+        4026
+      ]
+    },
+    {
+      "title": "Digital Literacy",
+      "path": "/tag/digital-literacy",
+      "wordpressIds": [
+        4039,
+        5755
+      ]
+    },
+    {
+      "title": "Technology",
+      "path": "/tag/technology",
+      "wordpressIds": [
+        6078
+      ]
+    },
+    {
+      "title": "Cybersecurity",
+      "path": "/tag/cybersecurity",
+      "wordpressIds": [
+        6095
+      ]
+    },
+    {
+      "title": "Empower",
+      "path": "/tag/empower",
+      "wordpressIds": [
+        4001,
+        5610,
+        5817,
+        5960,
+        1993
+      ]
+    },
+    {
+      "title": "Team",
+      "path": "/tag/team",
+      "wordpressIds": [
+        4001,
+        5960,
+        1993
+      ]
+    },
+    {
+      "title": "Storytelling",
+      "path": "/tag/storytelling",
+      "wordpressIds": [
+        6048
+      ]
+    },
+    {
+      "title": "Jobs",
+      "path": "/tag/jobs",
+      "wordpressIds": [
+        5962,
+        5919,
+        5935,
+        5614,
+        4677,
+        5972,
+        5772,
+        4394,
+        4042
+      ]
+    },
+    {
+      "title": "Growth",
+      "path": "/tag/growth",
+      "wordpressIds": [
+        4028
+      ]
+    },
+    {
+      "title": "Mindset",
+      "path": "/tag/mindset",
+      "wordpressIds": [
+        4028
+      ]
+    },
+    {
+      "title": "Knowledge Work",
+      "path": "/tag/knowledge-work",
+      "wordpressIds": [
+        4043
+      ]
+    },
+    {
+      "title": "Control Tangle",
+      "path": "/tag/control-tangle",
+      "wordpressIds": [
+        4506
+      ]
+    },
+    {
+      "title": "Empathy",
+      "path": "/tag/empathy",
+      "wordpressIds": [
+        4506
+      ]
+    },
+    {
+      "title": "Strategy",
+      "path": "/tag/strategy",
+      "wordpressIds": [
+        3728
+      ]
+    },
+    {
+      "title": "Data-Driven",
+      "path": "/tag/data-driven",
+      "wordpressIds": [
+        4036,
+        5993
+      ]
+    },
+    {
+      "title": "Human",
+      "path": "/tag/human",
+      "wordpressIds": [
+        4221
+      ]
+    },
+    {
+      "title": "GAI",
+      "path": "/tag/gai",
+      "wordpressIds": [
+        5582
+      ]
+    },
+    {
+      "title": "LLM",
+      "path": "/tag/llm",
+      "wordpressIds": [
+        6085
+      ]
+    },
+    {
+      "title": "Change",
+      "path": "/tag/change",
+      "wordpressIds": [
+        6008
+      ]
+    },
+    {
+      "title": "Speed",
+      "path": "/tag/speed",
+      "wordpressIds": [
+        6008
+      ]
+    },
+    {
+      "title": "Innovation",
+      "path": "/tag/innovation",
+      "wordpressIds": [
+        5857
+      ]
+    },
+    {
+      "title": "Data Management",
+      "path": "/tag/data-management",
+      "wordpressIds": [
+        5993
+      ]
+    },
+    {
+      "title": "Planning",
+      "path": "/tag/planning",
+      "wordpressIds": [
+        247
+      ]
+    },
+    {
+      "title": "Collaboration",
+      "path": "/tag/collaboration",
+      "wordpressIds": [
+        1993
+      ]
+    },
+    {
+      "title": "Resilience",
+      "path": "/tag/resilience",
+      "wordpressIds": [
+        1994
+      ]
+    },
+    {
+      "title": "Orchestration",
+      "path": "/tag/orchestration",
+      "wordpressIds": [
+        4009
+      ]
+    },
+    {
+      "title": "Value",
+      "path": "/tag/value",
+      "wordpressIds": [
+        4009
+      ]
+    },
+    {
+      "title": "More Tangle",
+      "path": "/tag/more-tangle",
+      "wordpressIds": []
+    }
+  ],
+  "authors": [
+    {
+      "title": "Digital Command",
+      "path": "/author/digital_command",
+      "wordpressIds": [
+        6191,
+        1995,
+        4681,
+        8207,
+        5827,
+        5977,
+        4033,
+        6122,
+        5805,
+        5685,
+        8242,
+        4637,
+        4646,
+        4753,
+        4674,
+        1992,
+        4039,
+        4001,
+        6048,
+        5938,
+        1989,
+        4028,
+        4043,
+        4506,
+        3998,
+        5985,
+        5781,
+        3728,
+        5565,
+        4036,
+        5610,
+        5614,
+        5817,
+        3970,
+        4677,
+        5862,
+        5582,
+        6085,
+        5972,
+        5857,
+        4026,
+        5772,
+        247,
+        1991,
+        1993,
+        4042,
+        5776,
+        5980,
+        3948,
+        1994,
+        4009
+      ],
+      "authorRef": "wordpress.author.3"
+    },
+    {
+      "title": "Barry Shields",
+      "path": "/author/barry_shields",
+      "wordpressIds": [
+        6020,
+        5597,
+        5830,
+        6078,
+        6008,
+        6000,
+        5993
+      ],
+      "authorRef": "wordpress.author.4"
+    },
+    {
+      "title": "Mark Ondash",
+      "path": "/author/mark_ondash",
+      "wordpressIds": [
+        8641,
+        5755
+      ],
+      "authorRef": "wordpress.author.5"
+    },
+    {
+      "title": "Brad Southwell",
+      "path": "/author/brad_southwell",
+      "wordpressIds": [
+        6058,
+        6115,
+        6095,
+        8767
+      ],
+      "authorRef": "wordpress.author.6"
+    },
+    {
+      "title": "Erich Starrett",
+      "path": "/author/erich_starrett",
+      "wordpressIds": [
+        5962,
+        5919,
+        5935,
+        4221,
+        4394,
+        5960
+      ],
+      "authorRef": "wordpress.author.2"
+    },
+    {
+      "title": "darshan development",
+      "path": "/author/darshandevelopment",
+      "wordpressIds": [],
+      "authorRef": "wordpress.author.10"
+    },
+    {
+      "title": "Digital Command Tech Help",
+      "path": "/author/tech_support",
+      "wordpressIds": [],
+      "authorRef": "wordpress.author.8"
+    }
+  ]
+}

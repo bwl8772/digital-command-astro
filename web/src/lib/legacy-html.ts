@@ -19,6 +19,20 @@ export function uniqueSnapshotFormFields(html: string) {
   })
 }
 
+/** Do not invite visitors to enter information into disconnected snapshot forms. */
+export function markDisconnectedSnapshotForms(html: string) {
+  return html.replace(/<form\b(?=[^>]*\bdata-static-form=['"]true['"])[\s\S]*?<\/form\s*>/gi, (form) => {
+    const isContact = /\bid=['"]contact_us['"]/i.test(form)
+    const isFooter = /\bname=['"]Footer Form['"]/i.test(form)
+    const notice = isContact ? '' : isFooter
+      ? '<p class="dc-form-unavailable">Newsletter signup is temporarily unavailable.</p>'
+      : '<p class="dc-form-unavailable">This form is temporarily unavailable. Please <a href="/contact">contact us</a> instead.</p>'
+    return form
+      .replace(/(<form\b[^>]*>)/i, `$1${notice}`)
+      .replace(/<(input|textarea|select|button)\b[^>]*>/gi, (tag) => /\sdisabled(?:\s|=|>)/i.test(tag) ? tag : tag.replace(/\s*\/?\s*>$/, ' disabled>'))
+  })
+}
+
 /** Name icon-only video triggers in the captured Elementor markup. */
 export function labelSnapshotVideoLinks(html: string) {
   return html

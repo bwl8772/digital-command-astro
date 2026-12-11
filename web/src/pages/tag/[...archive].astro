@@ -7,6 +7,6 @@ export const getStaticPaths = () => getTaxonomyPaths('tags')
 const { archive, categories, posts, page, totalPages } = Astro.props
 ---
 
-<BaseLayout title={`${archive.title} articles${page > 1 ? ` – Page ${page}` : ''} | Digital Command`} description={`Explore Digital Command articles about ${archive.title} and leading in the digital age.`}>
+<BaseLayout title={`${archive.title} tag${page > 1 ? ` – Page ${page}` : ''} | Digital Command`} description={`Browse Digital Command articles tagged ${archive.title}, with insights on leading in the digital age.${page > 1 ? ` Page ${page}.` : ''}`}>
   <BlogArchive title={archive.title} basePath={archive.path} {posts} {categories} {page} {totalPages} />
 </BaseLayout>

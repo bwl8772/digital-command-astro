@@ -1,1 +1,1 @@
-public/wp-content/uploads
+# Keep the mirrored uploads in Railway CLI deployments; the site renders them locally.

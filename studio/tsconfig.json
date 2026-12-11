@@ -3,10 +3,11 @@
     "target": "ES2022",
     "module": "ESNext",
     "moduleResolution": "bundler",
+    "jsx": "react-jsx",
     "strict": true,
     "skipLibCheck": true,
     "noEmit": true,
     "types": ["node"]
   },
-  "include": ["sanity.config.ts", "sanity.cli.ts", "schemaTypes/**/*.ts"]
+  "include": ["sanity.config.ts", "sanity.cli.ts", "schemaTypes/**/*.ts", "schemaTypes/**/*.tsx"]
 }

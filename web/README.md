@@ -18,12 +18,16 @@ Set `PUBLIC_SANITY_PROJECT_ID` and `PUBLIC_SANITY_DATASET` to the same values as
 - Blog posts remain editorial Sanity documents and use the same catch-all so legacy root-level WordPress post URLs can be preserved.
 - Core route paths are rejected by the Sanity schema and filtered again during Astro builds. Add any new core route to `CORE_PAGE_PATHS` in `src/lib/sanity.ts` and to the Studio schema safeguard.
 
-WordPress remains live until cutover. Visual parity work comes after the content inventory and first imported page/post.
+The public domain is serving an Astro deployment; the repository can be ahead of that deployment. See `../../docs/LAUNCH_REVIEW.md` for observed production issues and remaining review.
 
 The generated core snapshots in `src/content/core` are the current visual-parity baseline. Regenerate them from authorized captures with `npm run snapshot:core` at the repository root. The importer strips scripts, trackers, embeds, and form submission behavior; do not treat snapshot forms as production integrations.
 
 ## Railway staging
 
-The frontend is a static Astro build. For a Railway Website, retain the repository root as the source directory: the build also reads the WordPress export and asset inventory outside `web/`. Install the web dependencies with `npm ci --prefix web`, build with `npm run build`, and use `web/dist` as the output directory. Set the Sanity project, dataset, API version, and read token as build environment variables where needed; do not commit tokens. Publish in Studio and rebuild to update the static site. See [Railway Websites](https://docs.railway.com/websites) for the current configuration options.
+The frontend is a static Astro build. The production Railway service currently uses `/web` as its source directory. The Sanity-backed build includes compact archive and asset indexes in `src/content`, so it does not require the original export outside `web/`. Install with `npm ci`, run `npm run build` in `web/`, and use `dist` as the output directory. Set the Sanity project, dataset, API version, and read token as build environment variables where needed; do not commit tokens. Publish in Studio and rebuild to update the static site. See [Railway Websites](https://docs.railway.com/websites) for the current configuration options.
+
+After updating the saved WordPress export or the mirrored asset manifest, regenerate those committed indexes from the repository root with `npm run migration:indexes`; the asset-mirroring script also refreshes them. The offline `CONTENT_SOURCE=export` preview still requires the full repository. Both builds check titles, descriptions, canonical URLs and favicons, and reject old WordPress links, missing referenced local WordPress assets, missing internal pages, and missing ordinary section anchors in generated HTML. Dynamic Elementor lightbox links are checked separately in browser review.
 
 Before production cutover, verify the generated routes and redirects on the actual Railway staging service, including HTTP status codes and the custom 404 page. Static-host redirect handling can differ from Astro's local preview. Restore and test the contact, fellowship, and newsletter integrations, resolve the missing files in the asset inventory, and complete visual comparisons before switching traffic.
+
+`vercel.json` defines Railway Website HTTP redirects for both slash forms; Astro reads the same destinations to create fallback redirect pages. The homepage alias is permanent, while the other rules remain temporary until their equivalence is reviewed. Verify the deployed HTTP status and `Location` headers on a staging service: the local static preview only exercises the fallback HTML, not Railway's edge routing.

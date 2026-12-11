@@ -1,4 +1,5 @@
 import { defineArrayMember, defineField, defineType } from 'sanity'
+import { ImportedPostInput } from './ImportedPostInput'
 
 const CORE_PAGE_PATHS = [
   '/',
@@ -9,6 +10,11 @@ const CORE_PAGE_PATHS = [
   '/change-management',
   '/expert-network',
   '/digital-training',
+  '/training',
+  '/training/claude',
+  '/training/gemini',
+  '/training/microsoft-copilot',
+  '/training/ai-coding-for-business',
   '/resources',
   '/events',
   '/webinars',
@@ -86,6 +92,17 @@ const figure = defineType({
   ],
 })
 
+const importedFigure = defineType({
+  name: 'importedFigure', title: 'Imported image', type: 'object',
+  description: 'A migrated image served from the site mirror. Replace this block with an Image to manage an uploaded asset in Sanity.',
+  fields: [
+    defineField({ name: 'sourceUrl', title: 'Original media URL', type: 'url', validation: rule => rule.required() }),
+    defineField({ name: 'alt', title: 'Alternative text', type: 'string', description: 'Describe the image; leave empty only when it is decorative.' }),
+    defineField({ name: 'caption', title: 'Caption', type: 'string' }),
+  ],
+  preview: { select: { alt: 'alt', caption: 'caption' }, prepare: ({ alt, caption }) => ({ title: caption || alt || 'Imported image', subtitle: 'Imported image' }) },
+})
+
 const video = defineType({
   name: 'videoEmbed', title: 'Video', type: 'object',
   fields: [
@@ -117,6 +134,7 @@ const contentTable = defineType({
 })
 
 const contentDivider = defineType({ name: 'contentDivider', title: 'Divider', type: 'object', fields: [defineField({ name: 'label', title: 'Editor label', type: 'string', description: 'Optional label for identifying this divider in Studio; not displayed on the site.' })], preview: { prepare: () => ({ title: 'Divider' }) } })
+const listBoundary = defineType({ name: 'listBoundary', title: 'List separation', type: 'object', description: 'Keeps consecutive lists separate in the article.', fields: [defineField({ name: 'note', title: 'Note', type: 'string', hidden: true })], preview: { prepare: () => ({ title: 'List separation' }) } })
 
 const richText = defineType({
   name: 'richText', title: 'Rich text', type: 'array',
@@ -135,9 +153,11 @@ const richText = defineType({
       },
     }),
     defineArrayMember({ type: 'figure' }),
+    defineArrayMember({ type: 'importedFigure' }),
     defineArrayMember({ type: 'videoEmbed' }),
     defineArrayMember({ type: 'contentTable' }),
     defineArrayMember({ type: 'contentDivider' }),
+    defineArrayMember({ type: 'listBoundary' }),
   ],
 })
 
@@ -216,10 +236,10 @@ const post = defineType({
     defineField({ name: 'excerpt', title: 'Excerpt', type: 'text', rows: 3 }),
     defineField({ name: 'heroImage', title: 'Featured image', type: 'figure' }),
     defineField({ name: 'legacyFeaturedImageUrl', title: 'Imported featured image URL', type: 'url', readOnly: true }),
-    defineField({ name: 'body', title: 'Article', type: 'richText', description: 'Adding content here replaces the entire imported WordPress article on the website. Copy and review all existing content before publishing.' }),
+    defineField({ name: 'body', title: 'Article', type: 'richText', components: { input: ImportedPostInput }, description: 'Adding content here replaces the entire imported WordPress article on the website. Copy and review all existing content before publishing.' }),
     defineField({ name: 'legacyHtml', title: 'Imported WordPress HTML', type: 'text', rows: 12, readOnly: true, description: 'Sanitized migration source. Replace with Portable Text after import review.' }),
   ],
   preview: { select: { title: 'title', subtitle: 'path', media: 'heroImage' } },
 })
 
-export const schemaTypes = [seo, figure, video, contentTable, contentDivider, richText, marketingPage, author, category, tag, post]
+export const schemaTypes = [seo, figure, importedFigure, video, contentTable, contentDivider, listBoundary, richText, marketingPage, author, category, tag, post]
