@@ -1,0 +1,32 @@
+{
+  "redirects": [
+    { "source": "/digital-training", "destination": "/training", "statusCode": 308 },
+    { "source": "/digital-training/", "destination": "/training", "statusCode": 308 },
+    { "source": "/home-2", "destination": "/", "statusCode": 308 },
+    { "source": "/home-2/", "destination": "/", "statusCode": 308 },
+    { "source": "/one-digital-world", "destination": "/fellowship", "statusCode": 307 },
+    { "source": "/one-digital-world/", "destination": "/fellowship", "statusCode": 307 },
+    { "source": "/webinars/charting-a-path-to-digital-dominance", "destination": "/webinars", "statusCode": 307 },
+    { "source": "/webinars/charting-a-path-to-digital-dominance/", "destination": "/webinars", "statusCode": 307 },
+    { "source": "/webinars/ai-unlocked", "destination": "https://www.youtube.com/watch?v=xBpQQ_CWV8M", "statusCode": 307 },
+    { "source": "/webinars/ai-unlocked/", "destination": "https://www.youtube.com/watch?v=xBpQQ_CWV8M", "statusCode": 307 },
+    { "source": "/webinars/drive-impact-with-ai", "destination": "https://www.youtube.com/watch?v=P8wb4tezysM", "statusCode": 307 },
+    { "source": "/webinars/drive-impact-with-ai/", "destination": "https://www.youtube.com/watch?v=P8wb4tezysM", "statusCode": 307 },
+    { "source": "/webinars/ai-lead-brian-lambert", "destination": "https://www.youtube.com/watch?v=fuXNeolA974", "statusCode": 307 },
+    { "source": "/webinars/ai-lead-brian-lambert/", "destination": "https://www.youtube.com/watch?v=fuXNeolA974", "statusCode": 307 },
+    { "source": "/rise-of-the-purple-collar-worker-the-best-of-both-worlds-in-a-digital-first-job-second-era", "destination": "/rise-of-the-purple-collar-worker", "statusCode": 307 },
+    { "source": "/rise-of-the-purple-collar-worker-the-best-of-both-worlds-in-a-digital-first-job-second-era/", "destination": "/rise-of-the-purple-collar-worker", "statusCode": 307 },
+    { "source": "/digital-command-pathways", "destination": "/digital-academy", "statusCode": 307 },
+    { "source": "/digital-command-pathways/", "destination": "/digital-academy", "statusCode": 307 },
+    { "source": "/ai-guide", "destination": "/digital-academy", "statusCode": 307 },
+    { "source": "/ai-guide/", "destination": "/digital-academy", "statusCode": 307 },
+    { "source": "/he", "destination": "/consulting", "statusCode": 307 },
+    { "source": "/he/", "destination": "/consulting", "statusCode": 307 },
+    { "source": "/shift", "destination": "https://learn.digitalcommand.co/shift", "statusCode": 307 },
+    { "source": "/shift/", "destination": "https://learn.digitalcommand.co/shift", "statusCode": 307 },
+    { "source": "/untangle", "destination": "https://learn.digitalcommand.co/course/untangle", "statusCode": 307 },
+    { "source": "/untangle/", "destination": "https://learn.digitalcommand.co/course/untangle", "statusCode": 307 },
+    { "source": "/post-1", "destination": "/strategic-planning-for-digital-transformation", "statusCode": 307 },
+    { "source": "/post-1/", "destination": "/strategic-planning-for-digital-transformation", "statusCode": 307 }
+  ]
+}

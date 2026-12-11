@@ -6,7 +6,7 @@ import { getSitemapContentPaths } from '../lib/sanity'
 
 export const GET: APIRoute = async ({ site }) => {
   if (!site) throw new Error('Set the Astro site URL before generating the sitemap.')
-  const systemPaths = new Set(['/404', '/500', '/3xx'])
+  const systemPaths = new Set(['/404', '/500', '/3xx', '/digital-training'])
   const paths = new Set<string>(CORE_PAGE_PATHS.filter((path) => !systemPaths.has(path)))
   const documents = import.meta.env.CONTENT_SOURCE === 'export'
     ? getExportedDocuments()

@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+interface Props { title: string; description: string; eyebrow?: string }
+const { title, description, eyebrow = 'AI training for business' } = Astro.props
+---
+<BaseLayout title={`${title} | Digital Command`} description={description}>
+  <main class="training-page">
+    <header class="training-hero"><div class="training-inner"><p class="training-label">{eyebrow}</p><h1>{title}</h1><p class="training-lede">{description}</p></div></header>
+    <div class="training-inner training-body"><slot /></div>
+  </main>
+</BaseLayout>
+<style>
+  .training-hero { background: var(--navy); color: white; padding: clamp(3rem, 7vw, 6rem) 1.5rem; }
+  .training-inner { max-width: 1120px; margin: 0 auto; }
+  .training-label { color: var(--yellow); font-weight: 700; margin: 0 0 1rem; }
+  h1 { font-size: clamp(2.5rem, 6vw, 4.8rem); line-height: 1.06; max-width: 17ch; margin: 0; }
+  .training-lede { font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.6; max-width: 62ch; margin: 1.5rem 0 0; }
+  .training-body { padding: clamp(3rem, 6vw, 5rem) 1.5rem; }
+  .training-body :global(.training-list) { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1rem; padding: 0; margin: 2rem 0 3rem; list-style: none; }
+  .training-body :global(.training-list a) { display: block; height: 100%; padding: 1.5rem; border: 1px solid #ded9e4; border-radius: .5rem; color: var(--navy); text-decoration: none; }
+  .training-body :global(.training-list a:hover), .training-body :global(.training-list a:focus-visible) { border-color: var(--purple); outline-color: var(--purple); }
+  .training-body :global(.training-list h2) { margin: 0 0 .75rem; font-size: 1.35rem; }
+  .training-body :global(.training-list p) { margin: 0; color: #504858; }
+  .training-body :global(.training-copy) { max-width: 65ch; }
+  .training-body :global(.training-cta) { display: inline-block; margin-top: 1rem; padding: .9rem 1.3rem; color: white; background: var(--purple); border-radius: .3rem; text-decoration: none; font-weight: 700; }
+</style>

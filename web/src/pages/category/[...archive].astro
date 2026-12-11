@@ -21,6 +21,6 @@ export async function getStaticPaths() {
 const { category, categories, posts, page, totalPages } = Astro.props
 ---
 
-<BaseLayout title={`${category.title} articles${page > 1 ? ` – Page ${page}` : ''} | Digital Command`} description={`Explore Digital Command articles about ${category.title.toLowerCase()} and leading in the digital age.`}>
+<BaseLayout title={`${category.title} articles${page > 1 ? ` – Page ${page}` : ''} | Digital Command`} description={`Explore Digital Command articles about ${category.title} and leading in the digital age.${page > 1 ? ` Page ${page}.` : ''}`}>
   <BlogArchive title={category.title} basePath={category.path} {posts} {categories} {page} {totalPages} />
 </BaseLayout>

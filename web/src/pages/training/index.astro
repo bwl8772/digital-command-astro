@@ -1,0 +1,14 @@
+---
+import TrainingLayout from '../../components/TrainingLayout.astro'
+const offerings = [
+  { href: '/training/claude', title: 'Claude training', body: 'Use Claude to support research, writing, analysis, and everyday business work.' },
+  { href: '/training/gemini', title: 'Google Gemini training', body: 'Explore how Gemini can support business tasks and workflows.' },
+  { href: '/training/microsoft-copilot', title: 'Microsoft Copilot training', body: 'Learn practical ways to use Copilot in your work.' },
+  { href: '/training/ai-coding-for-business', title: 'AI coding for business people', body: 'Explore how AI can help you turn business ideas into working solutions.' },
+]
+---
+<TrainingLayout title="AI training for business" description="Build practical AI skills for the work your people do every day.">
+  <div class="training-copy"><h2>Choose the training that fits your work</h2><p>Explore training for the AI tools and skills your team wants to put to work.</p></div>
+  <ul class="training-list">{offerings.map((offering) => <li><a href={offering.href}><h2>{offering.title}</h2><p>{offering.body}</p></a></li>)}</ul>
+  <div class="training-copy"><h2>Find the right starting point</h2><p>Tell us what your team wants to learn and the work you want to improve.</p><a class="training-cta" href="/contact">Talk with us about training</a></div>
+</TrainingLayout>

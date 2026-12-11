@@ -23,6 +23,8 @@ const { page } = Astro.props
 const descriptionOverrides: Record<string, string> = {
   '/launchpad': 'Build a structured AI strategy that accelerates business transformation and delivers measurable impact.',
   '/digital-training': 'Build the digital skills and confidence to lead change and thrive in the digital economy with Digital Command training.',
+  '/events': 'Explore upcoming Digital Command events and opportunities to build digital skills and lead change.',
+  '/webinars': 'Explore upcoming Digital Command webinars and watch sessions about AI, digital skills, and leading change.',
 }
 const description = descriptionOverrides[page.path] || page.description
 const canonical = page.canonical || new URL(page.path, Astro.site).toString()

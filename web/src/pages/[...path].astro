@@ -39,7 +39,11 @@ export async function getStaticPaths() {
 }
 
 const { doc } = Astro.props
-const description = doc && contentDescription(doc.title, doc.excerpt, doc.legacyHtml, 'body' in doc ? doc.body : undefined)
+const descriptionOverrides: Record<string, string> = {
+  '/calendar': 'Find upcoming Digital Command events and opportunities to learn about digital skills and transformation.',
+  '/fieldguide': 'Explore the AI Lead Field Guide, a companion to Dr. Brian Lambert’s book with frameworks for AI and digital leadership.',
+}
+const description = doc && (descriptionOverrides[doc.path] || contentDescription(doc.title, doc.excerpt, doc.legacyHtml, 'body' in doc ? doc.body : undefined))
 const legacyHtml = doc?.path === '/switch' ? removeSwitchDemoTestimonials(doc.legacyHtml || '') : doc?.legacyHtml || ''
 ---
 
