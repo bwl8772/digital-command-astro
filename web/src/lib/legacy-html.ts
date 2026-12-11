@@ -6,6 +6,31 @@ const calendarFrame = (id: string) =>
 
 const optionalSite = String.raw`(?:https?:\/\/(?:www\.)?digitalcommand\.co)?`
 
+/** Keep labels associated with their own form when snapshots reuse field IDs. */
+export function uniqueSnapshotFormFields(html: string) {
+  let formIndex = 0
+  return html.replace(/<form\b[\s\S]*?<\/form\s*>/gi, (form) => {
+    const prefix = `dc-form-${++formIndex}-`
+    const ids = new Set([...form.matchAll(/\sid=(['"])(form-field-[^'"]+)\1/gi)].map(match => match[2]))
+    return form.replace(/(\s)(id|for|aria-describedby|aria-labelledby)=(['"])([^'"]*)\3/gi, (_original, space: string, attribute: string, quote: string, value: string) => {
+      const rewritten = value.split(/\s+/).map(part => ids.has(part) ? `${prefix}${part}` : part).join(' ')
+      return `${space}${attribute}=${quote}${rewritten}${quote}`
+    })
+  })
+}
+
+/** Name icon-only video triggers in the captured Elementor markup. */
+export function labelSnapshotVideoLinks(html: string) {
+  return html
+    .replace(/<a\b(?=[^>]*\bclass=['"][^'"]*\belementor-icon\b)(?=[^>]*\bhref=['"][^'"]*elementor-action)[^>]*>/gi, (tag) =>
+      /\saria-label\s*=/i.test(tag) ? tag : tag.replace(/>$/, ' aria-label="Play video">'),
+    )
+    // The webinar card has a named link as well as an empty decorative overlay link.
+    .replace(/(<div\b[^>]*class=['"][^'"]*\beael-entry-overlay\b[^'"]*['"][^>]*>\s*<i\b[^>]*><\/i>\s*<a\b)([^>]*)(>\s*<\/a>)/gi, (_match, start: string, attributes: string, end: string) =>
+      /\saria-hidden\s*=/i.test(attributes) ? `${start}${attributes}${end}` : `${start}${attributes} aria-hidden="true" tabindex="-1"${end}`,
+    )
+}
+
 export function repairLegacyEmbeds(html: string) {
   return html
     .replace(/\[styled-calendar\s+calendar-id="([A-Za-z0-9]+)"\]/g, (_match, id: string) => calendarFrame(id))
@@ -33,6 +58,18 @@ export function normalizeLegacyHtml(html: string, path = '') {
     })
     // The shared page hero supplies the document's h1.
     .replace(/<(\/?)h1(?=[\s>])/gi, '<$1h2')
+    // The original export contains two whitespace-only links with no purpose.
+    .replace(/<a\b[^>]*>\s*<\/a>/gi, '')
+    .replace(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi, (original, attributes: string, contents: string) => {
+      if (/\saria-label\s*=/i.test(attributes) || contents.replace(/<[^>]*>/g, '').trim()) return original
+      const href = attributes.match(/\bhref=(['"])(.*?)\1/i)?.[2] || ''
+      let label = ''
+      if (['/climb', '/speed-layer'].includes(path) && /drbrianlambert\.com\/ai-lead/i.test(href)) label = 'Explore The AI Lead'
+      if (path === '/lead' && /theaileadbook\.com/i.test(href)) label = 'Visit The AI Lead book website'
+      if (path === '/fieldguide' && /AI-Lead-playbook\.pdf/i.test(href)) label = 'Download the AI Lead Field Guide PDF'
+      if (path === '/fieldguide' && /youtube\.com\/live\//i.test(href)) label = 'Watch the AI Lead video'
+      return label ? `<a${attributes} aria-label="${label}">${contents}</a>` : original
+    })
 }
 
 /** Remove the known unedited demo testimonials from the imported Switch page.

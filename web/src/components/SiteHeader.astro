@@ -36,22 +36,22 @@ const about = [
     <ul>
       <li class="nav-parent">
         <a href="/solutions">Solutions</a>
-        <button class="submenu-toggle" type="button" aria-expanded="false"><span class="sr-only">Toggle Solutions submenu</span>▾</button>
-        <ul class="submenu">
+        <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="solutions-menu"><span class="sr-only">Toggle Solutions submenu</span>▾</button>
+        <ul class="submenu" id="solutions-menu">
           {solutions.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
         </ul>
       </li>
       <li class="nav-parent">
         <a href="/resources">Resources</a>
-        <button class="submenu-toggle" type="button" aria-expanded="false"><span class="sr-only">Toggle Resources submenu</span>▾</button>
-        <ul class="submenu">
+        <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="resources-menu"><span class="sr-only">Toggle Resources submenu</span>▾</button>
+        <ul class="submenu" id="resources-menu">
           {resources.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
         </ul>
       </li>
       <li class="nav-parent">
         <a href="/about-us">About</a>
-        <button class="submenu-toggle" type="button" aria-expanded="false"><span class="sr-only">Toggle About submenu</span>▾</button>
-        <ul class="submenu">
+        <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="about-menu"><span class="sr-only">Toggle About submenu</span>▾</button>
+        <ul class="submenu" id="about-menu">
           {about.map(([href, label]) => <li><a href={href}>{label}</a></li>)}
         </ul>
       </li>
@@ -63,17 +63,47 @@ const about = [
 <script>
   const navToggle = document.querySelector<HTMLButtonElement>('.nav-toggle')
   const navigation = document.querySelector<HTMLElement>('#primary-navigation')
+  const header = document.querySelector<HTMLElement>('.site-header')
+  const submenuToggles = [...document.querySelectorAll<HTMLButtonElement>('.submenu-toggle')]
+  const closeSubmenus = () => submenuToggles.forEach((toggle) => {
+    toggle.setAttribute('aria-expanded', 'false')
+    toggle.closest('.nav-parent')?.classList.remove('is-open')
+  })
+  const closeNavigation = () => {
+    navToggle?.setAttribute('aria-expanded', 'false')
+    navigation?.classList.remove('is-open')
+    closeSubmenus()
+  }
   navToggle?.addEventListener('click', () => {
     const open = navToggle.getAttribute('aria-expanded') === 'true'
     navToggle.setAttribute('aria-expanded', String(!open))
     navigation?.classList.toggle('is-open', !open)
+    if (open) closeSubmenus()
   })
 
-  document.querySelectorAll<HTMLButtonElement>('.submenu-toggle').forEach((toggle) => {
+  submenuToggles.forEach((toggle) => {
     toggle.addEventListener('click', () => {
       const open = toggle.getAttribute('aria-expanded') === 'true'
+      closeSubmenus()
       toggle.setAttribute('aria-expanded', String(!open))
       toggle.closest('.nav-parent')?.classList.toggle('is-open', !open)
     })
   })
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || !header?.contains(document.activeElement)) return
+    const parent = (document.activeElement as HTMLElement | null)?.closest('.nav-parent')
+    const toggle = parent?.querySelector<HTMLButtonElement>('.submenu-toggle[aria-expanded="true"]')
+    if (toggle) {
+      closeSubmenus()
+      toggle.focus()
+    } else if (navToggle?.getAttribute('aria-expanded') === 'true') {
+      closeNavigation()
+      navToggle.focus()
+    }
+  })
+  document.addEventListener('click', (event) => {
+    if (event.target instanceof Node && !header?.contains(event.target)) closeNavigation()
+  })
+  window.matchMedia('(max-width: 900px)').addEventListener('change', closeNavigation)
 </script>
