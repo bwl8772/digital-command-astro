@@ -213,7 +213,7 @@ const marketingPage = defineType({
   fields: [
     ...sharedFields,
     defineField({ name: 'sections', title: 'Page sections', type: 'array', of: [defineArrayMember({ type: 'contentSection' }), defineArrayMember({ type: 'featureSection' })], components: { input: PreparedSectionsInput }, description: 'Adding sections replaces the entire imported page and rich-text content on the website. Recreate and review the whole page before publishing.' }),
-    defineField({ name: 'body', title: 'Content', type: 'richText', description: 'Adding content here replaces the entire imported WordPress page on the website. Copy and review all existing content before publishing.' }),
+    defineField({ name: 'body', title: 'Content', type: 'richText', components: { input: ImportedPostInput }, description: 'Adding content here replaces the entire imported WordPress page on the website. Copy and review all existing content before publishing.' }),
     defineField({ name: 'legacyHtml', title: 'Imported WordPress HTML', type: 'text', rows: 12, readOnly: true, description: 'Sanitized migration source. Replace with structured content as pages are redesigned.' }),
     defineField({ name: 'legacyTemplate', title: 'WordPress template', type: 'string', readOnly: true }),
   ],

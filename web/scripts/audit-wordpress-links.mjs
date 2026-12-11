@@ -1,4 +1,4 @@
-import { access, readFile, readdir, stat } from 'node:fs/promises'
+import { access, open, readFile, readdir, stat } from 'node:fs/promises'
 import { join, resolve } from 'node:path'
 import { parse } from 'parse5'
 
@@ -122,13 +122,25 @@ for (const [path, file] of localLinks) {
   const relative = path.replace(/^\/+/, '').replace(/\/+$/, '')
   const candidates = [resolve(root, relative), resolve(root, relative, 'index.html'), resolve(root, `${relative}.html`)]
   let found = false
+  let foundFile = ''
   for (const candidate of candidates) {
     if (!candidate.startsWith(`${root}/`)) continue
     try {
-      if ((await stat(candidate)).isFile()) { found = true; break }
+      if ((await stat(candidate)).isFile()) { found = true; foundFile = candidate; break }
     } catch { /* Try the next static-host path form. */ }
   }
   if (!found) issues.push({ file, target: `missing local link: ${path}` })
+  else if (/\.pdf$/i.test(path)) {
+    const handle = await open(foundFile, 'r')
+    try {
+      const size = (await handle.stat()).size
+      const header = Buffer.alloc(Math.min(5, size))
+      const trailer = Buffer.alloc(Math.min(2048, size))
+      await handle.read(header, 0, header.length, 0)
+      await handle.read(trailer, 0, trailer.length, size - trailer.length)
+      if (header.toString('ascii') !== '%PDF-' || !trailer.includes(Buffer.from('%%EOF'))) issues.push({ file, target: `invalid or truncated PDF: ${path}` })
+    } finally { await handle.close() }
+  }
 }
 
 for (const { file, path, fragment } of anchorLinks) {

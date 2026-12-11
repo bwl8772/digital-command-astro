@@ -7,33 +7,38 @@ type Preview = ReturnType<typeof convertLegacyPost> & { source: string }
 /** Editor-triggered draft preparation. Nothing is published by this control. */
 export function ImportedPostInput(props: ArrayOfObjectsInputProps) {
   const legacyHtml = useFormValue(['legacyHtml'])
+  const isMarketingPage = useFormValue(['_type']) === 'marketingPage'
+  const sections = useFormValue(['sections'])
   const [preview, setPreview] = useState<Preview | null>(null)
   const [error, setError] = useState('')
   const hasBody = Array.isArray(props.value) && props.value.length > 0
-  const canPrepare = typeof legacyHtml === 'string' && legacyHtml.trim() && !hasBody && !props.readOnly
+  const hasSections = Array.isArray(sections) && sections.length > 0
+  const canPrepare = typeof legacyHtml === 'string' && legacyHtml.trim() && !hasBody && !hasSections && !props.readOnly
 
   async function prepare() {
     if (!canPrepare || typeof legacyHtml !== 'string') return
     setError('')
     try {
       const { convertLegacyPost: convert } = await import('../lib/convert-legacy-post.mjs')
-      setPreview({ ...convert(legacyHtml), source: legacyHtml })
+      // Astro already supplies the page h1. Keep imported page headings as h2.
+      const input = isMarketingPage ? legacyHtml.replace(/<(\/?)h1(?=[\s>])/gi, '<$1h2') : legacyHtml
+      setPreview({ ...convert(input), source: legacyHtml })
     } catch {
       setPreview(null)
-      setError('The article could not be prepared automatically. Review the imported HTML manually.')
+      setError('The content could not be prepared automatically. Review the imported HTML manually.')
     }
   }
 
   function copyToDraft() {
-    if (!preview || preview.warnings.length || preview.source !== legacyHtml || hasBody || props.readOnly) return
+    if (!preview || preview.warnings.length || preview.source !== legacyHtml || hasBody || hasSections || props.readOnly) return
     props.onChange(set(preview.body))
     setPreview(null)
   }
 
   return <>
     {canPrepare && <div style={{ marginBottom: '1rem', padding: '1rem', border: '1px solid #c7bdcf', borderRadius: '.4rem' }}>
-      <p>Prepare the imported article for editing. Review formatting, images and links before publishing; the imported HTML remains available below.</p>
-      <button type="button" onClick={prepare}>Check imported article</button>
+      <p>{isMarketingPage ? 'Prepare imported page content for editing. This replaces the whole page with the shared rich-text layout when published; layout, controls, images, and links require careful review.' : 'Prepare the imported article for editing. Review formatting, images and links before publishing; the imported HTML remains available below.'}</p>
+      <button type="button" onClick={prepare}>{isMarketingPage ? 'Check imported page' : 'Check imported article'}</button>
       {error && <p role="alert">{error}</p>}
       {preview && (preview.source !== legacyHtml ? <p role="status">The source changed. Check the article again.</p> : preview.warnings.length ? <div role="status">
         <p>Automatic conversion needs manual review:</p>

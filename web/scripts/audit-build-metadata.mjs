@@ -1,4 +1,4 @@
-import { readFile, readdir } from 'node:fs/promises'
+import { readFile, readdir, stat } from 'node:fs/promises'
 import { join, resolve } from 'node:path'
 import { parse } from 'parse5'
 
@@ -24,6 +24,8 @@ for (const file of await htmlFiles(root)) {
   const document = parse(await readFile(file, 'utf8'))
   const titles = []
   const descriptions = []
+  const socialImages = []
+  const twitterImages = []
   let canonicals = 0
   let favicons = 0
   let redirect = false
@@ -31,6 +33,8 @@ for (const file of await htmlFiles(root)) {
     const attrs = Object.fromEntries((node.attrs || []).map(({ name, value }) => [name, value]))
     if (node.tagName === 'title') titles.push((node.childNodes || []).map((child) => child.value || '').join('').trim())
     if (node.tagName === 'meta' && attrs.name?.toLowerCase() === 'description') descriptions.push(attrs.content?.trim() || '')
+    if (node.tagName === 'meta' && attrs.property?.toLowerCase() === 'og:image') socialImages.push(attrs.content?.trim() || '')
+    if (node.tagName === 'meta' && attrs.name?.toLowerCase() === 'twitter:image') twitterImages.push(attrs.content?.trim() || '')
     if (node.tagName === 'meta' && attrs['http-equiv']?.toLowerCase() === 'refresh') redirect = true
     if (node.tagName === 'link' && attrs.rel === 'canonical' && attrs.href) canonicals++
     if (node.tagName === 'link' && attrs.rel?.split(/\s+/).includes('icon') && attrs.href) favicons++
@@ -42,6 +46,27 @@ for (const file of await htmlFiles(root)) {
   if (descriptions.length !== 1 || !descriptions[0]) missing.push('one nonempty description')
   if (canonicals !== 1) missing.push('one canonical URL')
   if (!favicons) missing.push('favicon')
+  if (socialImages.length !== 1 || !socialImages[0]) missing.push('one nonempty Open Graph image')
+  if (twitterImages.length !== 1 || !twitterImages[0]) missing.push('one nonempty Twitter image')
+  for (const image of new Set([...socialImages, ...twitterImages].filter(Boolean))) {
+    let url
+    try {
+      url = new URL(image)
+    } catch {
+      missing.push('valid social image URL')
+      continue
+    }
+    if (url.protocol !== 'https:') { missing.push('HTTPS social image URL'); continue }
+    if (/wordpress-1565623-6085193\.cloudwaysapps\.com$/i.test(url.hostname)) { missing.push('social image on retired WordPress host'); continue }
+    if (url.hostname === 'digitalcommand.co' || url.hostname === 'www.digitalcommand.co') {
+      try {
+        const target = resolve(root, `.${decodeURIComponent(url.pathname)}`)
+        if (!target.startsWith(`${root}/`) || !(await stat(target)).isFile()) missing.push(`missing local social image: ${url.pathname}`)
+      } catch {
+        missing.push(`missing local social image: ${url.pathname}`)
+      }
+    }
+  }
   if (missing.length) problems.push({ file: file.slice(root.length + 1), missing })
 }
 

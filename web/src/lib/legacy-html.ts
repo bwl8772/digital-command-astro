@@ -1,3 +1,5 @@
+import { contentLink } from './content-link'
+
 /** Repair known malformed links in the imported WordPress content at render time.
  * The source remains intact in Sanity so editors can review it separately.
  */
@@ -5,6 +7,16 @@ const calendarFrame = (id: string) =>
   `<iframe title="Digital Command calendar" src="https://embed.styledcalendar.com/#${id}" style="width:100%;min-height:720px;border:0" loading="lazy"></iframe>`
 
 const optionalSite = String.raw`(?:https?:\/\/(?:www\.)?digitalcommand\.co)?`
+
+/** Update known retired destinations without modifying the saved source. */
+export function normalizeKnownExternalLinks(html: string) {
+  return html.replace(/(<a\b[^>]*\bhref=)(["'])(https?:\/\/(?:www\.)?(?:(?:digital\.learnworlds\.com|theaileadbook\.com|aileadpodcast\.com|digitalflight\.pro)\/?|whitehouse\.gov\/wp-content\/uploads\/2024\/03\/ERP-2024-CHAPTER-7\.pdf|drbrianlambert\.com\/business-elasticity-through-data-driven-strategies-and-ai\/?))(\2)/gi,
+    (original, prefix: string, quote: string, href: string) => {
+      const target = contentLink(href)
+      return target ? `${prefix}${quote}${target}${quote}` : original
+    })
+    .replace(/<a\b[^>]*\bhref=(["'])https?:\/\/(?:www\.)?drbrianlambert\.com\/ai-age-shifting-minds-work-and-strategy\/?\1[^>]*>([\s\S]*?)<\/a>/gi, '<span>$2</span>')
+}
 
 /** Keep labels associated with their own form when snapshots reuse field IDs. */
 export function uniqueSnapshotFormFields(html: string) {
@@ -76,6 +88,7 @@ export function repairLegacyEmbeds(html: string) {
 
 export function normalizeLegacyHtml(html: string, path = '') {
   let cleaned = path === '/lead' ? removeLeadDemoTestimonials(html) : html
+  if (path === '/climb') cleaned = cleaned.replace(/<a\b[^>]*\bhref=(["'])https?:\/\/(?:www\.)?purplecollar\.pro\/?\1[^>]*>\s*Join a Digital Expert Community\s*<\/a>/i, '<a href="/expert-network">Explore the Expert Network</a>')
   if (path === '/getting-started-with-ai') cleaned = cleaned.replace(/<p>\s*Break down the process for accessibility and action:\s*<\/p>/gi, '')
   if (path === '/live') cleaned = cleaned
     // Elementor's absolute positioning loses its containing box on export.
@@ -91,7 +104,7 @@ export function normalizeLegacyHtml(html: string, path = '') {
   if (path === '/capabilities') cleaned = cleaned
     .replace(/(?:<svg\b[^>]*>[\s\S]*?<\/svg>\s*){2}<a\s+tabindex=["']0["']\s*>([^<]+)<\/a>/gi, '<h3>$1</h3>')
     .replace(/<a\s+tabindex=["']0["']\s*>([^<]+)<\/a>/gi, '<h3>$1</h3>')
-  return repairLegacyEmbeds(cleaned)
+  return normalizeKnownExternalLinks(repairLegacyEmbeds(cleaned))
     // Remove a known authoring instruction that was published as page copy.
     .replace(/<p>\s*Visually and verbally highlight these five zones with impact-driven one-liners:\s*<\/p>/gi, '')
     // Elementor's export leaves a nonfunctional two-item breadcrumb fragment.
@@ -108,6 +121,9 @@ export function normalizeLegacyHtml(html: string, path = '') {
       if (path === '/switch' && ['Start My Pathway to Purple-Collar Success', 'Enroll in Your First Course'].includes(label)) {
         return `<a${before}href=${quote}https://learn.digitalcommand.co/courses${quote}${after}>${contents}</a>`
       }
+      if (path === '/ai-readiness' && ['Take the AI Readiness Assessment Now', 'Get your AI Maturity Score and Roadmap'].includes(label)) {
+        return '<a href="/contact">Ask about the AI Readiness Assessment</a>'
+      }
       // Preserve the original copy but do not present a destinationless link.
       return `<span>${contents}</span>`
     })
@@ -120,7 +136,7 @@ export function normalizeLegacyHtml(html: string, path = '') {
       const href = attributes.match(/\bhref=(['"])(.*?)\1/i)?.[2] || ''
       let label = ''
       if (['/climb', '/speed-layer'].includes(path) && /drbrianlambert\.com\/ai-lead/i.test(href)) label = 'Explore The AI Lead'
-      if (path === '/lead' && /theaileadbook\.com/i.test(href)) label = 'Visit The AI Lead book website'
+      if (path === '/lead' && /(?:theaileadbook\.com|drbrianlambert\.com\/ai-lead)/i.test(href)) label = 'Visit The AI Lead book website'
       if (path === '/fieldguide' && /AI-Lead-playbook\.pdf/i.test(href)) label = 'Download the AI Lead Field Guide PDF'
       if (path === '/fieldguide' && /youtube\.com\/live\//i.test(href)) label = 'Watch the AI Lead video'
       return label ? `<a${attributes} aria-label="${label}">${contents}</a>` : original

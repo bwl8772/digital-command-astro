@@ -1,5 +1,5 @@
 ---
-import { labelSnapshotVideoLinks, markDisconnectedSnapshotForms, primeElementorMotion, repairLegacyEmbeds, uniqueSnapshotFormFields } from '../../lib/legacy-html'
+import { labelSnapshotVideoLinks, markDisconnectedSnapshotForms, normalizeKnownExternalLinks, primeElementorMotion, repairLegacyEmbeds, uniqueSnapshotFormFields } from '../../lib/legacy-html'
 import SiteHeader from '../SiteHeader.astro'
 import { stripSnapshotHeader } from '../../lib/strip-snapshot-header'
 import { isCorePagePath } from '../../lib/paths'
@@ -54,7 +54,7 @@ const renderedBody = labelSnapshotVideoLinks(uniqueSnapshotFormFields(repairLega
   },
 ))))
 const bodyWithContactFallback = page.path === '/contact'
-  ? renderedBody.replace(/(<form\b(?=[^>]*\bid=["']contact_us["'])[^>]*>)/i, '$1<p class="dc-contact-fallback">This form is temporarily unavailable. You can <a href="https://drbrianlambert.com/contact/">contact Brian Lambert</a> instead.</p>')
+  ? renderedBody.replace(/(<form\b(?=[^>]*\bid=["']contact_us["'])[^>]*>)/i, '$1<p class="dc-contact-fallback">This form is temporarily unavailable. You can <a href="mailto:info@digitalcommand.co">email Digital Command</a> or <a href="https://drbrianlambert.com/contact/">contact Brian Lambert</a> instead.</p>')
   : renderedBody
 const bodyWithoutEmptyFaqParagraphs = page.path === '/faq'
   ? bodyWithContactFallback.replace(/<p>\s*(?:&nbsp;|&#160;|\u00a0)\s*<\/p>/gi, '')
@@ -62,7 +62,7 @@ const bodyWithoutEmptyFaqParagraphs = page.path === '/faq'
 const bodyWithCorrectedCopy = page.path === '/solutions'
   ? bodyWithoutEmptyFaqParagraphs.replaceAll('prioritizing effforts', 'prioritizing efforts')
   : bodyWithoutEmptyFaqParagraphs
-const body = primeElementorMotion(stripSnapshotHeader(markDisconnectedSnapshotForms(bodyWithCorrectedCopy)))
+const body = primeElementorMotion(stripSnapshotHeader(markDisconnectedSnapshotForms(normalizeKnownExternalLinks(bodyWithCorrectedCopy))))
 ---
 
 <!doctype html>
@@ -229,6 +229,27 @@ const body = primeElementorMotion(stripSnapshotHeader(markDisconnectedSnapshotFo
         right: 0;
         z-index: 100;
         background: transparent;
+      }
+
+      /* The imported mobile menu stretches to the viewport and draws the close
+         control as a filled square. Keep it a panel under a plain icon. */
+      @media (max-width: 1024px) {
+        .elementor-location-header .elementor-menu-toggle {
+          width: 44px !important;
+          height: 44px !important;
+          padding: 0 !important;
+          color: #fff !important;
+          background: transparent !important;
+          border: 0 !important;
+          border-radius: 0 !important;
+          box-shadow: none !important;
+        }
+        .elementor-location-header .elementor-nav-menu--dropdown.elementor-nav-menu__container {
+          left: auto !important;
+          right: 16px !important;
+          width: min(280px, calc(100vw - 32px)) !important;
+          max-width: min(280px, calc(100vw - 32px)) !important;
+        }
       }
 
       [data-static-form] button[type='submit'] { cursor: not-allowed; }
